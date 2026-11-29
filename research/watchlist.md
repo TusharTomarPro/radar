@@ -3691,3 +3691,23 @@
 | AffrescoUI | low-code | orange | 2026-11-29 | Appsmith |
 | Old Phone Remote | smart-home | black | 2026-11-29 | none found |
 | Infinity Vision | cinema-tech | black | 2026-11-29 | none found |
+| Earth Now | geo-tech | black | 2026-11-29 | none found |
+| Voice Cursor | voice-assistant | black | 2026-11-29 | none found |
+| Nashra | expertise-marketplace | orange | 2026-11-29 | MentorKart |
+| DissNation | music-tech | black | 2026-11-29 | none found |
+| IconJar | design-tools | black | 2026-11-29 | none found |
+| ContentIn | ai-marketing | orange | 2026-11-29 | Social Champ |
+| Aide | productivity | black | 2026-11-29 | none found |
+| Yalqen | developer-browser | black | 2026-11-29 | none found |
+| Rudimate | music-tech | black | 2026-11-29 | none found |
+| DeskVac | desktop-cleaner | black | 2026-11-29 | none found |
+| curlr | dev-tools | black | 2026-11-29 | none found |
+| Bobble.do | custom-gifts | orange | 2026-11-29 | Bobbleheads.in |
+| Pulldog | dev-tools | black | 2026-11-29 | none found |
+| Mellow | language-learning | black | 2026-11-29 | none found |
+| Munito AI | ai-inference | black | 2026-11-29 | none found |
+| Bublr | website-builder | orange | 2026-11-29 | Zoho Sites |
+| Skillland | ai-agent | black | 2026-11-29 | none found |
+| Clanker RKQEMU | hardware-emulation | black | 2026-11-29 | none found |
+| NeuroHair | wearable-tech | black | 2026-11-29 | none found |
+| Mercor | ai-assistant | black | 2026-11-29 | none found |
