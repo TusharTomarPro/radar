@@ -3683,3 +3683,11 @@
 | Luciole Mono | accessibility | black | 2026-11-28 | none found |
 | Civet | dev-tools | black | 2026-11-28 | none found |
 | Moksh Voyage | funeral-tech | orange | 2026-11-28 | Moksh |
+| Peat | serverless-database | black | 2026-11-29 | none found |
+| Venndetta | quiz-game | black | 2026-11-29 | none found |
+| Archive95 | web-archive | black | 2026-11-29 | none found |
+| SFO Live Replica | web-simulation | black | 2026-11-29 | none found |
+| Pippin | field-messaging | black | 2026-11-29 | none found |
+| AffrescoUI | low-code | orange | 2026-11-29 | Appsmith |
+| Old Phone Remote | smart-home | black | 2026-11-29 | none found |
+| Infinity Vision | cinema-tech | black | 2026-11-29 | none found |
