@@ -3711,3 +3711,4 @@
 | Clanker RKQEMU | hardware-emulation | black | 2026-11-29 | none found |
 | NeuroHair | wearable-tech | black | 2026-11-29 | none found |
 | Mercor | ai-assistant | black | 2026-11-29 | none found |
+| AdGuard | ad-blocker | black | 2026-11-29 | none found |

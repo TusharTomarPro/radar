@@ -250,3 +250,12 @@
 - India fit note: Success depends on widespread corporate adoption of AI‑driven analytics and reliable high‑speed internet, which are still uneven across Indian enterprises, especially among SMEs.
 - Badge guess: black
 
+## AdGuard
+- Source article: [How to block bad ads on your Android phone with an ad blocker](https://www.engadget.com/2326110/how-to-block-bad-ads-android-phone/) (Engadget)
+- Category: ad-blocker
+- What it does: Provides system‑wide ad blocking on Android phones using a local VPN and DNS filtering to stop intrusive ads and trackers.
+- Likely revenue model: Operates a freemium model where basic blocking is free and users pay a subscription for premium features and an ad‑free experience.
+- India equivalent: none found
+- India fit note: The solution relies on Android's VPN and Private DNS capabilities, which are available in India, but low awareness of privacy tools and concerns about data‑plan usage may limit widespread adoption.
+- Badge guess: black
+
