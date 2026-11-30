@@ -1,7 +1,7 @@
 # Top 20 Shortlist
-_Generated 2026-11-29 09:35 UTC -- auto-updated after every deep-research pass._
+_Generated 2026-11-30 10:45 UTC -- auto-updated after every deep-research pass._
 
-Ranked by risk score (lower = more promising) out of 880 companies deep-researched so far, 3666 tracked total.
+Ranked by risk score (lower = more promising) out of 890 companies deep-researched so far, 3692 tracked total.
 
 ---
 
