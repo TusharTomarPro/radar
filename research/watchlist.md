@@ -3712,3 +3712,8 @@
 | NeuroHair | wearable-tech | black | 2026-11-29 | none found |
 | Mercor | ai-assistant | black | 2026-11-29 | none found |
 | AdGuard | ad-blocker | black | 2026-11-29 | none found |
+| SmartLens | wearable-tech | black | 2026-11-30 | none found |
+| Llamasoft | retro-gaming | black | 2026-11-30 | none found |
+| DevFactory | devops-platform | black | 2026-11-30 | none found |
+| RediWM | desktop-environment | black | 2026-11-30 | none found |
+| TrojanMaxxing | ai-security | black | 2026-11-30 | none found |
