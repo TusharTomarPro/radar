@@ -3717,3 +3717,29 @@
 | DevFactory | devops-platform | black | 2026-11-30 | none found |
 | RediWM | desktop-environment | black | 2026-11-30 | none found |
 | TrojanMaxxing | ai-security | black | 2026-11-30 | none found |
+| fastn | ai-integration | orange | 2026-11-30 | Zoho Flow |
+| AdCtrl | ad-tech | black | 2026-11-30 | none found |
+| Episode | no-code | orange | 2026-11-30 | Zoho PageSense |
+| HeyArlo | app-commerce | black | 2026-11-30 | none found |
+| Kogvio | ai-vision | orange | 2026-11-30 | Qure.ai |
+| nullfar | video-calling | orange | 2026-11-30 | JioMeet |
+| Stackpulse | status-monitoring | black | 2026-11-30 | none found |
+| Velocity CMS | cms | orange | 2026-11-30 | Zoho (Zoho Sites + Zoho CRM) |
+| AEOsome | retail-ai | orange | 2026-11-30 | Unbxd |
+| Nobody Knows My App | ad-tech | orange | 2026-11-30 | InMobi |
+| DeskFit | wellness-tech | black | 2026-11-30 | none found |
+| not24get | web-archiving | black | 2026-11-30 | none found |
+| August Cyber | bug-bounty | black | 2026-11-30 | none found |
+| SIGSHIP | ai-devtools | black | 2026-11-30 | none found |
+| Afterbuzz | health-tech | black | 2026-11-30 | none found |
+| Adject | e-commerce | orange | 2026-11-30 | Vue.ai |
+| CadYam | ai-agent | black | 2026-11-30 | none found |
+| Dekho UI Models | ai-agent | black | 2026-11-30 | none found |
+| Superserve | cloud-infra | black | 2026-11-30 | none found |
+| 6:30 | productivity | black | 2026-11-30 | none found |
+| HeyDot | ai-assistant | black | 2026-11-30 | none found |
+| Fere AI | ai-agent | black | 2026-11-30 | none found |
+| Rystic | dev-tools | black | 2026-11-30 | none found |
+| XL-1200 Emulator | retro-emulation | black | 2026-11-30 | none found |
+| Bel-0 | encrypted-ai | black | 2026-11-30 | none found |
+| AA for AI | addiction-tech | black | 2026-11-30 | none found |
