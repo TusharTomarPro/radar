@@ -3743,3 +3743,11 @@
 | XL-1200 Emulator | retro-emulation | black | 2026-11-30 | none found |
 | Bel-0 | encrypted-ai | black | 2026-11-30 | none found |
 | AA for AI | addiction-tech | black | 2026-11-30 | none found |
+| Caelus Space | satellite-analytics | orange | 2026-12-01 | SatSure |
+| Advent of Puzzles | puzzle-app | black | 2026-12-01 | none found |
+| Usb2shell | security-hardware | black | 2026-12-01 | none found |
+| CrowdGPT | collaborative-ai | black | 2026-12-01 | none found |
+| Device | audio-software | black | 2026-12-01 | none found |
+| FujiKit | camera-sdk | black | 2026-12-01 | none found |
+| StarCent | ai-marketing | black | 2026-12-01 | none found |
+| StarAgri | agri-tech | orange | 2026-12-01 | Ninjacart |
