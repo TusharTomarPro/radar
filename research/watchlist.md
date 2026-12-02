@@ -3751,3 +3751,57 @@
 | FujiKit | camera-sdk | black | 2026-12-01 | none found |
 | StarCent | ai-marketing | black | 2026-12-01 | none found |
 | StarAgri | agri-tech | orange | 2026-12-01 | Ninjacart |
+| Inba | ai-agent | black | 2026-12-02 | none found |
+| One | ai-agent | black | 2026-12-02 | none found |
+| Upgaze | teleprompter | black | 2026-12-02 | none found |
+| StandBy Mode Pro | mobile-accessory | black | 2026-12-02 | none found |
+| VideoGen | ai-video | orange | 2026-12-02 | InVideo |
+| Arcangel | legal-tech | black | 2026-12-02 | none found |
+| Tably | ai-assist | black | 2026-12-02 | none found |
+| Xiaomi Lens 0 | ai-vision | orange | 2026-12-02 | Wobot.ai |
+| Hexby.ai | ai-agent | black | 2026-12-02 | none found |
+| Eeveey | event-tech | orange | 2026-12-02 | Townscript |
+| slsh.it | url-shortener | black | 2026-12-02 | none found |
+| Human+ | ai-coaching | black | 2026-12-02 | none found |
+| Twinpane | remote-desktop | orange | 2026-12-02 | Zoho Assist |
+| Watari | support-automation | black | 2026-12-02 | none found |
+| Excellent | ai-monitoring | black | 2026-12-02 | none found |
+| Obvious | devops-platform | orange | 2026-12-02 | Zoho Creator |
+| Bare Page | note-taking | orange | 2026-12-02 | Zoho Notebook |
+| Rho | legal-tech | orange | 2026-12-02 | IndiaFilings |
+| Raybeam | screen-sharing | black | 2026-12-02 | none found |
+| Gander | ai-tourism | black | 2026-12-02 | none found |
+| Samva | ai-agent | orange | 2026-12-02 | Haptik |
+| Wrap | automation | black | 2026-12-02 | none found |
+| Reckon | ai-calculator | black | 2026-12-02 | none found |
+| Keypaste | password-manager | orange | 2026-12-02 | Zoho Vault |
+| TrueDraft CAD | cad-tool | black | 2026-12-02 | none found |
+| KCAP | ai-agent | black | 2026-12-02 | none found |
+| Dear Santa | personalized-gifts | orange | 2026-12-02 | Greetz |
+| Chores with Friends | social-productivity | black | 2026-12-02 | none found |
+| DripRaven | whatsapp-marketing | orange | 2026-12-02 | WATI |
+| RELAI | ai-agent | black | 2026-12-02 | none found |
+| RecPix | ai-agent | orange | 2026-12-02 | InVideo |
+| returnmd | ai-agent | black | 2026-12-02 | none found |
+| AdLab AI | ad-tech | black | 2026-12-02 | none found |
+| Browser Layer | ai-agent | black | 2026-12-02 | none found |
+| QuickVOC | crm | orange | 2026-12-02 | Zoho CRM |
+| Hope You Come | invitation-tech | orange | 2026-12-02 | Invitations.in |
+| Besydr | ai-devops | black | 2026-12-02 | none found |
+| PromptFix | prompt-engineering | black | 2026-12-02 | none found |
+| Tally | fintech | orange | 2026-12-02 | Walnut |
+| Aulopolis | ai-presentation | orange | 2026-12-02 | Zoho Show |
+| Orchestra Personal | knowledge-management | black | 2026-12-02 | none found |
+| PromptBlox | ai-game | black | 2026-12-02 | none found |
+| Busybee | fintech | orange | 2026-12-02 | Walnut |
+| Caveman | ai-model | orange | 2026-12-02 | AI21 Labs |
+| Jovial J73 Compiler | dev-tools | black | 2026-12-02 | none found |
+| ATProto | decentralized-social | black | 2026-12-02 | none found |
+| Astral (Ty) | developer-tools | black | 2026-12-02 | none found |
+| Micromorts | health-tech | black | 2026-12-02 | none found |
+| Clip | e-bike | orange | 2026-12-02 | Ebike India |
+| Pure | fintech | orange | 2026-12-02 | Paytm Gold |
+| Away AI | travel-tech | orange | 2026-12-02 | MakeMyTrip |
+| Ambak | mortgage-tech | orange | 2026-12-02 | BankBazaar |
+| NeuralGarage | ai-video | black | 2026-12-02 | none found |
+| HireForCare | care-tech | orange | 2026-12-02 | Kare |
