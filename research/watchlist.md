@@ -3805,3 +3805,47 @@
 | Ambak | mortgage-tech | orange | 2026-12-02 | BankBazaar |
 | NeuralGarage | ai-video | black | 2026-12-02 | none found |
 | HireForCare | care-tech | orange | 2026-12-02 | Kare |
+| AudioTwin | music-matching | black | 2026-12-03 | none found |
+| Peptide Data | bioinformatics | orange | 2026-12-03 | Strand Life Sciences |
+| Thrivea | HR-tech | orange | 2026-12-03 | Freshteam |
+| REA Cloud | dev-tools | black | 2026-12-03 | none found |
+| Landbase | ai-data | orange | 2026-12-03 | Indiastat |
+| HobCrew | ai-agent | black | 2026-12-03 | none found |
+| Offreel | content-aggregator | black | 2026-12-03 | none found |
+| Buildrship | launch-tools | black | 2026-12-03 | none found |
+| GWork | enterprise-ai | orange | 2026-12-03 | Haptik |
+| Ritemark | ai-assistant | black | 2026-12-03 | none found |
+| MacRelay | productivity | black | 2026-12-03 | none found |
+| Localhero.ai | ai-localization | black | 2026-12-03 | none found |
+| Tailwing | ai-note | black | 2026-12-03 | none found |
+| Better Stack | cloud-infra | orange | 2026-12-03 | CtrlS |
+| Keynod | ai-agent | black | 2026-12-03 | none found |
+| Permit.io | ai-security | black | 2026-12-03 | none found |
+| Phanera | ux-testing | black | 2026-12-03 | none found |
+| Snuggly | productivity | black | 2026-12-03 | none found |
+| Keyclash | productivity-tool | black | 2026-12-03 | none found |
+| Atelier Social | social-ai | orange | 2026-12-03 | Zoho Social |
+| Rebound | social-music | orange | 2026-12-03 | JioSaavn |
+| jager.social | privacy-tech | black | 2026-12-03 | none found |
+| Tethered | automation | black | 2026-12-03 | none found |
+| CodeSearch | dev-tools | orange | 2026-12-03 | Codota |
+| HRun | ai-devtools | black | 2026-12-03 | none found |
+| Fireling | network-monitoring | black | 2026-12-03 | none found |
+| SoKal | ai-calendar | black | 2026-12-03 | none found |
+| Referat | meeting-ai | black | 2026-12-03 | none found |
+| But First | attention-management | black | 2026-12-03 | none found |
+| Wafflenote | meeting-notes | black | 2026-12-03 | none found |
+| Squire | ai-agent | orange | 2026-12-03 | Haptik |
+| Kanbanq | game-dev | orange | 2026-12-03 | Zoho Projects |
+| DeskBop | mac-utility | black | 2026-12-03 | none found |
+| Hawky | ad-tech | black | 2026-12-03 | none found |
+| OpenCommerce | shopping-assistant | black | 2026-12-03 | none found |
+| withvibe | ai-devops | black | 2026-12-03 | none found |
+| guitarist.tools | music-tech | black | 2026-12-03 | none found |
+| Gigster | on-demand dev | black | 2026-12-03 | none found |
+| Truss | ai-agent | black | 2026-12-03 | none found |
+| Amber Eye | ai-agent | black | 2026-12-03 | none found |
+| Laravel Go | dev-tools | black | 2026-12-03 | none found |
+| Builder.ai | ai-code | orange | 2026-12-03 | Zoho Sites |
+| HandyPanda | quick-commerce | orange | 2026-12-03 | Moglix |
+| Secret Alchemist | beauty | black | 2026-12-03 | none found |
