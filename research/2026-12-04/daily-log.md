@@ -340,3 +340,318 @@
 - India fit note: Success hinges on consumer willingness to spend on premium scents and on a distribution network that can reach metro and tier‑2 cities; both are present in India but require strong branding and retail partnerships.
 - Badge guess: orange
 
+## Pictory
+- Source article: [Pictory](https://www.producthunt.com/products/pictory) (Product Hunt)
+- Category: ai-video
+- What it does: Pictory leverages large language models like Claude and ChatGPT to automatically generate complete videos from textual inputs, handling scripting, editing, and voice‑over.
+- Likely revenue model: Subscription‑based SaaS with tiered monthly/annual plans offering different export limits and feature access.
+- India equivalent: InVideo
+- India fit note: The model relies on high‑speed internet and familiarity with AI‑generated content, which are growing but still uneven across India; however, a large creator base and demand for quick video production make it viable.
+- Badge guess: orange
+
+## Netclicker
+- Source article: [Netclicker](https://www.producthunt.com/products/netclicker) (Product Hunt)
+- Category: remote-control
+- What it does: Netclicker turns a smartphone into a streaming remote that lets users control their computer from anywhere, mirroring the screen and sending touch or mouse inputs.
+- Likely revenue model: The app likely follows a freemium model, offering basic remote functionality for free and charging a subscription or one‑time fee for premium features such as higher resolution streaming and advanced controls.
+- India equivalent: none found
+- India fit note: The service relies on stable high‑speed mobile data and low‑latency Wi‑Fi, which can be inconsistent in many Indian regions, and also assumes users are comfortable with installing companion software on their PCs, which may limit adoption.
+- Badge guess: black
+
+## Padistry
+- Source article: [Padistry](https://www.producthunt.com/products/padistry-trackpad-haptics-gestures) (Product Hunt)
+- Category: ui-tools
+- What it does: Padistry adds custom haptic textures and shortcut gestures to the Mac trackpad, letting users assign tactile feedback and quick actions to different areas of the pad.
+- Likely revenue model: It is likely sold as a one‑time purchase or a subscription through the Mac App Store.
+- India equivalent: none found
+- India fit note: The product relies on macOS users who own MacBooks with Force Touch trackpads, a relatively small segment in India, and on hardware that supports haptic feedback, which limits its immediate relevance.
+- Badge guess: black
+
+## Otari
+- Source article: [Otari by Mozilla AI](https://www.producthunt.com/products/mozilla-ai) (Product Hunt)
+- Category: ai-agent
+- What it does: Otari is a Mozilla AI platform that aggregates a catalog of models and tools needed to build and run AI agents.
+- Likely revenue model: It likely follows a freemium or subscription model, charging enterprises for premium model access, API usage, and support.
+- India equivalent: none found
+- India fit note: The product assumes widespread high‑speed internet and a developer ecosystem comfortable with open‑source AI tooling, which are still emerging in many parts of India.
+- Badge guess: black
+
+## Ripply Notes
+- Source article: [Ripply Notes](https://www.producthunt.com/products/ripply-notes) (Product Hunt)
+- Category: ai-productivity
+- What it does: Ripply Notes adds sticky‑note style annotations to conversations in ChatGPT, Claude and Gemini, letting users capture, organize and revisit key points directly within the chat UI.
+- Likely revenue model: A freemium model with a paid subscription tier that unlocks unlimited notes, advanced organization features, and cross‑platform syncing.
+- India equivalent: none found
+- India fit note: The product assumes high adoption of LLM chat interfaces and browser‑extension usage, which are still growing in India; limited broadband or device constraints could slow uptake.
+- Badge guess: black
+
+## Sploithound
+- Source article: [sploithound](https://www.producthunt.com/products/sploithound) (Product Hunt)
+- Category: devsecops
+- What it does: Sploithound scans public and private GitHub repositories to detect fake exploit claims and hidden malware, alerting developers before code is merged or released.
+- Likely revenue model: A SaaS subscription model with tiered plans for individual developers, teams, and enterprises, possibly offering a freemium tier with limited scans.
+- India equivalent: none found
+- India fit note: The product relies on widespread adoption of CI/CD pipelines and a culture of proactive security scanning, which is still maturing in many Indian development teams; cost sensitivity may also limit uptake.
+- Badge guess: black
+
+## Zeniscan
+- Source article: [Zeniscan](https://www.producthunt.com/products/zeniscan) (Product Hunt)
+- Category: accessibility-tech
+- What it does: Zeniscan provides an automated scan that evaluates a website or app for accessibility compliance and AI‑agent readiness within five minutes.
+- Likely revenue model: A subscription‑based SaaS model with tiered plans (free trial, paid monthly/annual) for ongoing scans and reporting.
+- India equivalent: none found
+- India fit note: The service relies on widespread adoption of AI agents and strict accessibility regulations, which are still emerging in India; limited awareness may slow uptake.
+- Badge guess: black
+
+## Daymoon
+- Source article: [Daymoon](https://www.producthunt.com/products/daymoon) (Product Hunt)
+- Category: ai-assistant
+- What it does: Daymoon lets users upload documents and uses ChatGPT to read, analyze, and highlight gaps or errors, then suggests fixes. It essentially acts as a document‑review AI layer.
+- Likely revenue model: A subscription‑based SaaS model with tiered plans (e.g., free limited usage, paid tiers for higher document volume and advanced features).
+- India equivalent: none found
+- India fit note: The service relies on widespread high‑speed internet and familiarity with AI chat tools, which are growing in India but still limited among small businesses and non‑tech users, potentially slowing adoption.
+- Badge guess: black
+
+## Deeta
+- Source article: [Deeta](https://www.producthunt.com/products/deeta) (Product Hunt)
+- Category: contact-management
+- What it does: Deeta is a tool that stores and surfaces key information about your contacts, reminding you of important details and context before interactions.
+- Likely revenue model: A subscription‑based SaaS model with a freemium tier and paid plans for advanced features and team collaboration.
+- India equivalent: Zoho CRM
+- India fit note: The product relies on widespread digital workflow habits and integration with email/calendar tools, which are common in Indian businesses but less so for individual users, so adoption may be stronger in enterprise settings.
+- Badge guess: orange
+
+## Stuck Hunt
+- Source article: [Stuck Hunt](https://www.producthunt.com/products/stuck-hunt) (Product Hunt)
+- Category: productivity-game
+- What it does: Stuck Hunt gamifies the process of cleaning up or managing stuck sessions, turning a typically tedious task into an interactive game.
+- Likely revenue model: Probably a freemium model with premium features or a subscription for advanced session management tools.
+- India equivalent: none found
+- India fit note: The concept relies on users adopting a game-like approach to session cleanup, which may not align with typical Indian enterprise workflows that prioritize straightforward utility over gamification.
+- Badge guess: black
+
+## Notchy
+- Source article: [Notchy](https://www.producthunt.com/products/notchy-2) (Product Hunt)
+- Category: ai-assistant
+- What it does: Notchy adds a customizable notch bar to the Windows desktop that displays information and responds to voice commands, effectively turning the notch into a conversational interface.
+- Likely revenue model: A freemium model with a paid Pro tier that unlocks advanced voice features, deeper integrations, and premium themes.
+- India equivalent: none found
+- India fit note: The product relies on widespread Windows desktop usage and user willingness to modify the UI, which is common in Indian corporate and educational settings, but the novelty of a visual notch may have limited appeal compared to existing voice assistants.
+- Badge guess: black
+
+## Glen
+- Source article: [Glen](https://www.producthunt.com/products/glen) (Product Hunt)
+- Category: ai-agent
+- What it does: Glen provides a centralized, shared memory layer that lets a company's multiple AI agents store, retrieve, and update information collaboratively.
+- Likely revenue model: Subscription‑based SaaS pricing per active user or per number of agents, possibly with tiered plans for storage and API usage.
+- India equivalent: none found
+- India fit note: The product assumes widespread internal deployment of autonomous AI agents and robust API integration, which are still nascent in many Indian enterprises, especially outside large tech firms.
+- Badge guess: black
+
+## Mikama
+- Source article: [Mikama for Stripe](https://www.producthunt.com/products/mikama-for-stripe) (Product Hunt)
+- Category: accounting-tech
+- What it does: Mikama syncs Stripe transaction data directly into a full set of bookkeeping records, turning the Stripe dashboard into ready-to-use financial statements.
+- Likely revenue model: Subscription‑based SaaS pricing, possibly tiered by transaction volume or feature set.
+- India equivalent: ClearTax
+- India fit note: The product relies on widespread Stripe adoption and integration with US‑centric banking infrastructure, which is less common in India where Razorpay and local payment gateways dominate.
+- Badge guess: orange
+
+## SoduWork
+- Source article: [SoduWork](https://www.producthunt.com/products/soduwork) (Product Hunt)
+- Category: ai-assistant
+- What it does: SoduWork provides an AI‑powered assistant that generates content, automates tasks, and offers role‑specific guidance for professionals across functions.
+- Likely revenue model: Subscription‑based SaaS with tiered plans for individuals and enterprises.
+- India equivalent: none found
+- India fit note: The product assumes widespread high‑speed internet and a workplace culture that readily adopts AI tools, which may be limited in many Indian SMEs and tier‑2 cities.
+- Badge guess: black
+
+## Capies
+- Source article: [Capies](https://www.producthunt.com/products/capies) (Product Hunt)
+- Category: productivity
+- What it does: Capies is a desktop companion app that aggregates shortcuts, widgets and workflow tools into a single overlay to streamline daily tasks.
+- Likely revenue model: Freemium model with a paid subscription for premium features and integrations.
+- India equivalent: none found
+- India fit note: The product relies on widespread desktop usage and a culture of multitasking with multiple web apps, which is growing in India but still less prevalent than mobile‑first workflows, so adoption may be slower.
+- Badge guess: black
+
+## Chrupio
+- Source article: [Chrupio](https://www.producthunt.com/products/chrupio) (Product Hunt)
+- Category: meeting-analytics
+- What it does: Chrupio records Slack huddles, transcribes the audio, identifies speakers by voice, and uses Claude Code to generate summaries or insights.
+- Likely revenue model: A subscription‑based SaaS model charged per user or per team for access to recording, transcription, and AI‑powered analytics features.
+- India equivalent: none found
+- India fit note: The product relies on widespread Slack adoption and high‑quality internet connectivity for real‑time huddle recording, which may be limited in many Indian SMEs that still use alternative collaboration tools or have bandwidth constraints.
+- Badge guess: black
+
+## NotchOne
+- Source article: [NotchOne](https://www.producthunt.com/products/notchone) (Product Hunt)
+- Category: ai-assistant
+- What it does: NotchOne embeds Claude and Codex AI models into a lightweight on‑screen overlay (a “notch”) that provides real‑time code suggestions and completions as developers work.
+- Likely revenue model: Subscription‑based SaaS with tiered plans for individual developers and teams, possibly offering a free tier with usage limits.
+- India equivalent: none found
+- India fit note: The product relies on fast, low‑latency internet connections and a developer culture accustomed to AI‑augmented coding tools, which are still emerging in many Indian tech firms and startups.
+- Badge guess: black
+
+## Duospot
+- Source article: [Duospot](https://www.producthunt.com/products/duospot) (Product Hunt)
+- Category: geo-social
+- What it does: Duospot lets users attach a photo to a specific physical location, enabling anyone at that spot to view the image via a QR code or AR overlay.
+- Likely revenue model: Freemium model with paid plans for businesses and brands to create custom location spots and analytics, plus optional ad placements.
+- India equivalent: none found
+- India fit note: Success depends on high smartphone penetration, reliable GPS/QR scanning, and user habit of interacting with location‑based digital content, which may require education and robust connectivity in many Indian areas.
+- Badge guess: black
+
+## Finerd Split
+- Source article: [finerd split](https://www.producthunt.com/products/finerd-split) (Product Hunt)
+- Category: fintech
+- What it does: Finerd Split is an AI‑powered agent that automatically calculates and settles shared expenses directly within group chats.
+- Likely revenue model: A freemium model with premium features (e.g., multi‑currency support, advanced analytics) and a small transaction fee on settled payments.
+- India equivalent: none found
+- India fit note: The service relies on AI integration with chat platforms and seamless digital payments; while WhatsApp is ubiquitous in India, regulatory and API restrictions could slow adoption compared with markets where native chat‑app bots are easier to deploy.
+- Badge guess: black
+
+## Thren
+- Source article: [Thren](https://www.producthunt.com/products/thren) (Product Hunt)
+- Category: ai-agent
+- What it does: Thren provides AI agents that can ingest and reason over a team's existing knowledge sources—documents, chats, wikis—to answer queries and automate workflows.
+- Likely revenue model: Subscription‑based SaaS pricing per user or per seat, with tiered plans for larger teams and enterprise features.
+- India equivalent: Freshworks (Freshdesk) – an Indian SaaS platform that offers AI‑enhanced knowledge‑base and support automation.
+- India fit note: The model relies on widespread digital documentation and collaboration tools; Indian enterprises are increasingly adopting such tools, so the concept fits well, though adoption may be slower in highly fragmented SMB segments.
+- Badge guess: orange
+
+## Propello
+- Source article: [Propello](https://www.producthunt.com/products/propello-2) (Product Hunt)
+- Category: ai-app-builder
+- What it does: Propello lets developers build AI-powered applications using models like Claude, Codex, or Gemini and deploy them as hosted apps.
+- Likely revenue model: A subscription fee of $8 per month for each launched app, possibly with tiered pricing for higher usage.
+- India equivalent: none found
+- India fit note: The model relies on easy access to advanced LLM APIs and a subscription-based SaaS mindset, which are available in India, but widespread adoption may be limited by lower awareness of generative AI app development among Indian SMBs.
+- Badge guess: black
+
+## Invio
+- Source article: [Invio Xero MCP Connector](https://www.producthunt.com/products/invio-xero-mcp-connector) (Product Hunt)
+- Category: accounting-integration
+- What it does: Invio Xero MCP Connector syncs data across multiple Xero entities, enabling consolidated reporting and streamlined workflows for multi‑entity businesses. It automates the flow of transactions, chart of accounts, and other financial data between Xero and connected systems.
+- Likely revenue model: A subscription‑based SaaS model, charging businesses a monthly or annual fee per connected entity or per transaction volume.
+- India equivalent: none found
+- India fit note: The product relies on widespread adoption of Xero in India, which remains limited; most Indian SMBs use local solutions like Tally or Zoho Books, so the market demand and integration ecosystem may be insufficient.
+- Badge guess: black
+
+## Trotta
+- Source article: [Trotta Mail](https://www.producthunt.com/products/trotta) (Product Hunt)
+- Category: ai-email
+- What it does: Trotta provides an email platform designed for AI agents, automatically screening and filtering messages before the agents can read them.
+- Likely revenue model: A subscription‑based SaaS model, charging enterprises per user or per volume of screened emails.
+- India equivalent: none found
+- India fit note: The product assumes widespread use of autonomous AI agents for email handling, which is still nascent in Indian enterprises, and relies on high‑speed, low‑latency cloud infrastructure that may be less prevalent in smaller Indian firms.
+- Badge guess: black
+
+## MacEx
+- Source article: [MacEx](https://www.producthunt.com/products/macex) (Product Hunt)
+- Category: desktop-search
+- What it does: MacEx is a macOS application that lets users locate files by typing natural‑language descriptions instead of exact filenames or paths. It indexes the system and uses AI to match queries to file content and metadata.
+- Likely revenue model: A one‑time purchase or annual subscription for the Pro version, possibly with a free limited tier.
+- India equivalent: none found
+- India fit note: The product assumes widespread macOS usage and high‑speed local storage indexing, both of which are less common in India where Windows dominates and many users rely on cloud storage. Additionally, the AI model may be trained on English‑centric data, limiting relevance for regional language file names.
+- Badge guess: black
+
+## Loupe
+- Source article: [Loupe](https://www.producthunt.com/products/loupe-7) (Product Hunt)
+- Category: ai-devtools
+- What it does: Loupe lets users point at a Mac app’s interface and an AI agent automatically identifies problems and generates fixes or code suggestions.
+- Likely revenue model: Subscription SaaS with monthly or annual plans targeting individual developers and teams.
+- India equivalent: none found
+- India fit note: The service depends on macOS usage, which is less prevalent among Indian developers who often use Windows or Linux, so adoption may be limited.
+- Badge guess: black
+
+## Heatglass
+- Source article: [Heatglass](https://www.producthunt.com/products/heatglass) (Product Hunt)
+- Category: system-monitoring
+- What it does: Heatglass visualises the temperature hotspots on a Mac and identifies which application is causing the heat.
+- Likely revenue model: A one‑time purchase or subscription fee through the Mac App Store, possibly with a free trial or limited free tier.
+- India equivalent: none found
+- India fit note: Mac usage in India is niche compared to Windows, and many users may not prioritize granular thermal monitoring, but the product would still work technically on Indian Macs.
+- Badge guess: black
+
+## 1send
+- Source article: [1send](https://www.producthunt.com/products/1send) (Product Hunt)
+- Category: email-api
+- What it does: 1send offers a simple API that lets applications or AI agents send email with a single call, handling formatting, deliverability and provider integration behind the scenes.
+- Likely revenue model: Usage‑based pricing, typically charging per thousand emails sent or via tiered subscription plans.
+- India equivalent: Pepipost
+- India fit note: India has a mature email‑delivery ecosystem and developers are accustomed to using APIs for transactional mail, so the model fits well. However, reliance on AI agents to auto‑generate email content may face stricter data‑privacy norms in India.
+- Badge guess: orange
+
+## Got PQC
+- Source article: [Got PQC?](https://www.gotpqc.com) (Hacker News (front page))
+- Category: post-quantum crypto
+- What it does: Provides developer‑ready libraries and APIs that enable applications to use post‑quantum cryptographic algorithms for encryption, signing and key exchange.
+- Likely revenue model: Charges enterprises a subscription or usage‑based fee for access to its SDKs, key‑management service and compliance support.
+- India equivalent: QNu Labs
+- India fit note: India has a growing enterprise security market and government interest in quantum‑safe standards, but widespread adoption may be slowed by legacy systems and limited awareness of post‑quantum risks.
+- Badge guess: orange
+
+## DBGoS
+- Source article: [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/) (Hacker News (front page))
+- Category: operating-system
+- What it does: DBGoS is an experimental operating system built around the actor model, removing traditional threads and using lightweight, isolated actors for concurrency and fault isolation.
+- Likely revenue model: Monetizes through enterprise licensing, support contracts, and consulting services for companies adopting the actor‑based OS.
+- India equivalent: none found
+- India fit note: Adoption hinges on a shift away from entrenched Linux/Windows ecosystems and requires developers comfortable with actor‑based concurrency, which are not yet widespread in India.
+- Badge guess: black
+
+## Sorry.io
+- Source article: [Avoiding embarrassment is getting expensive](https://tornikeo.com/avoiding-embarrassment/) (Hacker News (front page))
+- Category: apology-service
+- What it does: Sorry.io lets users quickly send pre‑written apology messages, digital gifts or e‑cards to smooth over social faux pas and avoid embarrassment. The platform integrates with phone, email and messaging apps for one‑click delivery.
+- Likely revenue model: It charges a per‑apology fee or a low‑cost subscription for unlimited messages and premium gift options.
+- India equivalent: none found
+- India fit note: The service relies on a willingness to pay for curated apology content, which is less common in India where informal, free messaging is the norm; cultural differences in how apologies are expressed may also limit adoption.
+- Badge guess: black
+
+## Plain Text Accounting
+- Source article: [Plain Text Accounting](https://plaintextaccounting.org/) (Hacker News (front page))
+- Category: accounting-software
+- What it does: Offers an open‑source, plain‑text based accounting system where users record financial transactions in simple text files and generate standard reports via command‑line tools.
+- Likely revenue model: Primarily free/open‑source with revenue from donations, paid support, and enterprise consulting services.
+- India equivalent: none found
+- India fit note: The product assumes users are comfortable with command‑line interfaces, version‑control workflows, and manual text editing, which are not common practices among typical Indian SMBs that prefer GUI‑driven accounting tools.
+- Badge guess: black
+
+## HumanLean
+- Source article: [AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI](https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/) (Wired)
+- Category: edtech
+- What it does: HumanLean is an AI-powered system that fact‑checks math solutions generated by other AI models and rewrites them in a clear, human‑readable format. It aims to catch errors and improve the reliability of AI‑driven math assistance.
+- Likely revenue model: Likely a SaaS/API subscription model where developers or educational platforms pay per‑call or per‑seat to access the verification service.
+- India equivalent: none found
+- India fit note: The product relies on advanced large‑language models and high‑speed internet, which may be less accessible in many Indian schools and rural areas, and it also assumes a market that values AI‑verified math over traditional tutoring.
+- Badge guess: black
+
+## Magic
+- Source article: [Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation](https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/) (Inc42)
+- Category: consumer-ai
+- What it does: Magic offers a consumer‑focused AI assistant that can handle tasks such as drafting messages, summarizing content, answering queries, and generating creative outputs via a chat‑based interface. It aims to embed generative AI into everyday digital interactions for individual users.
+- Likely revenue model: A freemium subscription model where basic queries are free and premium features (higher usage limits, advanced tools, enterprise integrations) are billed monthly or annually.
+- India equivalent: Haptik
+- India fit note: The model relies on high smartphone penetration, reliable broadband/mobile data, and user comfort with chat‑based interfaces—conditions that are largely met in urban India, though language diversity and data‑privacy concerns could affect adoption. Integration with local payment and messaging platforms would be essential.
+- Badge guess: orange
+
+## Airwallex
+- Source article: [The next generation of global businesses could come from India](https://yourstory.com/2026/12/the-next-generation-of-global-businesses-could-come-from-india) (YourStory)
+- Category: cross-border fintech
+- What it does: Provides a unified financial platform that lets startups open global accounts, make international payments and handle regulatory compliance from a single dashboard.
+- Likely revenue model: Charges a mix of transaction fees, foreign exchange spreads and subscription fees for premium API access.
+- India equivalent: RazorpayX
+- India fit note: India has a rapidly expanding digital payments ecosystem, but strict RBI regulations on foreign exchange and KYC can limit seamless cross‑border banking, requiring additional compliance layers.
+- Badge guess: orange
+
+## Cognify
+- Source article: [Five entrepreneurs who launched new ventures in 2026](https://yourstory.com/2026/12/five-entrepreneurs-who-launched-new-ventures-in-2026) (YourStory)
+- Category: brain-health
+- What it does: Cognify offers a wearable device paired with an AI‑driven platform that continuously monitors neural activity and cognitive metrics, providing users with personalized brain‑health insights and early warnings for potential issues.
+- Likely revenue model: Revenue is generated through a combination of device sales and a monthly subscription for premium analytics, coaching, and data storage.
+- India equivalent: none found
+- India fit note: The model relies on widespread adoption of wearable tech and high‑speed mobile data for real‑time analytics, which are still limited in many Indian tier‑2 and tier‑3 cities, potentially slowing user uptake.
+- Badge guess: black
+

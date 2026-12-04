@@ -3887,3 +3887,38 @@
 | Redseer | consulting-platform | black | 2026-12-04 | none found |
 | ElectroCollective | b2b-marketplace | orange | 2026-12-04 | Moglix |
 | S369 | fragrance | orange | 2026-12-04 | Bombay Perfumery |
+| Pictory | ai-video | orange | 2026-12-04 | InVideo |
+| Netclicker | remote-control | black | 2026-12-04 | none found |
+| Padistry | ui-tools | black | 2026-12-04 | none found |
+| Otari | ai-agent | black | 2026-12-04 | none found |
+| Ripply Notes | ai-productivity | black | 2026-12-04 | none found |
+| Sploithound | devsecops | black | 2026-12-04 | none found |
+| Zeniscan | accessibility-tech | black | 2026-12-04 | none found |
+| Daymoon | ai-assistant | black | 2026-12-04 | none found |
+| Deeta | contact-management | orange | 2026-12-04 | Zoho CRM |
+| Stuck Hunt | productivity-game | black | 2026-12-04 | none found |
+| Notchy | ai-assistant | black | 2026-12-04 | none found |
+| Glen | ai-agent | black | 2026-12-04 | none found |
+| Mikama | accounting-tech | orange | 2026-12-04 | ClearTax |
+| SoduWork | ai-assistant | black | 2026-12-04 | none found |
+| Capies | productivity | black | 2026-12-04 | none found |
+| Chrupio | meeting-analytics | black | 2026-12-04 | none found |
+| NotchOne | ai-assistant | black | 2026-12-04 | none found |
+| Duospot | geo-social | black | 2026-12-04 | none found |
+| Finerd Split | fintech | black | 2026-12-04 | none found |
+| Thren | ai-agent | orange | 2026-12-04 | Freshworks (Freshdesk) – an Indian SaaS platform that offers AI‑enhanced knowledge‑base and support… |
+| Propello | ai-app-builder | black | 2026-12-04 | none found |
+| Invio | accounting-integration | black | 2026-12-04 | none found |
+| Trotta | ai-email | black | 2026-12-04 | none found |
+| MacEx | desktop-search | black | 2026-12-04 | none found |
+| Loupe | ai-devtools | black | 2026-12-04 | none found |
+| Heatglass | system-monitoring | black | 2026-12-04 | none found |
+| 1send | email-api | orange | 2026-12-04 | Pepipost |
+| Got PQC | post-quantum crypto | orange | 2026-12-04 | QNu Labs |
+| DBGoS | operating-system | black | 2026-12-04 | none found |
+| Sorry.io | apology-service | black | 2026-12-04 | none found |
+| Plain Text Accounting | accounting-software | black | 2026-12-04 | none found |
+| HumanLean | edtech | black | 2026-12-04 | none found |
+| Magic | consumer-ai | orange | 2026-12-04 | Haptik |
+| Airwallex | cross-border fintech | orange | 2026-12-04 | RazorpayX |
+| Cognify | brain-health | black | 2026-12-04 | none found |
