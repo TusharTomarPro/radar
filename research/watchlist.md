@@ -3849,3 +3849,41 @@
 | Builder.ai | ai-code | orange | 2026-12-03 | Zoho Sites |
 | HandyPanda | quick-commerce | orange | 2026-12-03 | Moglix |
 | Secret Alchemist | beauty | black | 2026-12-03 | none found |
+| hiCreator | influencer-marketing | orange | 2026-12-04 | Plixxo |
+| Wiro AI | ai-agent | black | 2026-12-04 | none found |
+| Aera | ai-agent | black | 2026-12-04 | none found |
+| Waku | ai-agent | black | 2026-12-04 | none found |
+| BiteBye | health-tech | black | 2026-12-04 | none found |
+| Faraday | email-client | orange | 2026-12-04 | Zoho Mail |
+| Dockito | doc-automation | black | 2026-12-04 | none found |
+| Muse Charm | creative-ai | black | 2026-12-04 | none found |
+| AltaSec | ai-security | black | 2026-12-04 | none found |
+| CreateOS | ai-sandbox | black | 2026-12-04 | none found |
+| Dark Studio | ai-video | orange | 2026-12-04 | InVideo |
+| Rook | ai-agent | black | 2026-12-04 | none found |
+| AthleteData MCP | fitness-data | orange | 2026-12-04 | HealthifyMe |
+| Capstacker | talent-marketplace | orange | 2026-12-04 | ABC Consultants |
+| Reverbot | voice-assistant | black | 2026-12-04 | none found |
+| VoxFusion | voice-assistant | black | 2026-12-04 | none found |
+| Lexi's World | edutainment | orange | 2026-12-04 | PlayShifu |
+| Clipzo | ai-animation | orange | 2026-12-04 | Animaker |
+| Chui | meeting-ai | black | 2026-12-04 | none found |
+| SocialTap | social-data | black | 2026-12-04 | none found |
+| pagent | experiment-management | orange | 2026-12-04 | VWO |
+| ArcDemo | no-code demo | orange | 2026-12-04 | Zoho ShowTime |
+| Firmable | b2b-data | orange | 2026-12-04 | Tracxn |
+| Shimejiko | desktop-gadgets | black | 2026-12-04 | none found |
+| Qwen | foundation-model | black | 2026-12-04 | none found |
+| ctlogs.dev | security-api | black | 2026-12-04 | none found |
+| AI Physics Engine | ai-sim | black | 2026-12-04 | none found |
+| ArtexPot | cybersecurity | black | 2026-12-04 | none found |
+| Laravel COBOL | legacy-modernization | orange | 2026-12-04 | Tech Mahindra |
+| MiniMax-M4 | multimodal-ai | black | 2026-12-04 | none found |
+| HealeyCodes | gaming-analytics | black | 2026-12-04 | none found |
+| Quantum-safe crypto | cybersecurity | orange | 2026-12-04 | QNu Labs |
+| Manifest | legal-tech | orange | 2026-12-04 | Vakilsearch |
+| Isomorph | ai-governance | black | 2026-12-04 | none found |
+| Riceē | beauty | orange | 2026-12-04 | Sugar Cosmetics |
+| Redseer | consulting-platform | black | 2026-12-04 | none found |
+| ElectroCollective | b2b-marketplace | orange | 2026-12-04 | Moglix |
+| S369 | fragrance | orange | 2026-12-04 | Bombay Perfumery |
