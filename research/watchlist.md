@@ -3922,3 +3922,9 @@
 | Magic | consumer-ai | orange | 2026-12-04 | Haptik |
 | Airwallex | cross-border fintech | orange | 2026-12-04 | RazorpayX |
 | Cognify | brain-health | black | 2026-12-04 | none found |
+| WebGPU AI Suite | browser-ai | black | 2026-12-04 | none found |
+| lest-c64 | gaming | black | 2026-12-04 | none found |
+| Hafenbaron | simulation-game | black | 2026-12-04 | none found |
+| ForceChainSim | edtech | black | 2026-12-04 | none found |
+| Darling | compatibility-layer | black | 2026-12-04 | none found |
+| CHUMPS | volumetric capture | black | 2026-12-04 | none found |

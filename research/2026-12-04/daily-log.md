@@ -655,3 +655,57 @@
 - India fit note: The model relies on widespread adoption of wearable tech and high‑speed mobile data for real‑time analytics, which are still limited in many Indian tier‑2 and tier‑3 cities, potentially slowing user uptake.
 - Badge guess: black
 
+## WebGPU AI Suite
+- Source article: [Show HN: AI tools that run in browser via WebGPU with no uploads](https://offlaneai.com/) (Hacker News (front page))
+- Category: browser-ai
+- What it does: Provides a collection of about 50 AI-powered tools for photo, video, audio, and PDF manipulation that run entirely in the user's browser using WebGPU, with no data uploaded to servers.
+- Likely revenue model: Offers a free tier for basic tools and charges a subscription or one‑time fee for premium features, faster model updates, or ad‑free experience.
+- India equivalent: none found
+- India fit note: The product relies on WebGPU support and relatively powerful GPUs/CPUs in browsers, which many low‑end Indian smartphones and older laptops lack; initial model download also requires decent bandwidth, limiting adoption in regions with poor connectivity.
+- Badge guess: black
+
+## lest-c64
+- Source article: [C64 3D first person game written in assembly by an LLM](https://github.com/needlestack/lest-c64) (Hacker News (front page))
+- Category: gaming
+- What it does: Generates a 3D first‑person game for the Commodore 64, with the assembly code written by a large language model.
+- Likely revenue model: Open‑source hobby project with no direct monetisation.
+- India equivalent: none found
+- India fit note: The concept relies on a niche retro‑computing hobbyist community and the availability of vintage C64 hardware, which is limited in India, so adoption would be modest.
+- Badge guess: black
+
+## Hafenbaron
+- Source article: [Hafenbaron – an economic simulation in the style of 'Ports of Call'](https://amiga-news.de/en/news/AN-2026-12-00023-EN.html) (Hacker News (front page))
+- Category: simulation-game
+- What it does: Hafenbaron is an economic simulation game that lets players build and manage ports, handle trade routes, and grow a maritime empire in the style of the classic 'Ports of Call'.
+- Likely revenue model: The game is likely sold as a one‑time purchase download on platforms like Steam or itch.io.
+- India equivalent: none found
+- India fit note: The game targets a niche PC‑gaming audience that prefers deep strategy titles, which is relatively small in India where mobile gaming dominates and high‑end PC hardware adoption is limited.
+- Badge guess: black
+
+## ForceChainSim
+- Source article: [Show HN: Plastic disk force chain simulator](https://forcechains.jkool.dev/) (Hacker News (front page))
+- Category: edtech
+- What it does: An interactive web app that visualizes force chains in piles of plastic disks, allowing users to add disks and adjust pressure to see how stresses redistribute.
+- Likely revenue model: Freemium model with paid premium features or licensing to schools and universities for educational use.
+- India equivalent: none found
+- India fit note: The tool relies on users having reliable broadband and browsers that support WebGL; while internet access is widespread in urban India, adoption may be limited in rural areas where such infrastructure is weaker.
+- Badge guess: black
+
+## Darling
+- Source article: [Darling: Steam, WebKit and the Road to Mac OS 9](https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/) (Hacker News (front page))
+- Category: compatibility-layer
+- What it does: Darling provides a macOS compatibility layer for Linux, allowing many macOS applications—including Steam and WebKit‑based software—to run on Linux systems.
+- Likely revenue model: It is an open‑source project that relies on donations, sponsorships, and occasional paid support or consulting for enterprises.
+- India equivalent: none found
+- India fit note: Success depends on a technically savvy Linux user base and widespread macOS app demand, both of which are limited in India where Linux desktop adoption is modest and macOS market share is low.
+- Badge guess: black
+
+## CHUMPS
+- Source article: [Open Source Volumetric Capture](https://ritmps.github.io/chumps/) (Hacker News (front page))
+- Category: volumetric capture
+- What it does: Provides an open‑source pipeline—hardware design, calibration tools, and software—to capture full‑body 3D video (volumetric capture) using multiple synchronized cameras.
+- Likely revenue model: Primarily free/open‑source; revenue could come from paid support, custom integration services, or hardware kits.
+- India equivalent: none found
+- India fit note: Volumetric capture requires a dense array of synchronized cameras, high‑bandwidth storage, and specialized processing pipelines that are not yet common in Indian production houses, limiting immediate adoption.
+- Badge guess: black
+
