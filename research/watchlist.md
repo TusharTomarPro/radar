@@ -3928,3 +3928,7 @@
 | ForceChainSim | edtech | black | 2026-12-04 | none found |
 | Darling | compatibility-layer | black | 2026-12-04 | none found |
 | CHUMPS | volumetric capture | black | 2026-12-04 | none found |
+| Yo | messaging | black | 2026-12-05 | none found |
+| BetterSPICE | eda | black | 2026-12-05 | none found |
+| Tinybrowser | dev-tools | orange | 2026-12-05 | BrowserStack |
+| Fly Media | virtual-influencer | orange | 2026-12-05 | Mona (The Glitch) |
