@@ -3932,3 +3932,28 @@
 | BetterSPICE | eda | black | 2026-12-05 | none found |
 | Tinybrowser | dev-tools | orange | 2026-12-05 | BrowserStack |
 | Fly Media | virtual-influencer | orange | 2026-12-05 | Mona (The Glitch) |
+| Save | personal-storage | orange | 2026-12-05 | Zoho Docs |
+| Catchy | design-productivity | black | 2026-12-05 | none found |
+| Posy | floral-tech | orange | 2026-12-05 | Ferns N Petals |
+| DockDoor Pro | productivity | black | 2026-12-05 | none found |
+| ShotCount | sports-tech | black | 2026-12-05 | none found |
+| Little Guard | endpoint-security | black | 2026-12-05 | none found |
+| Naksa | pdf-signing | orange | 2026-12-05 | Zoho Sign |
+| Toat | ai-assistant | black | 2026-12-05 | none found |
+| Excalideo | video-editing | orange | 2026-12-05 | InVideo |
+| Quantum Guard | cybersecurity | black | 2026-12-05 | none found |
+| Automono | photo-printing | orange | 2026-12-05 | Printo |
+| Hannes | music-tech | black | 2026-12-05 | none found |
+| Personae | ai-productivity | black | 2026-12-05 | none found |
+| Clipjack | gaming-tools | black | 2026-12-05 | none found |
+| Marsell | marketing-automation | orange | 2026-12-05 | Zoho |
+| ccdeck | fintech | orange | 2026-12-05 | BankBazaar |
+| Deskora | desktop-enhancement | black | 2026-12-05 | none found |
+| Writer Mode | writing-assistant | black | 2026-12-05 | none found |
+| Lineage | academic-tech | black | 2026-12-05 | none found |
+| Furl | dev-tools | black | 2026-12-05 | none found |
+| CatPassword | password-generator | black | 2026-12-05 | none found |
+| EmuStudio | retro-emulation | black | 2026-12-05 | none found |
+| microtun-boot | iot-security | black | 2026-12-05 | none found |
+| Spotifast | music-player | black | 2026-12-05 | none found |
+| FlockWatch | civic-tech | black | 2026-12-05 | none found |
