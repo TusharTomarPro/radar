@@ -259,3 +259,30 @@
 - India fit note: The model relies on widespread public participation and a culture of open data sharing, which may be limited in India due to privacy concerns, lower awareness of police camera deployments, and less established crowdsourcing platforms for surveillance data.
 - Badge guess: black
 
+## D20 Bench
+- Source article: [Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters](https://d20bench.com) (Hacker News (front page))
+- Category: ai-benchmark
+- What it does: Provides a code‑graded benchmark that evaluates large language models on their ability to serve as Dungeon & Dragons 5E game masters. It runs scripted game scenarios and scores LLM responses against expected outcomes.
+- Likely revenue model: Offers a subscription or per‑run licensing model for enterprises and researchers who need access to the benchmark suite and analytics dashboard.
+- India equivalent: none found
+- India fit note: The product relies on a strong D&D player base and high‑quality LLM APIs, both of which are relatively limited in India, so adoption may be slower than in Western markets.
+- Badge guess: black
+
+## RSS Toolbox
+- Source article: [RSS Still Works](https://toolbox.rss.here.now/) (Hacker News (front page))
+- Category: content-aggregation
+- What it does: Provides a web‑based toolbox for creating, customizing, and managing RSS feeds, including generating feeds from sites that lack native RSS and combining multiple sources into a single feed.
+- Likely revenue model: Offers a freemium model with paid tiers for advanced features such as higher update frequency, custom domains, and API access.
+- India equivalent: none found
+- India fit note: The service relies on widespread RSS adoption and stable internet connectivity; while RSS is used in India, many users prefer mobile apps and messaging platforms, so adoption may be slower without strong integration with local content sources.
+- Badge guess: black
+
+## OpenBridge
+- Source article: [OpenBridge, a modern standard for industrial UIs](https://www.openbridge.no) (Hacker News (front page))
+- Category: industrial-ui
+- What it does: OpenBridge provides a modern, standardized UI framework for building industrial control and monitoring applications, enabling faster development of consistent HMI/SCADA interfaces.
+- Likely revenue model: They likely charge enterprises a subscription or licensing fee for access to the UI components, tooling, and support services.
+- India equivalent: none found
+- India fit note: Industrial UI platforms require deep integration with legacy PLCs and plant networks, which are common in Indian heavy industry but often rely on custom, on‑premise solutions; the market for a standardized, cloud‑centric UI stack is still nascent.
+- Badge guess: black
+

@@ -3957,3 +3957,6 @@
 | microtun-boot | iot-security | black | 2026-12-05 | none found |
 | Spotifast | music-player | black | 2026-12-05 | none found |
 | FlockWatch | civic-tech | black | 2026-12-05 | none found |
+| D20 Bench | ai-benchmark | black | 2026-12-05 | none found |
+| RSS Toolbox | content-aggregation | black | 2026-12-05 | none found |
+| OpenBridge | industrial-ui | black | 2026-12-05 | none found |
