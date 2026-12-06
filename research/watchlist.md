@@ -3960,3 +3960,6 @@
 | D20 Bench | ai-benchmark | black | 2026-12-05 | none found |
 | RSS Toolbox | content-aggregation | black | 2026-12-05 | none found |
 | OpenBridge | industrial-ui | black | 2026-12-05 | none found |
+| Espresso Systems | crypto-security | orange | 2026-12-06 | QNu Labs |
+| Open Music Theory | edtech | black | 2026-12-06 | none found |
+| ActionRetro | retro-tech | black | 2026-12-06 | none found |
