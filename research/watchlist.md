@@ -3982,3 +3982,7 @@
 | PandaProbe | agent-assist | orange | 2026-12-06 | Freshworks (Freshcaller) |
 | Ollama | local-llm | black | 2026-12-06 | none found |
 | Echoes of Earth | music-festival | orange | 2026-12-06 | NH7 Weekender |
+| Vectoral | ai-security | black | 2026-12-06 | none found |
+| Cactus Compute | vision-ai | black | 2026-12-06 | none found |
+| HyMath | ai-research | black | 2026-12-06 | none found |
+| Deliverability.ai | email-deliverability | orange | 2026-12-06 | Netcore |

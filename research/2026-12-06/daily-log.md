@@ -196,3 +196,39 @@
 - India fit note: The model relies on a young, experience‑seeking demographic and existing event infrastructure in metros like Bengaluru, which are already supportive of large‑scale music and sustainability festivals.
 - Badge guess: orange
 
+## Vectoral
+- Source article: [Learnings from running an LLM honeypot network](https://vectoral.com/blog/llm-honeypot-network) (Hacker News (front page))
+- Category: ai-security
+- What it does: Runs a network of decoy LLMs that attract malicious prompts, gathering data to improve detection and safety of language models.
+- Likely revenue model: Sells threat‑intelligence feeds, analytics dashboards, and consulting subscriptions to LLM providers and enterprises.
+- India equivalent: none found
+- India fit note: The model relies on a mature ecosystem of LLM deployments and a culture of sharing malicious‑prompt data, which is still nascent among Indian enterprises and startups.
+- Badge guess: black
+
+## Cactus Compute
+- Source article: [Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB](https://cactuscompute.com/blog/mirage) (Hacker News (front page))
+- Category: vision-ai
+- What it does: Mirage is a 22 MB multimodal model that combines visual language understanding, OCR, object detection, segmentation and decision‑making in a single lightweight package for on‑device inference.
+- Likely revenue model: They likely monetize via a SaaS/API subscription for enterprise customers and licensing fees for on‑premise deployments of the model.
+- India equivalent: none found
+- India fit note: The model’s ultra‑small footprint suits India’s large base of low‑cost smartphones and edge devices, but widespread adoption depends on developer awareness and integration tools that are still limited in the Indian market.
+- Badge guess: black
+
+## HyMath
+- Source article: [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) (Hacker News (front page))
+- Category: ai-research
+- What it does: HyMath provides an open‑source large language model fine‑tuned to assist mathematicians with theorem proving, proof verification, and exploratory research. It acts as a conversational research assistant that can generate, check, and explain mathematical arguments.
+- Likely revenue model: The team likely monetises via paid API access, enterprise licences for research institutions, and consulting or custom‑model training services.
+- India equivalent: none found
+- India fit note: The product relies on high‑performance GPU compute and a community of open‑source contributors, which are available in India but may be cost‑lier for individual researchers; however, Indian academia and fintech firms have the technical talent to adopt such tools if pricing is reasonable.
+- Badge guess: black
+
+## Deliverability.ai
+- Source article: [Here's why your emails might be going to spam (and how you can fix it)](https://www.engadget.com/2334168/why-emails-go-to-spam-how-to-fix/) (Engadget)
+- Category: email-deliverability
+- What it does: An AI‑powered platform that analyses email campaigns, identifies spam triggers, and provides actionable fixes to improve inbox placement.
+- Likely revenue model: Subscription‑based SaaS pricing tiered by volume of emails and feature access.
+- India equivalent: Netcore
+- India fit note: The model relies on established email infrastructure and sender reputation, which are present in India, but success may be limited by lower adoption of advanced AI analytics among small businesses.
+- Badge guess: orange
+
