@@ -3963,3 +3963,22 @@
 | Espresso Systems | crypto-security | orange | 2026-12-06 | QNu Labs |
 | Open Music Theory | edtech | black | 2026-12-06 | none found |
 | ActionRetro | retro-tech | black | 2026-12-06 | none found |
+| dl.new | ai-agent | black | 2026-12-06 | none found |
+| Where Did I Go? | travel-tech | orange | 2026-12-06 | Tripoto |
+| Spyfolio | competitive-intelligence | black | 2026-12-06 | none found |
+| Nibbu | productivity | black | 2026-12-06 | none found |
+| MusicRank | music-analytics | black | 2026-12-06 | none found |
+| HeyDock | productivity | black | 2026-12-06 | none found |
+| Spelly | edtech | black | 2026-12-06 | none found |
+| SixWings | geo-marketing | orange | 2026-12-06 | Near |
+| TixSight | event-tech | black | 2026-12-06 | none found |
+| Human Required | ai-coding | black | 2026-12-06 | none found |
+| Taonest | social-media | orange | 2026-12-06 | ShareChat |
+| the kluc | music-tech | black | 2026-12-06 | none found |
+| HideTheRest | privacy-tool | black | 2026-12-06 | none found |
+| DirectConnect | file-transfer | orange | 2026-12-06 | Xender |
+| Ultramock | design-tool | black | 2026-12-06 | none found |
+| 2026 Year in Code | developer-analytics | black | 2026-12-06 | none found |
+| PandaProbe | agent-assist | orange | 2026-12-06 | Freshworks (Freshcaller) |
+| Ollama | local-llm | black | 2026-12-06 | none found |
+| Echoes of Earth | music-festival | orange | 2026-12-06 | NH7 Weekender |
