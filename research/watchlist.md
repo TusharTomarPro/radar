@@ -3989,3 +3989,42 @@
 | Trackk | fintech | orange | 2026-12-07 | Groww |
 | Microdrama | ai-entertainment | orange | 2026-12-07 | TVF (The Viral Fever) |
 | 4baseCare | health-tech | orange | 2026-12-07 | Strand Life Sciences |
+| Socialprofiler | sales-intelligence | orange | 2026-12-07 | LeadSquared |
+| Featurebase | customer-engagement | orange | 2026-12-07 | Freshworks (Freshdesk) |
+| Virtual Audio Cable | audio-routing | black | 2026-12-07 | none found |
+| Postproxy | ad-tech | black | 2026-12-07 | none found |
+| Lossless Locker | music-streaming | black | 2026-12-07 | none found |
+| OpenPencil | design-tool | black | 2026-12-07 | none found |
+| Miga | food-tech | black | 2026-12-07 | none found |
+| Verduni | language-tech | black | 2026-12-07 | none found |
+| FirstRun | ai-onboarding | black | 2026-12-07 | none found |
+| Numen | ai-assistant | orange | 2026-12-07 | Haptik |
+| Alesia | ai-security | black | 2026-12-07 | none found |
+| Hook | social-video | black | 2026-12-07 | none found |
+| HelpRange | ai-dataroom | black | 2026-12-07 | none found |
+| Motn | ad-tech | orange | 2026-12-07 | InVideo |
+| Cruise | devops | black | 2026-12-07 | none found |
+| Dimble | productivity | black | 2026-12-07 | none found |
+| egomemo | note-taking | orange | 2026-12-07 | Zoho Notebook |
+| OpenBase | ai-infrastructure | black | 2026-12-07 | none found |
+| SubQ Savant | genai | black | 2026-12-07 | none found |
+| Morrow | knowledge-management | orange | 2026-12-07 | Zoho |
+| Refgrow | referral-marketing | orange | 2026-12-07 | InviteReferrals |
+| HippO | ai-coding | black | 2026-12-07 | none found |
+| Ante | knowledge-base | orange | 2026-12-07 | Zoho Wiki |
+| Prestream | career-tech | orange | 2026-12-07 | InterviewBit |
+| Centaur Video | ai-video | black | 2026-12-07 | none found |
+| WhereToRetire | fintech | black | 2026-12-07 | none found |
+| GitHub | dev-collaboration | black | 2026-12-07 | none found |
+| Materia-UI | ui-library | black | 2026-12-07 | none found |
+| California Public Utilities Commission | telecom | black | 2026-12-07 | none found |
+| Arcade Dreams | gaming-history | black | 2026-12-07 | none found |
+| Hesper AI | insurtech | black | 2026-12-07 | none found |
+| Comify | ai-engagement | orange | 2026-12-07 | MoEngage |
+| Eggoz | cafe | orange | 2026-12-07 | Eggcetera |
+| PinSec.Ai | wealth-tech | black | 2026-12-07 | none found |
+| Algorithmic Biologics | diagnostic-tech | orange | 2026-12-07 | Mylab Discovery Solutions |
+| The Sweet Change | food-tech | orange | 2026-12-07 | Stevia India |
+| Quipu | ai-agent | black | 2026-12-07 | none found |
+| Moving Tech | ride-hailing | black | 2026-12-07 | none found |
+| Interlatent | ai-video | orange | 2026-12-07 | Videonetics |
