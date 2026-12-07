@@ -3986,3 +3986,6 @@
 | Cactus Compute | vision-ai | black | 2026-12-06 | none found |
 | HyMath | ai-research | black | 2026-12-06 | none found |
 | Deliverability.ai | email-deliverability | orange | 2026-12-06 | Netcore |
+| Trackk | fintech | orange | 2026-12-07 | Groww |
+| Microdrama | ai-entertainment | orange | 2026-12-07 | TVF (The Viral Fever) |
+| 4baseCare | health-tech | orange | 2026-12-07 | Strand Life Sciences |
