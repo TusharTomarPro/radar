@@ -4028,3 +4028,46 @@
 | Quipu | ai-agent | black | 2026-12-07 | none found |
 | Moving Tech | ride-hailing | black | 2026-12-07 | none found |
 | Interlatent | ai-video | orange | 2026-12-07 | Videonetics |
+| Offiz | ai-agent | black | 2026-12-08 | none found |
+| Signal | content-marketing | black | 2026-12-08 | none found |
+| DevsDream | dev-tools | black | 2026-12-08 | none found |
+| Wakerig | ai-infrastructure | black | 2026-12-08 | none found |
+| Athletica | fitness-tech | orange | 2026-12-08 | Cult.fit |
+| Deckbell | issue-tracker | orange | 2026-12-08 | Zoho Sprints |
+| Gopu | ai-assistant | orange | 2026-12-08 | Peppertype.ai |
+| Issued | support-ticketing | orange | 2026-12-08 | Zoho Desk |
+| Nimbra | email-client | black | 2026-12-08 | none found |
+| Agent+ | sales-automation | orange | 2026-12-08 | Freshworks (Freshchat) |
+| Postatron | ai-agent | orange | 2026-12-08 | Social Champ |
+| Zetdva | health-tech | black | 2026-12-08 | none found |
+| AdFusion AI | ad-tech | black | 2026-12-08 | none found |
+| Pen Buddy | ai-note-taking | black | 2026-12-08 | none found |
+| Agnost AI | ai-agent | black | 2026-12-08 | none found |
+| Seekflo | sales-automation | orange | 2026-12-08 | Exotel |
+| Veurone | edtech | black | 2026-12-08 | none found |
+| Zo Cloud | ai-infrastructure | black | 2026-12-08 | none found |
+| Sonura | music-production | orange | 2026-12-08 | BandLab |
+| Concourse | fintech ai-agent | black | 2026-12-08 | none found |
+| Aux Browser | ai-browser | black | 2026-12-08 | none found |
+| Mito Health | health-tech | orange | 2026-12-08 | Practo |
+| Edie | ai-video | orange | 2026-12-08 | InVideo |
+| Chord | ai-coding | black | 2026-12-08 | none found |
+| Magic Patterns | ai-design | black | 2026-12-08 | none found |
+| LinkedClient | sales-automation | black | 2026-12-08 | none found |
+| Reflex | ai-automation | orange | 2026-12-08 | Automation Anywhere |
+| Callhome | dev-tools | black | 2026-12-08 | none found |
+| ResolveX | knowledge-management | orange | 2026-12-08 | Zoho Notebook |
+| Coredence | ai-memory | black | 2026-12-08 | none found |
+| Sayo | ai-translation | orange | 2026-12-08 | Reverie Language Technologies |
+| KidWarden | parental-control | black | 2026-12-08 | none found |
+| Loopback Inbox | customer-support | orange | 2026-12-08 | Freshdesk |
+| Hestia | ai-productivity | black | 2026-12-08 | none found |
+| ProhostAI | ai-agent | black | 2026-12-08 | none found |
+| Coemic | audio-comics | black | 2026-12-08 | none found |
+| Makelead | sales-automation | orange | 2026-12-08 | LeadSquared |
+| Skyflo | ai-assistant | black | 2026-12-08 | none found |
+| EarnedStats | revenue-attribution | orange | 2026-12-08 | MoEngage |
+| Kitsune | vpn-client | black | 2026-12-08 | none found |
+| Andromeda Surgical | medtech | black | 2026-12-08 | none found |
+| Plooi | devops | black | 2026-12-08 | none found |
+| PrettyJobs | hr-tech | orange | 2026-12-08 | Talview |
