@@ -4071,3 +4071,27 @@
 | Andromeda Surgical | medtech | black | 2026-12-08 | none found |
 | Plooi | devops | black | 2026-12-08 | none found |
 | PrettyJobs | hr-tech | orange | 2026-12-08 | Talview |
+| Quiver | ai-newsreader | orange | 2026-12-08 | Dailyhunt |
+| Nori | ai-agent | black | 2026-12-08 | none found |
+| Bites | food-tech | black | 2026-12-08 | none found |
+| Remix | workflow-automation | black | 2026-12-08 | none found |
+| Shotmaxxing | ai-agent | black | 2026-12-08 | none found |
+| Suncly | ai-agent | black | 2026-12-08 | none found |
+| Shotik | growth-ai | orange | 2026-12-08 | MoEngage |
+| Triagic | support-ai | orange | 2026-12-08 | Zoho Desk |
+| Exaflop | ai-agent | black | 2026-12-08 | none found |
+| OpenBorg | ai-agent | black | 2026-12-08 | none found |
+| simpane | dev-tools | black | 2026-12-08 | none found |
+| Cohere | speech-to-text | orange | 2026-12-08 | Vernacular.ai |
+| Yarkr | ai-marketplace | black | 2026-12-08 | none found |
+| Encoded Brands | brand-tech | black | 2026-12-08 | none found |
+| Blitztask | ai-assistant | orange | 2026-12-08 | Haptik |
+| Intent | ai-agent | black | 2026-12-08 | none found |
+| PaidPost | creator-marketing | orange | 2026-12-08 | Plixxo |
+| Artie | data-catalog | black | 2026-12-08 | none found |
+| Klabbet | edge-ai | orange | 2026-12-08 | AI4Bharat |
+| Alta | clean-tech | black | 2026-12-08 | none found |
+| PC Reboot | e-waste | orange | 2026-12-08 | Computer Aid India |
+| ContextPath | ai-automation | orange | 2026-12-08 | Nividous |
+| CBCatalyst | manufacturing-marketplace | orange | 2026-12-08 | Moglix |
+| Relsym Solutions | semiconductor-analytics | black | 2026-12-08 | none found |

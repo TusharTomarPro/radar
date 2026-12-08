@@ -385,3 +385,219 @@
 - India fit note: The model relies on reliable broadband for video uploads and a recruiter culture comfortable with AI‑driven shortlisting, which are growing in India but may still face resistance in smaller firms.
 - Badge guess: orange
 
+## Quiver
+- Source article: [Quiver debuts a newsreader that uses AI to organize articles by topic](https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/) (TechCrunch)
+- Category: ai-newsreader
+- What it does: Quiver's app aggregates news articles, podcasts, videos, and social media posts into a single timeline and uses on‑device AI to sort and filter content by topic.
+- Likely revenue model: A freemium model with a paid subscription for advanced AI filtering, personalized recommendations, and an ad‑supported free tier.
+- India equivalent: Dailyhunt
+- India fit note: The concept relies on high‑end smartphones capable of on‑device AI processing and users comfortable with a unified content feed; while smartphone penetration is high, performance may be limited on lower‑spec devices common in India.
+- Badge guess: orange
+
+## Nori
+- Source article: [Nori launches an AI agent to help families manage their everyday lives](https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/) (TechCrunch)
+- Category: ai-agent
+- What it does: SuperNori is an AI‑driven virtual assistant that helps families with daily chores such as meal planning, grocery ordering, phone calls, and document organization.
+- Likely revenue model: A subscription‑based model for households combined with transaction fees or affiliate commissions on grocery orders and partner services.
+- India equivalent: none found
+- India fit note: Success depends on high broadband/mobile data usage, widespread comfort with AI‑driven voice interactions, and seamless integration with local grocery and payment platforms, which are still uneven across Indian households.
+- Badge guess: black
+
+## Bites
+- Source article: [Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million](https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/) (TechCrunch)
+- Category: food-tech
+- What it does: Bites offers an AI‑native app that lets consumers order food directly from restaurants, using chat assistants like ChatGPT instead of third‑party delivery platforms. It aims to cut out marketplace fees by connecting diners straight to the eatery.
+- Likely revenue model: Charges restaurants a commission on each order and may also earn from delivery fees or premium subscription services for restaurants.
+- India equivalent: none found
+- India fit note: The model relies on widespread use of AI chat assistants and restaurants handling their own logistics, which may be slower to adopt in India where marketplace platforms dominate and many eateries lack the tech infrastructure for direct ordering.
+- Badge guess: black
+
+## Remix
+- Source article: [Remix 2.0](https://www.producthunt.com/products/remix-9) (Product Hunt)
+- Category: workflow-automation
+- What it does: Remix provides a platform where on‑demand agents (human or AI) execute product development steps—research, testing, shipping—directly within your live application.
+- Likely revenue model: Charges SaaS subscription fees per active seat or per transaction, possibly with a marketplace take‑rate on agent payouts.
+- India equivalent: none found
+- India fit note: The model relies on a mature gig‑economy of specialized product agents and seamless API integration, which are still nascent in India; limited availability of vetted experts could hinder adoption.
+- Badge guess: black
+
+## Shotmaxxing
+- Source article: [Shotmaxxing](https://www.producthunt.com/products/shotmaxxing) (Product Hunt)
+- Category: ai-agent
+- What it does: Shotmaxxing provides a screen‑recording tool that captures the interactions of AI agents, automatically generating demo videos of their workflows.
+- Likely revenue model: A subscription‑based SaaS model, charging users per seat or per month for access to recording, storage, and editing features.
+- India equivalent: none found
+- India fit note: The product relies on widespread adoption of autonomous AI agents and seamless integration with desktop environments, which are still nascent in many Indian enterprises; additionally, consistent high‑speed internet for uploading large video files may be a barrier.
+- Badge guess: black
+
+## Suncly
+- Source article: [Suncly for Agent Tool Assurance](https://www.producthunt.com/products/suncly) (Product Hunt)
+- Category: ai-agent
+- What it does: Suncly provides a verification platform that tests and monitors the behavior of tools used by AI agents, ensuring they perform as expected.
+- Likely revenue model: Subscription‑based SaaS pricing, possibly tiered by number of tools monitored or verification runs per month.
+- India equivalent: none found
+- India fit note: The product assumes a mature ecosystem of AI agents that rely on external tools, which is still nascent in India; limited adoption and lack of standardized tool‑integration practices could hinder immediate demand.
+- Badge guess: black
+
+## Shotik
+- Source article: [Shotik](https://www.producthunt.com/products/shotik) (Product Hunt)
+- Category: growth-ai
+- What it does: Shotik provides an AI-powered growth engineer that automates acquisition, activation, and retention tactics for mobile and web apps. It analyses user data and recommends or executes growth experiments in real time.
+- Likely revenue model: Subscription SaaS pricing, likely tiered by monthly active users or number of experiments run, with an enterprise plan for custom integrations.
+- India equivalent: MoEngage
+- India fit note: The model relies on robust user data pipelines and real‑time analytics, which Indian app developers already have access to, but adoption may be limited by data‑privacy regulations and the need for integration with local ad networks.
+- Badge guess: orange
+
+## Triagic
+- Source article: [Triagic](https://www.producthunt.com/products/triagic) (Product Hunt)
+- Category: support-ai
+- What it does: Triagic uses generative AI to automatically investigate and analyze support tickets within a company's own systems, surfacing root causes and suggested resolutions.
+- Likely revenue model: A SaaS subscription priced per active user or per ticket volume, possibly with tiered plans for enterprise features.
+- India equivalent: Zoho Desk
+- India fit note: The product relies on AI-driven text analysis and integration with existing ticketing platforms, which are already common in Indian enterprises, so the model should work well in India.
+- Badge guess: orange
+
+## Exaflop
+- Source article: [Exaflop by Luminal](https://www.producthunt.com/products/exaflop-by-luminal) (Product Hunt)
+- Category: ai-agent
+- What it does: Exaflop launches a swarm of autonomous coding agents that generate code and automatically verify their output. The agents collaborate to catch errors and improve code quality in real time.
+- Likely revenue model: Subscription‑based SaaS pricing per developer seat or usage tier.
+- India equivalent: none found
+- India fit note: The model relies on high‑speed cloud compute and a culture of continuous integration, which are available in major Indian tech hubs but may be limited for smaller firms lacking robust dev‑ops pipelines.
+- Badge guess: black
+
+## OpenBorg
+- Source article: [OpenBorg](https://www.producthunt.com/products/openborg) (Product Hunt)
+- Category: ai-agent
+- What it does: OpenBorg spins up a dedicated Linux desktop environment for each AI agent, letting the agent operate with a full GUI and allowing a human to take control of that desktop at any time.
+- Likely revenue model: Subscription‑based SaaS pricing per desktop instance or per compute hour, possibly with tiered plans for enterprise features.
+- India equivalent: none found
+- India fit note: The service relies on robust cloud‑based Linux desktop virtualization and high‑speed internet, which are available in India but may be cost‑prohibitive for many users, and the market for AI agents with GUI hand‑off is still nascent.
+- Badge guess: black
+
+## simpane
+- Source article: [simpane](https://www.producthunt.com/products/simpane) (Product Hunt)
+- Category: dev-tools
+- What it does: Provides iOS Simulator and Android Emulator that run directly in the terminal, letting developers test mobile apps without a GUI.
+- Likely revenue model: Likely a subscription or paid license model with a free tier for basic usage.
+- India equivalent: none found
+- India fit note: Requires macOS for iOS simulation and Xcode, which are less common among Indian developers due to hardware costs, and assumes familiarity with terminal‑based workflows that may not be widespread.
+- Badge guess: black
+
+## Cohere
+- Source article: [Cohere Transcribe 2](https://www.producthunt.com/products/cohere-2) (Product Hunt)
+- Category: speech-to-text
+- What it does: Offers an open-weight automatic speech recognition model that delivers transcriptions with word-level timestamps, packaged as a lightweight 450M‑parameter Nano model.
+- Likely revenue model: Charges developers and enterprises on a usage‑based API model (e.g., per minute of audio processed) with tiered subscription plans.
+- India equivalent: Vernacular.ai
+- India fit note: The service relies on stable broadband and cloud compute, which are widely available in Indian tech hubs and call‑center ecosystems, but adoption may be slower in regions with limited internet bandwidth.
+- Badge guess: orange
+
+## Yarkr
+- Source article: [Yarkr](https://www.producthunt.com/products/yarkr) (Product Hunt)
+- Category: ai-marketplace
+- What it does: Yarkr offers a searchable marketplace of over 469,000 AI skills, agents, and MCP configurations that developers can integrate into their applications.
+- Likely revenue model: It likely charges a subscription or tiered access fee for premium search and usage, and may take a transaction commission on paid skill/agent sales.
+- India equivalent: none found
+- India fit note: The model relies on a mature ecosystem of AI developers and ready access to large language model APIs, which are growing in India but may still lag behind the volume of pre‑built skills available internationally.
+- Badge guess: black
+
+## Encoded Brands
+- Source article: [Encoded Brands](https://www.producthunt.com/products/encoded-brands) (Product Hunt)
+- Category: brand-tech
+- What it does: Provides a single, machine‑readable file that stores a brand's visual and linguistic guidelines, allowing AI agents and chatbots to stay on‑brand automatically.
+- Likely revenue model: Subscription SaaS where brands pay per month for access to the brand file editor, API calls, and usage tiers.
+- India equivalent: none found
+- India fit note: Success depends on widespread adoption of AI agents in marketing workflows and the habit of codifying brand guidelines digitally, which is still emerging in many Indian firms.
+- Badge guess: black
+
+## Blitztask
+- Source article: [Blitztask](https://www.producthunt.com/products/blitztask) (Product Hunt)
+- Category: ai-assistant
+- What it does: Blitztask lets users tell Lena what’s on their plate and automatically creates a personalized daily plan.
+- Likely revenue model: A freemium model with paid subscription tiers for advanced planning features and integrations.
+- India equivalent: Haptik
+- India fit note: Success depends on widespread adoption of AI‑driven personal assistants and seamless integration with local calendar and payment apps; while smartphone penetration is high, user comfort with sharing daily schedules with AI is still developing in India.
+- Badge guess: orange
+
+## Intent
+- Source article: [Intent](https://www.producthunt.com/products/intent-10) (Product Hunt)
+- Category: ai-agent
+- What it does: Intent lets developers launch and collaborate with AI coding agents in the cloud, all controllable from a mobile phone interface.
+- Likely revenue model: A subscription‑based SaaS model with tiered plans for individual developers and teams, possibly offering a free tier with limited usage.
+- India equivalent: none found
+- India fit note: The service relies on high‑speed mobile data and widespread cloud infrastructure, which are available in major Indian metros but may be limited in rural areas where connectivity is slower.
+- Badge guess: black
+
+## PaidPost
+- Source article: [paidpost](https://www.producthunt.com/products/paidpost) (Product Hunt)
+- Category: creator-marketing
+- What it does: PaidPost connects brands with authentic X creators to run sponsored posts directly on the platform. It streamlines campaign creation, creator selection, and payment.
+- Likely revenue model: Charges brands a commission or fee per sponsored post (or a subscription for campaign management tools).
+- India equivalent: Plixxo
+- India fit note: India has a large X user base and a thriving influencer ecosystem, so the model can work, but success depends on brands' willingness to allocate ad spend to X and creators' compliance with X's content policies.
+- Badge guess: orange
+
+## Artie
+- Source article: [Artie Catalog](https://www.producthunt.com/products/artie) (Product Hunt)
+- Category: data-catalog
+- What it does: Artie automatically maps data lineage, generating visual lineage diagrams in minutes for databases, warehouses, and pipelines.
+- Likely revenue model: Subscription‑based SaaS pricing per user or per data source tier.
+- India equivalent: none found
+- India fit note: Successful adoption requires mature data‑engineering practices and integrated data‑warehouse ecosystems, which are still emerging in many Indian enterprises.
+- Badge guess: black
+
+## Klabbet
+- Source article: [Local LLM development is here?](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/) (Hacker News (front page))
+- Category: edge-ai
+- What it does: Klabbet offers a platform that lets developers train, fine‑tune and run large language models locally on consumer‑grade hardware, removing reliance on cloud APIs.
+- Likely revenue model: It likely charges enterprises a subscription or usage‑based license for access to its SDK, model zoo, and support services.
+- India equivalent: AI4Bharat
+- India fit note: Local LLM deployment requires sufficient on‑device compute and stable broadband for model downloads; while high‑end smartphones exist in India, average hardware and data costs may limit mass adoption.
+- Badge guess: orange
+
+## Alta
+- Source article: [The US Needs Rare Earth Minerals. This Startup Has a Cleaner Way to Get Them](https://www.wired.com/story/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/) (Wired)
+- Category: clean-tech
+- What it does: Alta extracts rare‑earth minerals from electronic waste and refines them into high‑purity materials for magnets used in gadgets, defense and other industries.
+- Likely revenue model: It sells the refined rare‑earth powders or licenses the extraction technology to manufacturers and downstream users.
+- India equivalent: none found
+- India fit note: Scaling this model in India would require robust e‑waste collection networks, strict environmental permitting, and high‑precision processing facilities that are currently limited, making adoption challenging.
+- Badge guess: black
+
+## PC Reboot
+- Source article: [Your old desktop PC is more useful than you might think](https://www.engadget.com/2331622/old-desktop-pc-usefulness-explained/) (Engadget)
+- Category: e-waste
+- What it does: Transforms discarded desktop PCs into functional devices such as media servers, home labs, or low‑cost compute nodes, often using free open‑source software.
+- Likely revenue model: Earns money by selling refurbishment kits, charging a service fee for conversion, and offering premium support or cloud‑sync subscriptions.
+- India equivalent: Computer Aid India
+- India fit note: India has a large pool of unused PCs and a growing maker community, but inconsistent power supply, limited broadband in rural areas, and stricter e‑waste disposal regulations could hinder large‑scale adoption.
+- Badge guess: orange
+
+## ContextPath
+- Source article: [Exclusive: Ex-Meta Engineers Raise $6.5M To Help AI Keep Up with Changes At Work](https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/) (Crunchbase News)
+- Category: ai-automation
+- What it does: Provides a platform that analyses workplace processes to recommend which tasks can be automated and keeps deployed AI tools aligned with evolving business needs.
+- Likely revenue model: Charges enterprises a subscription fee, likely tiered by number of users or volume of tasks analyzed.
+- India equivalent: Nividous
+- India fit note: Success depends on mature AI/automation stacks and a culture of continuous process re‑engineering, which are still emerging in many Indian enterprises, especially SMBs.
+- Badge guess: orange
+
+## CBCatalyst
+- Source article: [Ex-Zetwerk Executive’s Startup CBCatalyst Acquired By Xometry](https://inc42.com/buzz/ex-zetwerk-executives-startup-cbcatalyst-acquired-by-xometry/) (Inc42)
+- Category: manufacturing-marketplace
+- What it does: An AI‑driven platform that matches product designers and buyers with manufacturers capable of producing custom parts, streamlining the sourcing process.
+- Likely revenue model: Earns a commission or transaction fee on each order facilitated through the platform, with optional subscription tiers for premium matching and analytics services.
+- India equivalent: Moglix
+- India fit note: Success depends on widespread digital procurement habits and reliable logistics/quality‑verification infrastructure, which are still uneven across Indian SMEs, though adoption is accelerating.
+- Badge guess: orange
+
+## Relsym Solutions
+- Source article: [What is Relsym Solutions? IIT Bombay professor’s startup to develop technology that can predict chip ageing](https://www.livemint.com/companies/news/what-is-relsym-solutions-iit-bombay-professor-s-startup-to-develop-technology-that-can-predict-chip-ageing-11796752724709.html) (LiveMint Companies)
+- Category: semiconductor-analytics
+- What it does: Develops physics‑based software that models and predicts the ageing and reliability degradation of semiconductor chips, enabling designers to forecast lifespan and performance loss.
+- Likely revenue model: Licenses the software (or subscription access) to chip manufacturers, design houses, and fab services, possibly supplemented by consulting and custom integration fees.
+- India equivalent: none found
+- India fit note: The solution relies on a mature semiconductor design and manufacturing ecosystem, which is still nascent in India; limited local fabs and design services may slow adoption.
+- Badge guess: black
+
