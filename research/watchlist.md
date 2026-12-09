@@ -4095,3 +4095,44 @@
 | ContextPath | ai-automation | orange | 2026-12-08 | Nividous |
 | CBCatalyst | manufacturing-marketplace | orange | 2026-12-08 | Moglix |
 | Relsym Solutions | semiconductor-analytics | black | 2026-12-08 | none found |
+| Sphere | nutrition-app | orange | 2026-12-09 | HealthifyMe |
+| Termi | dev-tools | black | 2026-12-09 | none found |
+| Doan | ai-coding | black | 2026-12-09 | none found |
+| GrowDesk | ai-assistant | black | 2026-12-09 | none found |
+| Typist | voice-keyboard | orange | 2026-12-09 | Reliance Jio (Hinglish Keyboard) |
+| Bothy | privacy-browser | black | 2026-12-09 | none found |
+| Rowel | secrets-manager | black | 2026-12-09 | none found |
+| Agent Bridge | ai-agent | black | 2026-12-09 | none found |
+| MailManager | email-automation | black | 2026-12-09 | none found |
+| Switch for Claude | ai-tools | black | 2026-12-09 | none found |
+| Amnify | devsecops | orange | 2026-12-09 | Appknox |
+| Context Link | workflow integration | orange | 2026-12-09 | Zoho Flow |
+| Haiva | ai-companion | black | 2026-12-09 | none found |
+| Slatebox | visual-collab | black | 2026-12-09 | none found |
+| Blutui | ai-webdev | orange | 2026-12-09 | Builder.ai |
+| Kitvas | design-ai | black | 2026-12-09 | none found |
+| Gramec | music-streaming | black | 2026-12-09 | none found |
+| Motionmallow | ai-video | orange | 2026-12-09 | InVideo |
+| CloudSwap | multi-cloud | black | 2026-12-09 | none found |
+| Unison | device-sync | black | 2026-12-09 | none found |
+| ForeverLink | gaming-profile | black | 2026-12-09 | none found |
+| Trove | career-tech | orange | 2026-12-09 | Talview |
+| Lockwave | radio-discovery | black | 2026-12-09 | none found |
+| powerlifter.tech | fitness-tech | black | 2026-12-09 | none found |
+| StatsRaven | analytics | black | 2026-12-09 | none found |
+| ReleaseBase | devops | black | 2026-12-09 | none found |
+| FluidCut | ai-video | black | 2026-12-09 | none found |
+| hivemon | dev-tools | black | 2026-12-09 | none found |
+| E-ROE | web-audit | black | 2026-12-09 | none found |
+| Invenio | ai-search | black | 2026-12-09 | none found |
+| Player Roots | sports-tech | black | 2026-12-09 | none found |
+| Mina | ai-sales | orange | 2026-12-09 | Verloop.io |
+| Little Snitch | network-security | black | 2026-12-09 | none found |
+| AirAss | voice-ai | black | 2026-12-09 | none found |
+| Nekomi | ai-subtitles | black | 2026-12-09 | none found |
+| Lenz | ai-productivity | black | 2026-12-09 | none found |
+| Vevos | ai-agent | black | 2026-12-09 | none found |
+| Whalesync | ai-automation | orange | 2026-12-09 | Zoho Flow |
+| Daemonless.io | container-runtime | black | 2026-12-09 | none found |
+| Emergent | ai-agent | orange | 2026-12-09 | InVideo |
+| Ladoo | memory-books | orange | 2026-12-09 | Storybook |
