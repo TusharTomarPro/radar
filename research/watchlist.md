@@ -4136,3 +4136,15 @@
 | Daemonless.io | container-runtime | black | 2026-12-09 | none found |
 | Emergent | ai-agent | orange | 2026-12-09 | InVideo |
 | Ladoo | memory-books | orange | 2026-12-09 | Storybook |
+| Foil | bot-management | black | 2026-12-10 | none found |
+| AgentPhone | ai-agent | orange | 2026-12-10 | Exotel |
+| Citable | ai-marketing | orange | 2026-12-10 | AdCreative.ai |
+| HoverScribble | screen-annotation | black | 2026-12-10 | none found |
+| Canaryfile | secure-file-transfer | black | 2026-12-10 | none found |
+| DomainsProject.org | domain-tools | orange | 2026-12-10 | BigRock |
+| Olo | linux-desktop | black | 2026-12-10 | none found |
+| Scam Fighter Game | edutainment | black | 2026-12-10 | none found |
+| Ex-Bot | relationship-tech | black | 2026-12-10 | none found |
+| Bee Eclipse | ai-assistant | black | 2026-12-10 | none found |
+| Curium | ai-marketing | orange | 2026-12-10 | AdCreative.ai |
+| Oolka | ai-fintech | orange | 2026-12-10 | Walnut |
