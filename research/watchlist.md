@@ -4148,3 +4148,40 @@
 | Bee Eclipse | ai-assistant | black | 2026-12-10 | none found |
 | Curium | ai-marketing | orange | 2026-12-10 | AdCreative.ai |
 | Oolka | ai-fintech | orange | 2026-12-10 | Walnut |
+| Sunflower | email-ai | black | 2026-12-10 | none found |
+| Conduct | ai-modernization | black | 2026-12-10 | none found |
+| Trunk | ci-cd | black | 2026-12-10 | none found |
+| Encore | ai-agent | black | 2026-12-10 | none found |
+| Global Weather Data | weather-api | orange | 2026-12-10 | Skymet Weather Services |
+| Writesonic | ai-marketing | black | 2026-12-10 | none found |
+| Programmable Tooltip for Mac | productivity | black | 2026-12-10 | none found |
+| Tavus | ai-kiosk | black | 2026-12-10 | none found |
+| Nawtara | music-tech | black | 2026-12-10 | none found |
+| Gemini Minis | ai-agent | black | 2026-12-10 | none found |
+| Arena | ai-competition | orange | 2026-12-10 | Analytics Vidhya |
+| PocketRoll 35 | mobile-photography | black | 2026-12-10 | none found |
+| Spark | design-tools | black | 2026-12-10 | none found |
+| TakTakBeam | file-sharing | black | 2026-12-10 | none found |
+| Bond | ai-assistant | black | 2026-12-10 | none found |
+| SendMQ | developer-tools | black | 2026-12-10 | none found |
+| Sky | travel-ai | black | 2026-12-10 | none found |
+| Baton | ai-assistant | black | 2026-12-10 | none found |
+| Laminary | ai-devops | black | 2026-12-10 | none found |
+| Recap | session-replay | black | 2026-12-10 | none found |
+| Dicta | voice-assistant | orange | 2026-12-10 | Vernacular.ai |
+| Crew Chief | ai-agent | black | 2026-12-10 | none found |
+| Smooth AI | ai-assistant | black | 2026-12-10 | none found |
+| Paranormal Activity Monitor | devops-tool | black | 2026-12-10 | none found |
+| camelRun | ai-agent | black | 2026-12-10 | none found |
+| Ink | ai-editing | black | 2026-12-10 | none found |
+| Theta | social-network | black | 2026-12-10 | none found |
+| iDroid | cross-platform | black | 2026-12-10 | none found |
+| Gradient | hvac | black | 2026-12-10 | none found |
+| Flora | creative-ai | black | 2026-12-10 | none found |
+| Lenora Health | benefits-tech | orange | 2026-12-10 | MediBuddy |
+| Freshleaf Tea | premium-tea | orange | 2026-12-10 | Vahdam Tea |
+| The Healthy Binge | healthy-snacks | orange | 2026-12-10 | Snackible |
+| Fireflies.ai | ai-assistant | orange | 2026-12-10 | Avoma |
+| Buna | heritage-textiles | orange | 2026-12-10 | Buna |
+| NuSummit | cloud-orchestration | orange | 2026-12-10 | TCS |
+| Mistral | auto-simulation | black | 2026-12-10 | none found |
