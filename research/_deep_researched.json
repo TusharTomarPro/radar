@@ -11496,5 +11496,113 @@
     "india_cost_estimate": "\u20b912\u201120\u202flakh for a 6\u201112\u202fmonth MVP and small team (3\u20115 engineers, cloud/AI API usage, basic legal/compliance costs).",
     "risk_score": 6,
     "risk_reasoning": "The black badge reflects uncertainty about market demand and product\u2011market fit in India. Regulatory compliance is moderate due to data\u2011localisation rules, but the capital requirement is low, keeping the financial risk manageable. The combination of unknown demand and regulatory overhead yields a mid\u2011range risk score."
+  },
+  "velocity-radar::2026-09-25": {
+    "company": "Velocity Radar",
+    "category": "dev-analytics",
+    "revised_badge": "black",
+    "competitor_status": "unclear",
+    "regulatory_flag": "moderate \u2013 Indian data\u2011localisation rules (e.g., the Personal Data Protection Bill draft) may require storing user\u2011level telemetry data on servers located in India, adding compliance overhead.",
+    "capital_intensity": "low \u2013 the product is a SaaS analytics tool, asset\u2011light and can be built with a small engineering team and cloud services without heavy upfront capital.",
+    "known_numbers": "No public numbers were found specifically for Velocity Radar. The search returned unrelated figures: a generic \"Velocity\" SaaS reporting $127.5\u202fM revenue in 2026 and a different \"Muzzle Velocity Radar\" with $85,555 annual revenue, but neither can be confidently linked to the dev\u2011analytics startup.",
+    "india_cost_estimate": "\u20b910\u201115\u202flakh (\u2248\u202f$12\u201118\u202fk) for a 6\u201112\u202fmonth MVP and small team (2\u20114 engineers, a product manager, and cloud/hosting costs), assuming no paid marketing spend.",
+    "risk_score": 6,
+    "risk_reasoning": "The startup\u2019s viability is unclear from the evidence, and while there are no obvious direct competitors, the market niche is narrow and may be structurally underserved. Moderate regulatory risk from data\u2011localisation requirements adds compliance cost, but the low capital intensity keeps the overall financial risk moderate, leading to a mid\u2011range risk score."
+  },
+  "evvery::2026-09-25": {
+    "company": "Evvery",
+    "category": "ai-assistant",
+    "revised_badge": "orange",
+    "competitor_status": "surviving",
+    "regulatory_flag": "none",
+    "capital_intensity": "low \u2013 an AI\u2011assistant SaaS is asset\u2011light and can be built with a small engineering team and cloud APIs, allowing early profitability.",
+    "known_numbers": "no public numbers found",
+    "india_cost_estimate": "\u20b970\u2011100\u202flakh for a 6\u201112\u202fmonth pilot (cloud/API usage ~\u20b95\u201110\u202flakh, 2\u20114 engineers + product/ops salaries ~\u20b960\u201190\u202flakh).",
+    "risk_score": 3,
+    "risk_reasoning": "Writesonic is alive and profitable, confirming a real competitor but also validating market demand. Indian regulations on AI content generation are minimal, and the business model is low\u2011capital\u2011intensive, making the venture relatively low\u2011risk."
+  },
+  "kliva::2026-09-25": {
+    "company": "Kliva",
+    "category": "fitness-tech",
+    "revised_badge": "orange",
+    "competitor_status": "surviving",
+    "regulatory_flag": "none",
+    "capital_intensity": "low",
+    "known_numbers": "Kliva reports annual revenue of $1,796,655 and an estimated valuation of $5,800,000 (2026). Total funding disclosed is $1,200,000. The company has 38 employees as of June\u202f2026. Fittr (the claimed competitor) has raised $16.97\u202fM across 5 rounds, with the most recent round on 11\u202fJun\u202f2026.",
+    "india_cost_estimate": "\u20b912\u201120\u202flakh for a 6\u201112\u202fmonth MVP and small core team (2\u20114 engineers, 1 product manager, cloud & API costs, basic marketing).",
+    "risk_score": 5,
+    "risk_reasoning": "An active competitor (Fittr) exists, but the market is not heavily regulated and the business model appears software\u2011centric and asset\u2011light, keeping capital needs low. The presence of a well\u2011funded rival raises competitive pressure, but low regulatory and capital intensity keep the overall risk moderate."
+  },
+  "memoire::2026-09-25": {
+    "company": "Memoire",
+    "category": "writing-assist",
+    "revised_badge": "black",
+    "competitor_status": "no-real-competitor-found",
+    "regulatory_flag": "none",
+    "capital_intensity": "low \u2013 the product is pure SaaS (software\u2011only, cloud\u2011hosted) and can be built with a small engineering team without inventory or logistics.",
+    "known_numbers": "Search results mention a company named \u201cMemorie\u201d (likely the same product) with $348.9\u202fM annual revenue in 2026, $85\u202fM ARR in 2026, and a $1.4\u202fB valuation in Q2\u202f2026. Another related entry \u201cMemorae\u201d shows $30\u202fK estimated monthly revenue in 2026. No explicit public numbers were found for a distinct \u201cMemoire\u201d writing\u2011assist startup.",
+    "india_cost_estimate": "\u20b912\u201120\u202flakh (\u2248\u202f$1.5\u20112.5\u202fk) for a 6\u201112\u202fmonth MVP in India \u2013 covering cloud hosting (\u2248\u202f\u20b93\u20115\u202flakh), salaries for 2\u20113 engineers and a product manager (\u2248\u202f\u20b97\u201112\u202flakh), and basic legal/compliance overhead (\u2248\u202f\u20b92\u202flakh).",
+    "risk_score": 3,
+    "risk_reasoning": "The evidence shows a sizable existing product with strong revenue, suggesting a viable market, while no direct Indian competitor was identified, implying low immediate competitive pressure. Regulatory exposure is minimal for a SaaS writing\u2011assist tool, and capital needs are low, making the venture relatively low\u2011risk, though the market may attract competitors soon."
+  },
+  "midipad::2026-09-25": {
+    "company": "MIDIpad",
+    "category": "music-tech",
+    "revised_badge": "orange",
+    "competitor_status": "surviving",
+    "regulatory_flag": "none",
+    "capital_intensity": "low",
+    "known_numbers": "no public numbers found",
+    "india_cost_estimate": "\u20b915-30 lakh for a 2-4 person team for 6-12 months plus cloud/API costs",
+    "risk_score": 5,
+    "risk_reasoning": "Search evidence found named surviving MIDI pad controllers in India (Akai MPK Mini MK3, Novation Launchpad Mini MK3, Akai LPD8, Korg nanoPAD2, etc.), so the no-competitor guess is revised to orange. No public revenue, valuation, funding, user count, or pricing figures for MIDIpad were found, and no obvious Indian regulatory wall or high capital intensity was identified; differentiation and execution remain the main risks."
+  },
+  "flybox::2026-09-25": {
+    "company": "Flybox",
+    "category": "neuro-tech",
+    "revised_badge": "black",
+    "competitor_status": "no-real-competitor-found",
+    "regulatory_flag": "moderate \u2013 would need clearance under the Drugs and Cosmetics Act (CDSCO) for any medical\u2011device classification and must comply with the Personal Data Protection Bill\u2019s data\u2011localisation rules.",
+    "capital_intensity": "high \u2013 neuro\u2011tech hardware (e.g., EEG/BCI devices) requires expensive R&D, prototyping, certification and manufacturing, making it a cash\u2011burn model.",
+    "known_numbers": "search evidence shows Flybox (a UK\u2011based modular insect\u2011farm startup) has raised $8.12\u202fM total funding, $400\u202fK seed, and reports ~$4.9\u202fM annual revenue (2026). No public financial or user metrics were found for a neuro\u2011tech version.",
+    "india_cost_estimate": "\u20b92.5\u20114.0\u202fcr for the first 6\u201112\u202fmonths (covers a small R&D team of 4\u20115 engineers, prototype hardware tooling, regulatory consulting, and cloud/AI services).",
+    "risk_score": 7,
+    "risk_reasoning": "The idea faces high capital requirements for hardware development and moderate regulatory hurdles for medical\u2011device approval and data localisation. While no direct competitor is evident, the lack of a proven market and the need for substantial upfront investment raise the overall risk."
+  },
+  "relium::2026-09-25": {
+    "company": "Relium",
+    "category": "data-ops",
+    "revised_badge": "orange",
+    "competitor_status": "surviving",
+    "regulatory_flag": "moderate \u2013 India\u2019s Personal Data Protection Bill (draft) mandates local storage for certain personal data, which could affect a data\u2011pipeline verification SaaS.",
+    "capital_intensity": "low \u2013 the product is pure SaaS, asset\u2011light and can be built with a small engineering team; profitability is reachable without heavy upfront spend.",
+    "known_numbers": "no public numbers found",
+    "india_cost_estimate": "\u20b912\u201120\u202flakh for 6\u201112\u202fmonths (cloud & API usage ~\u20b93\u20115\u202flakh, 2\u20113 senior engineers ~\u20b98\u201112\u202flakh, minimal ops & legal).",
+    "risk_score": 5,
+    "risk_reasoning": "The market already has several active players (Qodo, Graphite, etc.), so differentiation will be required. Regulatory exposure is moderate due to emerging data\u2011localisation rules, but the business model is low\u2011capital and SaaS\u2011centric, keeping financial risk modest. Combined, these factors place the overall risk at a mid\u2011range level."
+  },
+  "dokbot::2026-09-25": {
+    "company": "DokBot",
+    "category": "ai-support",
+    "revised_badge": "orange",
+    "competitor_status": "surviving",
+    "regulatory_flag": "none",
+    "capital_intensity": "low \u2013 the product is a pure SaaS help\u2011desk AI layer, requiring only cloud hosting and a small engineering team, so it can be bootstrapped to profitability.",
+    "known_numbers": "Annual revenue estimated at $256,665 and valuation around $821,328 (source: revenue & valuation snippet, no date beyond 2026). No disclosed funding rounds; company founded 2019 in the US.",
+    "india_cost_estimate": "\u20b910\u201115\u202flakh for a 6\u201112\u202fmonth pilot \u2013 covering cloud/API usage (\u2248\u20b93\u20115\u202flakh), salaries for 2\u20114 engineers & product manager (\u2248\u20b96\u20119\u202flakh), and minimal local legal/compliance overhead.",
+    "risk_score": 5,
+    "risk_reasoning": "DokBot faces a clear, well\u2011funded competitor (Zoho Desk) that is still thriving, which limits market capture. However, the business model is low\u2011capital, low\u2011regulatory SaaS, making entry relatively cheap. The modest revenue and lack of funding suggest limited traction, so the overall risk is moderate."
+  },
+  "kapshot::2026-09-25": {
+    "company": "Kapshot",
+    "category": "video-editing",
+    "revised_badge": "black",
+    "competitor_status": "no-real-competitor-found",
+    "regulatory_flag": "none",
+    "capital_intensity": "low \u2013 the product is pure software (macOS app), requiring only a small dev team and modest cloud/storage costs, making it bootstrappable.",
+    "known_numbers": "All\u2011time revenue reported as $19 (TrustMRR); no public valuation, funding, or user\u2011count data found.",
+    "india_cost_estimate": "\u20b912\u201120\u202flakh for 6\u201112\u202fmonths (\u2248\u202f$1.5\u20112.5\u202fk), covering 2\u20113 engineers, basic cloud storage/compute, and minimal overhead; no paid marketing budget included.",
+    "risk_score": 3,
+    "risk_reasoning": "The search evidence shows virtually no direct competitors in India, indicating a clear market gap. Regulatory exposure is negligible for a software\u2011only screen\u2011recorder, and the low capital intensity means the venture can be launched with modest funding. The only downside is the lack of traction data (revenue $19), which adds uncertainty but does not outweigh the overall low\u2011risk profile."
   }
 }
