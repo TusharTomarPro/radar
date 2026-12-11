@@ -4185,3 +4185,32 @@
 | Buna | heritage-textiles | orange | 2026-12-10 | Buna |
 | NuSummit | cloud-orchestration | orange | 2026-12-10 | TCS |
 | Mistral | auto-simulation | black | 2026-12-10 | none found |
+| Plivo | tts | orange | 2026-12-11 | Vernacular.ai |
+| frugl | ai-devtools | black | 2026-12-11 | none found |
+| Claude Duet | ai-assistant | black | 2026-12-11 | none found |
+| Pane | desktop-art | black | 2026-12-11 | none found |
+| Vibe Kids | edtech | orange | 2026-12-11 | WhiteHat Jr |
+| OpenNetMeter | network-monitor | black | 2026-12-11 | none found |
+| Nico | ai-assistant | black | 2026-12-11 | none found |
+| Altertable.ai | ai-agent | black | 2026-12-11 | none found |
+| Texthyper | read-it-later | black | 2026-12-11 | none found |
+| Upstage | ai-agent | orange | 2026-12-11 | AI21 Labs |
+| TouchBar Layers | dev-tools | black | 2026-12-11 | none found |
+| Skywall | digital-wellbeing | black | 2026-12-11 | none found |
+| Brandfetch | brand-data | black | 2026-12-11 | none found |
+| Hronika | ai-agent | black | 2026-12-11 | none found |
+| Upcycle | fitness-tech | black | 2026-12-11 | none found |
+| Sarastus | health-tech | black | 2026-12-11 | none found |
+| Nitrobase | backend-as-a-service | black | 2026-12-11 | none found |
+| Tacit | voice-ai | black | 2026-12-11 | none found |
+| Lumo Code | ai-coding | black | 2026-12-11 | none found |
+| Mopan | ai-art | black | 2026-12-11 | none found |
+| Underlay | dev-tools | black | 2026-12-11 | none found |
+| Artex | cybersecurity | orange | 2026-12-11 | Lucideus (now Safe Security) |
+| CodeGraph | developer-tools | black | 2026-12-11 | none found |
+| Grandma Kitchen | experience-dining | black | 2026-12-11 | none found |
+| Zyphra | code-generation | black | 2026-12-11 | none found |
+| Playdate Crank Social | handheld-social | black | 2026-12-11 | none found |
+| ZFunds | wealthtech | orange | 2026-12-11 | Groww |
+| Parkobot | parking-tech | orange | 2026-12-11 | Park+ (by OYO) |
+| Sans AI | anti-scraping | black | 2026-12-11 | none found |
