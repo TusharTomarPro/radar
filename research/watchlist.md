@@ -4214,3 +4214,9 @@
 | ZFunds | wealthtech | orange | 2026-12-11 | Groww |
 | Parkobot | parking-tech | orange | 2026-12-11 | Park+ (by OYO) |
 | Sans AI | anti-scraping | black | 2026-12-11 | none found |
+| Behavly | analytics | orange | 2026-12-12 | MoEngage |
+| Superintendent | ai-analytics | black | 2026-12-12 | none found |
+| Clarify | sales-intelligence | orange | 2026-12-12 | LeadSquared |
+| Pesto | devops-tools | black | 2026-12-12 | none found |
+| RNG Detector | research-tools | black | 2026-12-12 | none found |
+| Portable Markdown | markdown-tool | black | 2026-12-12 | none found |
