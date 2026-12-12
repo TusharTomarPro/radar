@@ -4220,3 +4220,31 @@
 | Pesto | devops-tools | black | 2026-12-12 | none found |
 | RNG Detector | research-tools | black | 2026-12-12 | none found |
 | Portable Markdown | markdown-tool | black | 2026-12-12 | none found |
+| Skylight Buddy | kid-tech | orange | 2026-12-12 | Miko |
+| SoloRiff | ai-sales | black | 2026-12-12 | none found |
+| SidePulse | ai-agent | black | 2026-12-12 | none found |
+| Roma | ai-agent | black | 2026-12-12 | none found |
+| PdfMaker | design-tools | black | 2026-12-12 | none found |
+| Tickabee | social-scheduling | orange | 2026-12-12 | Zoho Social |
+| Tappla | media-tech | black | 2026-12-12 | none found |
+| Veinote | music-collaboration | black | 2026-12-12 | none found |
+| Weaver | ai-assistant | black | 2026-12-12 | none found |
+| Wenya | meeting-scheduling | black | 2026-12-12 | none found |
+| Pocket Clear | expense-tracker | orange | 2026-12-12 | Walnut |
+| Hipshot | mobile-accessory | black | 2026-12-12 | none found |
+| POKO | pet-tech | black | 2026-12-12 | none found |
+| BugSnap | bug-tracking | black | 2026-12-12 | none found |
+| KanaSensei | language-edtech | black | 2026-12-12 | none found |
+| Tabifai | ai-scraping | black | 2026-12-12 | none found |
+| Echoes | voice-ai | orange | 2026-12-12 | Uniphore |
+| Horin | calendar-app | orange | 2026-12-12 | Zoho Calendar |
+| Floodlight | visual-search | black | 2026-12-12 | none found |
+| ScreenFit | meeting-tools | black | 2026-12-12 | none found |
+| SnapDraw | ai-agent | black | 2026-12-12 | none found |
+| TableTop-Beamer | augmented-reality | orange | 2026-12-12 | PlayShifu |
+| WhereWeLive | relocation-tech | black | 2026-12-12 | none found |
+| Egron | firewall | black | 2026-12-12 | none found |
+| PWB | p2p-internet | black | 2026-12-12 | none found |
+| Clarke Letters Digitization | crowdsourced transcription | black | 2026-12-12 | none found |
+| Razorpay Rize | legal-tech | orange | 2026-12-12 | IndiaFilings |
+| Nexera.Health | health-tech | black | 2026-12-12 | none found |
