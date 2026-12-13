@@ -1,7 +1,7 @@
 # Top 20 Shortlist
-_Generated 2026-12-12 16:12 UTC -- auto-updated after every deep-research pass._
+_Generated 2026-12-13 15:11 UTC -- auto-updated after every deep-research pass._
 
-Ranked by risk score (lower = more promising) out of 999 companies deep-researched so far, 4195 tracked total.
+Ranked by risk score (lower = more promising) out of 1009 companies deep-researched so far, 4233 tracked total.
 
 ---
 
@@ -185,7 +185,25 @@ Ranked by risk score (lower = more promising) out of 999 companies deep-research
 
 ---
 
-## 11. Tweet.app -- LOW RISK (3/10)
+## 11. Muju Earth -- LOW RISK (2/10)
+
+**Category:** agri-tech  
+**Badge:** black  
+**Competitor status:** no-real-competitor-found  
+**Regulatory:** none  
+**Capital intensity:** low  
+**Known numbers:** no public numbers found  
+**India cost estimate:** ₹8-15 lakh for an MVP + small team (3 people) and basic cloud/API costs for 6‑12 months  
+
+**AI reasoning:** Muju Earth has no identified Indian agri‑tech competitor, faces no major regulatory barriers (the device is a simple hardware tool), and requires minimal capital outlay for a small team and cloud services, making the venture low‑risk despite its early stage.
+
+**Your notes:** _(none added yet -- click through from the dashboard to add your take)_
+
+[Full research file](companies/muju-earth/2026-09-25-research.md) -- [Add notes](companies/muju-earth/your-notes.md)
+
+---
+
+## 12. Tweet.app -- LOW RISK (3/10)
 
 **Category:** microblogging  
 **Badge:** black  
@@ -203,7 +221,7 @@ Ranked by risk score (lower = more promising) out of 999 companies deep-research
 
 ---
 
-## 12. Snitch -- LOW RISK (3/10)
+## 13. Snitch -- LOW RISK (3/10)
 
 **Category:** hr-tech  
 **Badge:** black  
@@ -221,7 +239,7 @@ Ranked by risk score (lower = more promising) out of 999 companies deep-research
 
 ---
 
-## 13. Sidebranch -- LOW RISK (3/10)
+## 14. Sidebranch -- LOW RISK (3/10)
 
 **Category:** dev-tools  
 **Badge:** black  
@@ -239,7 +257,7 @@ Ranked by risk score (lower = more promising) out of 999 companies deep-research
 
 ---
 
-## 14. cmmnts -- LOW RISK (3/10)
+## 15. cmmnts -- LOW RISK (3/10)
 
 **Category:** comment-platform  
 **Badge:** black  
@@ -257,7 +275,7 @@ Ranked by risk score (lower = more promising) out of 999 companies deep-research
 
 ---
 
-## 15. Grove -- LOW RISK (3/10)
+## 16. Grove -- LOW RISK (3/10)
 
 **Category:** developer-tools  
 **Badge:** black  
@@ -275,7 +293,7 @@ Ranked by risk score (lower = more promising) out of 999 companies deep-research
 
 ---
 
-## 16. Thaw -- LOW RISK (3/10)
+## 17. Thaw -- LOW RISK (3/10)
 
 **Category:** productivity  
 **Badge:** black  
@@ -293,7 +311,7 @@ Ranked by risk score (lower = more promising) out of 999 companies deep-research
 
 ---
 
-## 17. Roadie -- LOW RISK (3/10)
+## 18. Roadie -- LOW RISK (3/10)
 
 **Category:** audio-utility  
 **Badge:** black  
@@ -311,7 +329,7 @@ Ranked by risk score (lower = more promising) out of 999 companies deep-research
 
 ---
 
-## 18. BrickForgerAI -- LOW RISK (3/10)
+## 19. BrickForgerAI -- LOW RISK (3/10)
 
 **Category:** generative-ai  
 **Badge:** black  
@@ -329,7 +347,7 @@ Ranked by risk score (lower = more promising) out of 999 companies deep-research
 
 ---
 
-## 19. at8pm -- LOW RISK (3/10)
+## 20. at8pm -- LOW RISK (3/10)
 
 **Category:** journaling  
 **Badge:** black  
@@ -344,23 +362,5 @@ Ranked by risk score (lower = more promising) out of 999 companies deep-research
 **Your notes:** _(none added yet -- click through from the dashboard to add your take)_
 
 [Full research file](companies/at8pm/2026-09-05-research.md) -- [Add notes](companies/at8pm/your-notes.md)
-
----
-
-## 20. Ponytail -- LOW RISK (3/10)
-
-**Category:** low-code  
-**Badge:** black  
-**Competitor status:** no-real-competitor-found  
-**Regulatory:** moderate – the Personal Data Protection Bill (proposed) and existing data‑localisation requirements for SaaS could impose compliance overhead.  
-**Capital intensity:** low – a low‑code SaaS is software‑only, asset‑light, and can scale with modest cloud spend and a small engineering team.  
-**Known numbers:** unknown  
-**India cost estimate:** unknown  
-
-**AI reasoning:** The search evidence shows no true low‑code competitor in India, so market entry looks promising. Regulatory exposure is limited to data‑privacy/localisation, which is manageable. Capital needs are low, making the venture bootstrappable and less dependent on large VC rounds, resulting in a relatively low overall risk.
-
-**Your notes:** _(none added yet -- click through from the dashboard to add your take)_
-
-[Full research file](companies/ponytail/2026-09-05-research.md) -- [Add notes](companies/ponytail/your-notes.md)
 
 ---
