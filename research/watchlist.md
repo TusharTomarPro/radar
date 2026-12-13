@@ -4248,3 +4248,13 @@
 | Clarke Letters Digitization | crowdsourced transcription | black | 2026-12-12 | none found |
 | Razorpay Rize | legal-tech | orange | 2026-12-12 | IndiaFilings |
 | Nexera.Health | health-tech | black | 2026-12-12 | none found |
+| Wrapped.ai | music-analytics | black | 2026-12-13 | none found |
+| Tracebit | cybersecurity | orange | 2026-12-13 | Safe Security (formerly Lucideus) |
+| Safe-C | dev-tools | black | 2026-12-13 | none found |
+| OriDomi | ui-library | black | 2026-12-13 | none found |
+| SciFi Book Awards Browser | book-discovery | orange | 2026-12-13 | Goodreads |
+| Ruby Central | developer-community | black | 2026-12-13 | none found |
+| MacSE SSH OS | retro-os | black | 2026-12-13 | none found |
+| BMDS | devops | black | 2026-12-13 | none found |
+| Cat Petting Simulator | casual-game | black | 2026-12-13 | none found |
+| FirstClub | quick-commerce | orange | 2026-12-13 | Blinkit |
