@@ -4291,3 +4291,35 @@
 | Quesma | game-dev | black | 2026-12-14 | none found |
 | KAUST CoolFabric | smart-textiles | black | 2026-12-14 | none found |
 | Quoted Dhaaga | event-marketing | orange | 2026-12-14 | The Souled Store |
+| PodTunes | music-player | black | 2026-12-14 | none found |
+| Love Synthesizers | music-tech | black | 2026-12-14 | none found |
+| own.page | link-in-bio | black | 2026-12-14 | none found |
+| Jason AI | ai-agent | black | 2026-12-14 | none found |
+| DFirst | ai-agent | orange | 2026-12-14 | AdCreative.ai |
+| Doc2Doodle | ai-video | orange | 2026-12-14 | InVideo |
+| Ralio | ai-agent fintech | orange | 2026-12-14 | Signzy |
+| Enio | ai-agent | black | 2026-12-14 | none found |
+| Website Conversion Audit | conversion-analytics | orange | 2026-12-14 | VWO |
+| Knowmad | ai-wiki | black | 2026-12-14 | none found |
+| Searchlight | desktop-search | black | 2026-12-14 | none found |
+| VoiceTaking | ai-transcription | black | 2026-12-14 | none found |
+| SocialInbox | social-email | orange | 2026-12-14 | Zoho Social |
+| Brandy | ai-personalization | black | 2026-12-14 | none found |
+| Workout Notes | fitness-app | orange | 2026-12-14 | Fittr |
+| Lumier | ai-video | orange | 2026-12-14 | InVideo |
+| Sunzu | product-analytics | orange | 2026-12-14 | CleverTap |
+| Alrighty | email-client | orange | 2026-12-14 | Zoho Mail |
+| Oriancy | devsecops | black | 2026-12-14 | none found |
+| Pomar | system-language | black | 2026-12-14 | none found |
+| X2C | programming-language | black | 2026-12-14 | none found |
+| ModelForce | ai-platform | orange | 2026-12-14 | Analytics Vidhya |
+| TabRetake | dev-tools | black | 2026-12-14 | none found |
+| Longbridge (GPUI Kit) | ui-framework | black | 2026-12-14 | none found |
+| Rails-formal | dev-tools | black | 2026-12-14 | none found |
+| MultiPail | home-storage | black | 2026-12-14 | none found |
+| Microsoft Copilot | ai-assistant | orange | 2026-12-14 | Zoho (Zia) |
+| FreeFly | fitness-tech | orange | 2026-12-14 | Cult.fit (CureFit) |
+| OneCap | enterprise-ai | orange | 2026-12-14 | FinBox |
+| Stop Switch (RBI draft) | regtech | black | 2026-12-14 | none found |
+| EvoNatura | environmental-tech | black | 2026-12-14 | none found |
+| Speakeasy Bar Concept | experience-hospitality | orange | 2026-12-14 | The Hidden Bar (Mumbai) |
