@@ -4258,3 +4258,36 @@
 | BMDS | devops | black | 2026-12-13 | none found |
 | Cat Petting Simulator | casual-game | black | 2026-12-13 | none found |
 | FirstClub | quick-commerce | orange | 2026-12-13 | Blinkit |
+| GameShield | cybersecurity | black | 2026-12-14 | none found |
+| LittlePost | postcard-service | black | 2026-12-14 | none found |
+| SoftSync | ai-crm | orange | 2026-12-14 | Zoho CRM |
+| Metroskop | urban-mapping | black | 2026-12-14 | none found |
+| Matter Mail | email-client | orange | 2026-12-14 | Zoho Mail |
+| Joynubi | desktop-ui | black | 2026-12-14 | none found |
+| Wormhole | remote-desktop | orange | 2026-12-14 | Zoho Assist |
+| Trash Day | mac-cleaner | black | 2026-12-14 | none found |
+| LockView | desktop-utility | black | 2026-12-14 | none found |
+| Aucert | ai-agent | orange | 2026-12-14 | Appknox |
+| Sitepeel | design-tools | black | 2026-12-14 | none found |
+| yPrompt | video-tools | black | 2026-12-14 | none found |
+| ScrubiMail | email-verification | orange | 2026-12-14 | EmailChecker.in |
+| Rigvane | system-monitor | black | 2026-12-14 | none found |
+| Free AI Mastering | audio-tech | black | 2026-12-14 | none found |
+| Collections | media-management | black | 2026-12-14 | none found |
+| LocalBrief | meeting-ai | black | 2026-12-14 | none found |
+| SideGlass | desktop-utility | black | 2026-12-14 | none found |
+| Kite | privacy-browser | black | 2026-12-14 | none found |
+| CabinCRM | desktop-crm | orange | 2026-12-14 | Zoho CRM |
+| BrewPing | devops | black | 2026-12-14 | none found |
+| ArtifactKit | ai-productivity | black | 2026-12-14 | none found |
+| VORP | file-sharing | orange | 2026-12-14 | ShareIt |
+| Quite Handy | ai-assistant | orange | 2026-12-14 | Haptik |
+| Treehouse | ai-collaboration | orange | 2026-12-14 | Zoho WorkDrive |
+| Patch Shelf | music-tech | black | 2026-12-14 | none found |
+| Kotodayori | dev-tools | black | 2026-12-14 | none found |
+| WorkTada | portfolio | orange | 2026-12-14 | Kraftly |
+| Gravity Linux | linux-distro | black | 2026-12-14 | none found |
+| Coconut | programming-language | black | 2026-12-14 | none found |
+| Quesma | game-dev | black | 2026-12-14 | none found |
+| KAUST CoolFabric | smart-textiles | black | 2026-12-14 | none found |
+| Quoted Dhaaga | event-marketing | orange | 2026-12-14 | The Souled Store |
