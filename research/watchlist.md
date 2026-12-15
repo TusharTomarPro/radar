@@ -4323,3 +4323,34 @@
 | Stop Switch (RBI draft) | regtech | black | 2026-12-14 | none found |
 | EvoNatura | environmental-tech | black | 2026-12-14 | none found |
 | Speakeasy Bar Concept | experience-hospitality | orange | 2026-12-14 | The Hidden Bar (Mumbai) |
+| Neuralwatt | ai-infrastructure | black | 2026-12-15 | none found |
+| Duplo | fintech | orange | 2026-12-15 | RazorpayX |
+| Rook-1 | devsecops | orange | 2026-12-15 | Appknox |
+| Unite MCP | ad-tech | black | 2026-12-15 | none found |
+| Yoob | ai-assistant | black | 2026-12-15 | none found |
+| Karpo Land | ai-agent | black | 2026-12-15 | none found |
+| Tabbit | ai-assist | black | 2026-12-15 | none found |
+| VILOG | fitness-tech | black | 2026-12-15 | none found |
+| Postmote | ai-agent | black | 2026-12-15 | none found |
+| Nuv1 | ai-companion | black | 2026-12-15 | none found |
+| Interarchy | file-transfer | black | 2026-12-15 | none found |
+| Klex Bots | ai-agent | orange | 2026-12-15 | Haptik |
+| MailCheap | newsletter | orange | 2026-12-15 | Mailmodo |
+| Lily | devops | black | 2026-12-15 | none found |
+| Stoic | privacy-browser | black | 2026-12-15 | none found |
+| Sakana Code | ai-agent | black | 2026-12-15 | none found |
+| Nekt | ai-platform | orange | 2026-12-15 | Gupshup |
+| RSCode | dev-tools | black | 2026-12-15 | none found |
+| AgentJam | agent-marketplace | orange | 2026-12-15 | Freelancer.in |
+| Stack Overflow for Agents | ai-agent | black | 2026-12-15 | none found |
+| ProxyRouter | network-tool | black | 2026-12-15 | none found |
+| Recallnor | ai-productivity | black | 2026-12-15 | none found |
+| Aglit AI | ai-agent | black | 2026-12-15 | none found |
+| Supercedric | ai-agent | orange | 2026-12-15 | Zoho |
+| SciSpace | ai-agent | black | 2026-12-15 | none found |
+| Notarity | legal-tech | orange | 2026-12-15 | Notarize.in |
+| Animaker | ai-animation | orange | 2026-12-15 | Renderforest |
+| Yeponit | ai-sales | orange | 2026-12-15 | LeadSquared |
+| LLM Memory Calculator | ai-tools | black | 2026-12-15 | none found |
+| Claude | ai-devtools | black | 2026-12-15 | none found |
+| TBX | banking-infra | orange | 2026-12-15 | FinBox |
