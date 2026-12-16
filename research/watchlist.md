@@ -4382,3 +4382,7 @@
 | Android Auto | in-car infotainment | black | 2026-12-16 | none found |
 | Kello | ai-recruiting | orange | 2026-12-16 | Talview |
 | Supper Club | social-dining | black | 2026-12-16 | none found |
+| Opendive | network-visualization | black | 2026-12-16 | none found |
+| SDR32 | sdr | black | 2026-12-16 | none found |
+| Bima Sugam | insurtech | orange | 2026-12-16 | PolicyBazaar |
+| Aktoria Robotics | robotics-data | orange | 2026-12-16 | Addverb Technologies |

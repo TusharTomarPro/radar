@@ -250,3 +250,39 @@
 - India fit note: Success relies on a culture of spontaneous, trust‑based dining among strangers and a robust digital payments ecosystem; both are still emerging in many Indian tier‑2 cities.
 - Badge guess: black
 
+## Opendive
+- Source article: [Opendive](https://www.producthunt.com/products/opendive-2) (Product Hunt)
+- Category: network-visualization
+- What it does: Offers an open‑source desktop application that visualizes network topology and traffic flows, serving as a Skydive alternative for Windows and macOS users.
+- Likely revenue model: Provides the software for free and monetizes through paid enterprise support, custom integrations, or hosted SaaS offerings.
+- India equivalent: none found
+- India fit note: The product assumes widespread use of Windows/macOS workstations for network monitoring, which is less common in Indian data‑center environments that favor Linux‑based tools; adoption may require cultural shift toward desktop‑based network visibility.
+- Badge guess: black
+
+## SDR32
+- Source article: [SDR32 – A Modern RTL-SDR Alternative](https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative) (Hacker News (front page))
+- Category: sdr
+- What it does: Offers a modern USB software-defined radio (SDR) dongle that improves on the classic RTL-SDR in terms of performance, bandwidth, and driver support.
+- Likely revenue model: Sells the SDR32 hardware directly to hobbyists, makers, and engineers through an online storefront or marketplace.
+- India equivalent: none found
+- India fit note: The product relies on a community of hobbyist radio enthusiasts and relatively unrestricted access to the RF spectrum; while such users exist in India, regulatory constraints on scanning certain bands could limit adoption.
+- Badge guess: black
+
+## Bima Sugam
+- Source article: [Bima Sugam Goes Live, Commences Motor Insurance Transactions In Beta](https://inc42.com/buzz/bima-sugam-goes-live-commences-motor-insurance-transactions-in-beta/) (Inc42)
+- Category: insurtech
+- What it does: Bima Sugam is a digital marketplace that lets users compare, purchase and manage motor insurance policies online, acting as a broker between insurers and consumers.
+- Likely revenue model: It likely earns a commission or fee from insurers for each policy sold through its platform, possibly supplemented by premium listing fees.
+- India equivalent: PolicyBazaar
+- India fit note: The model relies on widespread internet/mobile usage and digital KYC, both of which are well‑established in India, though integration with real‑time vehicle registration data may require regulatory alignment.
+- Badge guess: orange
+
+## Aktoria Robotics
+- Source article: [Aktoria Robotics Raises $6 Mn To Scale Robot Data Collection](https://inc42.com/buzz/aktoria-robotics-raises-6-mn-to-scale-robot-data-collection/) (Inc42)
+- Category: robotics-data
+- What it does: Aktoria builds autonomous robots that capture high‑resolution visual and sensor data for AI model training, mapping and inspection use‑cases. It offers the data collection capability as a service to enterprises.
+- Likely revenue model: Charges enterprises a subscription or per‑project fee for robot‑as‑a‑service (RaaS) data collection and licensing of the curated datasets.
+- India equivalent: Addverb Technologies
+- India fit note: The model assumes widespread adoption of autonomous robots in large warehouses and industrial sites, which in India is still nascent due to higher capital costs and limited readiness for robot‑driven data pipelines.
+- Badge guess: orange
+
