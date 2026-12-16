@@ -12204,5 +12204,77 @@
     "india_cost_estimate": "\u20b98\u201112\u202flakh for a 6\u201112\u202fmonth MVP and a small core team (2\u20113 engineers, 1 product designer, cloud & API costs, no paid marketing).",
     "risk_score": 3,
     "risk_reasoning": "The evidence shows no clear competitor in the shopping\u2011list space, and the model is software\u2011only with low capital needs and negligible regulatory hurdles in India. The main uncertainty is the ambiguous identity of Psst, but assuming a typical list\u2011app, the venture appears low\u2011risk and potentially viable."
+  },
+  "goodsocials::2026-09-26": {
+    "company": "GoodSocials",
+    "category": "ai-social",
+    "revised_badge": "orange",
+    "competitor_status": "surviving",
+    "regulatory_flag": "none",
+    "capital_intensity": "low",
+    "known_numbers": "Pricing tiers are $100, $1,000 and $2,000 per month; no public revenue, valuation, funding or user\u2011count data found as of 2026.",
+    "india_cost_estimate": "\u20b912\u201120\u202flakh for a 6\u201112\u202fmonth MVP and small ops team (2\u20113 engineers, 1 product lead, cloud/API usage, basic legal/compliance).",
+    "risk_score": 5,
+    "risk_reasoning": "GoodSocials faces established global competitors (Jasper, INK, etc.) that also serve Indian users, but the product is asset\u2011light SaaS with minimal regulatory hurdles. The main uncertainty is lack of disclosed traction, which keeps the risk moderate rather than low."
+  },
+  "fewer::2026-09-26": {
+    "company": "Fewer",
+    "category": "mobile-analytics",
+    "revised_badge": "black",
+    "competitor_status": "no-real-competitor-found",
+    "regulatory_flag": "moderate \u2013 India\u2019s data\u2011localisation and upcoming Personal Data Protection Bill require user data to be stored on Indian servers and consent mechanisms, adding compliance overhead.",
+    "capital_intensity": "low \u2013 mobile\u2011analytics is a software\u2011only, asset\u2011light service; the main costs are engineering salaries and cloud usage, which can be covered with modest seed capital.",
+    "known_numbers": "no public numbers found",
+    "india_cost_estimate": "\u20b940\u201160\u202flakh for 6\u201112\u202fmonths (\u2248\u202f\u20b93\u20115\u202flakh/month) covering a small team of 2\u20113 engineers/product staff and cloud/API expenses, assuming no paid user\u2011acquisition spend.",
+    "risk_score": 3,
+    "risk_reasoning": "The lack of identified local competitors suggests a market gap, but moderate regulatory compliance for data localisation adds some friction. Capital needs are low, making the venture relatively low\u2011risk, though execution and user\u2011acquisition remain the primary challenges."
+  },
+  "chit::2026-09-26": {
+    "company": "Chit",
+    "category": "ai-productivity",
+    "revised_badge": "black",
+    "competitor_status": "no-real-competitor-found",
+    "regulatory_flag": "moderate \u2013 Indian data\u2011localisation requirements (e.g., provisions in the Personal Data Protection Bill and RBI/SEBI guidelines for handling personal or financial data) could impose compliance costs for an AI\u2011driven SaaS.",
+    "capital_intensity": "low \u2013 the product is software\u2011only, asset\u2011light and can be built with a small engineering team; profitability can be reached without heavy upfront cash burn.",
+    "known_numbers": "no public numbers found",
+    "india_cost_estimate": "\u20b912\u201120\u202flakh for 6\u201112\u202fmonths (cloud hosting, AI\u2011API usage, 2\u20113 engineers, a product manager, basic legal/compliance; no paid marketing assumed).",
+    "risk_score": 4,
+    "risk_reasoning": "The lack of identified competitors (black badge) is a positive signal, but moderate regulatory exposure around data localisation adds some uncertainty. Capital requirements are low, making the venture bootstrappable, which keeps overall risk modest."
+  },
+  "crbonfree::2026-09-26": {
+    "company": "CrbonFree",
+    "category": "climate-tech",
+    "revised_badge": "orange",
+    "competitor_status": "surviving",
+    "regulatory_flag": "moderate \u2013 SaaS carbon\u2011accounting must comply with India\u2019s data\u2011localisation rules (RBI/PDPA) and general IT Act provisions, but there is no sector\u2011specific licensing requirement.",
+    "capital_intensity": "low \u2013 the model is pure\u2011software, asset\u2011light and can be run by a small engineering/ops team with modest cloud spend.",
+    "known_numbers": "Annual revenue $684,440 (2026 estimate), valuation $2,200,000 (2026 estimate), no external funding disclosed, 1\u201110 employees.",
+    "india_cost_estimate": "\u20b912\u201120\u202flakh for 6\u201112\u202fmonths (\u2248 $15\u201125\u202fk) covering a 2\u20113 person engineering team, basic cloud/API usage, and minimal local compliance/legal costs.",
+    "risk_score": 5,
+    "risk_reasoning": "The market already has several surviving players (e.g., Mercuria, Eden AI, SustainGRC), creating competitive pressure. However, CrbonFree\u2019s low\u2011capital SaaS model and modest regulatory hurdles keep execution risk manageable. Limited traction and tiny revenue raise concerns, placing the overall risk at a moderate level."
+  },
+  "safenotsafe::2026-09-26": {
+    "company": "SafeNotSafe",
+    "category": "db-migration",
+    "revised_badge": "black",
+    "competitor_status": "no-real-competitor-found",
+    "regulatory_flag": "none",
+    "capital_intensity": "low",
+    "known_numbers": "no public numbers found",
+    "india_cost_estimate": "\u20b912\u201120\u202flakh for 6\u201112\u202fmonths (cloud hosting, 2\u20113 engineers, basic UI/UX, minimal marketing)",
+    "risk_score": 5,
+    "risk_reasoning": "The search evidence shows no existing competitors or disclosed metrics, suggesting a clear market gap but also uncertain demand in India. Regulatory exposure is minimal and the business is asset\u2011light, keeping capital needs low. However, the niche nature of the product makes market adoption uncertain, leading to a moderate overall risk rating."
+  },
+  "tuck::2026-09-26": {
+    "company": "Tuck",
+    "category": "tab-management",
+    "revised_badge": "black",
+    "competitor_status": "no-real-competitor-found",
+    "regulatory_flag": "none",
+    "capital_intensity": "low \u2013 a browser\u2011extension is software\u2011only, requiring minimal cloud hosting and a small engineering team, so it can become profitable without heavy cash burn.",
+    "known_numbers": "no public numbers found",
+    "india_cost_estimate": "\u20b912\u201120\u202flakh for 6\u201112\u202fmonths (cloud hosting ~\u20b92\u202flakh, 2\u20113 engineers @ \u20b94\u20116\u202flakh each, basic legal/compliance & misc).",
+    "risk_score": 3,
+    "risk_reasoning": "The search evidence shows no direct competitor in the tab\u2011management space, keeping competitive risk low. Regulatory exposure is negligible for a browser extension, and capital needs are modest, making the venture relatively low\u2011risk. The main uncertainty is the shrinking relevance of third\u2011party tab tools as browsers improve native features."
   }
 }
