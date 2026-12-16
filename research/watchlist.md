@@ -4354,3 +4354,31 @@
 | LLM Memory Calculator | ai-tools | black | 2026-12-15 | none found |
 | Claude | ai-devtools | black | 2026-12-15 | none found |
 | TBX | banking-infra | orange | 2026-12-15 | FinBox |
+| RideMyPark | sports-tech | black | 2026-12-16 | none found |
+| Loosn | health-tech | black | 2026-12-16 | none found |
+| CapTable | legal-tech | black | 2026-12-16 | none found |
+| Graphide CI | ci-optimization | black | 2026-12-16 | none found |
+| Blip AI for Linux | speech-to-text | black | 2026-12-16 | none found |
+| Geekflare | web-scraping | orange | 2026-12-16 | ScrapeNinja |
+| AIDesigner | ai-design | black | 2026-12-16 | none found |
+| SparrowCRM | ai-crm | orange | 2026-12-16 | Zoho CRM |
+| G-MOS | ad-tech | black | 2026-12-16 | none found |
+| Zots | ai-agent | black | 2026-12-16 | none found |
+| Final Call | meeting-tools | black | 2026-12-16 | none found |
+| Viewtower AI | ai-agent | orange | 2026-12-16 | Verloop.io |
+| Freesolo Gym | model-management | black | 2026-12-16 | none found |
+| Crustdata | data-api | orange | 2026-12-16 | Tracxn |
+| Anime.js Editor | no-code animation | orange | 2026-12-16 | Animaker |
+| Tempo | design-tool | black | 2026-12-16 | none found |
+| Solid Labs | ad-tech | orange | 2026-12-16 | AdCreative.ai |
+| Validere | sustainability-software | orange | 2026-12-16 | EnactOn |
+| Cra | browser | black | 2026-12-16 | none found |
+| Kea | ai-agent | orange | 2026-12-16 | Yellow.ai |
+| PhoneLock | edtech | black | 2026-12-16 | none found |
+| Undertone | offline-messaging | black | 2026-12-16 | none found |
+| Voyage AI | ai-compression | black | 2026-12-16 | none found |
+| Fly.io | edge-compute | black | 2026-12-16 | none found |
+| Manker | edc | black | 2026-12-16 | none found |
+| Android Auto | in-car infotainment | black | 2026-12-16 | none found |
+| Kello | ai-recruiting | orange | 2026-12-16 | Talview |
+| Supper Club | social-dining | black | 2026-12-16 | none found |
