@@ -4405,3 +4405,15 @@
 | Hermes | ai-agent | black | 2026-12-17 | none found |
 | Jewelbox | lab-grown jewellery | orange | 2026-12-17 | GIVA (Heer) |
 | Satvik | spiritual e-commerce | orange | 2026-12-17 | RudrakshaMala |
+| Pool | privacy-tech | black | 2026-12-17 | none found |
+| Readwise Books | book-tracking | black | 2026-12-17 | none found |
+| Metergraph | mlops | black | 2026-12-17 | none found |
+| Caramel-2 | ai-voice | black | 2026-12-17 | none found |
+| ZPlayer | music-player | black | 2026-12-17 | none found |
+| OneStats | data-visualization | orange | 2026-12-17 | IndiaStat |
+| Bezelcut | content-creation | black | 2026-12-17 | none found |
+| Madiroom | ai-music | black | 2026-12-17 | none found |
+| InferCloud | edge-ai | orange | 2026-12-17 | Vernacular.ai |
+| MusicX | music-distribution | orange | 2026-12-17 | Songdew |
+| USB LiDAR VL53L9 | sensor-tech | orange | 2026-12-17 | LidarSense |
+| Opus5 | ai-assistant | black | 2026-12-17 | none found |

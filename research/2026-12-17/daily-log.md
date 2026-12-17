@@ -169,3 +169,111 @@
 - India fit note: The model relies on existing cultural demand for authentic Rudraksha and a market of affluent buyers, both of which are present in India, though it may require robust certification infrastructure.
 - Badge guess: orange
 
+## Pool
+- Source article: [Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll](https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/) (TechCrunch)
+- Category: privacy-tech
+- What it does: Pool provides a developer SDK called ‘Sign in with Photos’ that lets users grant apps access to only the specific photos or screenshots relevant to a task, instead of the whole camera roll.
+- Likely revenue model: Charges developers a usage‑based fee or subscription for access to the SDK and API services.
+- India equivalent: none found
+- India fit note: The model relies on granular OS‑level permission controls and user willingness to share selective media, which are still maturing in India; widespread adoption may be slowed by privacy concerns and limited SDK integration in local apps.
+- Badge guess: black
+
+## Readwise Books
+- Source article: [Readwise Books launches its all-in-one alternative to Kindle and Goodreads](https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/) (TechCrunch)
+- Category: book-tracking
+- What it does: Readwise Books aggregates a user's reading activity across e‑books, audiobooks, and physical books, providing detailed stats, highlights syncing, and AI‑powered insights. It aims to be a single hub that replaces Kindle’s library view and Goodreads‑style social tracking.
+- Likely revenue model: A freemium model with a paid subscription for premium features such as advanced AI tools, unlimited sync, and deeper analytics.
+- India equivalent: none found
+- India fit note: The product assumes high penetration of e‑book and audiobook platforms and seamless integration with services like Kindle, which are still emerging in India; limited broadband in some regions could also hinder the AI‑driven features.
+- Badge guess: black
+
+## Metergraph
+- Source article: [Metergraph Fine Tuned Models](https://www.producthunt.com/products/metergraph) (Product Hunt)
+- Category: mlops
+- What it does: Provides a platform to fine‑tune open‑weight AI models using a company's own production trace data, enabling customized model performance.
+- Likely revenue model: Subscription‑based SaaS with tiered pricing based on model size, number of fine‑tuning runs, or data volume.
+- India equivalent: none found
+- India fit note: The service assumes widespread availability of high‑quality production trace data and robust cloud compute, which many Indian firms may lack or be hesitant to share due to data‑privacy concerns.
+- Badge guess: black
+
+## Caramel-2
+- Source article: [Caramel-2](https://www.producthunt.com/products/caramel-2-3) (Product Hunt)
+- Category: ai-voice
+- What it does: Provides a free, open‑source speech synthesis model that generates highly natural, human‑like voice output.
+- Likely revenue model: Offers paid services such as hosted API access, custom voice fine‑tuning, and enterprise support while keeping the core model free.
+- India equivalent: none found
+- India fit note: Adoption depends on robust internet bandwidth for model downloads and cloud inference, as well as a developer community comfortable with open‑source AI tooling, which are still emerging in many Indian regions.
+- Badge guess: black
+
+## ZPlayer
+- Source article: [ZPLAYER](https://www.producthunt.com/products/zplayer) (Product Hunt)
+- Category: music-player
+- What it does: ZPlayer is a Spotify client that mimics the look and feel of the Zune HD, offering a sleek interface for listening on Windows, Android and TV devices. It aggregates Spotify playback into a single, visually distinctive app.
+- Likely revenue model: The app likely uses a freemium model with a paid premium tier for ad‑free experience and additional UI customisations, possibly earning affiliate revenue from Spotify referrals.
+- India equivalent: none found
+- India fit note: The product relies on high‑speed broadband and widespread Spotify adoption, which are growing in India but still lag behind markets like the US; user willingness to switch from native Spotify apps to a niche UI may be limited.
+- Badge guess: black
+
+## OneStats
+- Source article: [OneStats](https://www.producthunt.com/products/onestats) (Product Hunt)
+- Category: data-visualization
+- What it does: OneStats aggregates about 37 million official statistics and visualizes them on an interactive 3D globe, offering a free API for developers to query the data.
+- Likely revenue model: A freemium model with paid tiers for higher API usage limits, premium data‑feeds, and enterprise licensing for custom integrations.
+- India equivalent: IndiaStat
+- India fit note: The product relies on stable broadband and modern browsers for smooth 3D rendering, which may be a barrier for users on low‑end devices or spotty connections common in many Indian regions. Additionally, Indian developers may prefer data in regional languages, which OneStats does not currently provide.
+- Badge guess: orange
+
+## Bezelcut
+- Source article: [Bezelcut](https://www.producthunt.com/products/bezelcut) (Product Hunt)
+- Category: content-creation
+- What it does: Bezelcut converts ordinary app screen recordings into 3D‑styled demo videos by adding realistic device frames and animations on macOS.
+- Likely revenue model: Probably a paid license or subscription model (e.g., one‑time purchase or monthly/annual plan) with a free trial.
+- India equivalent: none found
+- India fit note: The tool relies on widespread Mac usage and a culture of polished product demos, both of which are less common in India where Windows dominates and many startups use cheaper, low‑fidelity video tools. Additionally, large video file uploads can be hindered by limited broadband speeds in some regions.
+- Badge guess: black
+
+## Madiroom
+- Source article: [Madiroom Studio](https://www.producthunt.com/products/madiroom-studio) (Product Hunt)
+- Category: ai-music
+- What it does: Madiroom Studio uses generative AI to create multitrack MIDI arrangements that can be imported into DAWs, and it integrates with vocal synth tools like Synth V and Suno Cover.
+- Likely revenue model: A subscription‑based SaaS model with tiered plans (free tier with limited tracks, paid tiers for unlimited exports and premium integrations).
+- India equivalent: none found
+- India fit note: The product assumes widespread use of high‑speed internet and familiarity with DAWs, which are still niche among Indian musicians and producers; adoption may be limited to urban, tech‑savvy creators.
+- Badge guess: black
+
+## InferCloud
+- Source article: [InferCloud](https://www.producthunt.com/products/infercloud) (Product Hunt)
+- Category: edge-ai
+- What it does: InferCloud offers a platform to provision, manage, and connect locally hosted AI inference models, letting developers run inference on edge devices or private servers without relying on cloud APIs.
+- Likely revenue model: A subscription‑based SaaS model with tiered pricing tied to compute resources, number of models, and support levels.
+- India equivalent: Vernacular.ai
+- India fit note: Running inference locally depends on the availability of capable edge hardware and stable low‑latency networks, which are still uneven across Indian tier‑2/3 cities, though the market is growing fast.
+- Badge guess: orange
+
+## MusicX
+- Source article: [Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists](https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists) (Hacker News (front page))
+- Category: music-distribution
+- What it does: Offers a platform for artists to upload tracks and have them pushed to streaming services, but allegedly fails to remit royalty payments to the creators.
+- Likely revenue model: Charges artists a flat fee or subscription for distribution and takes a percentage of streaming revenue while keeping the artist's share.
+- India equivalent: Songdew
+- India fit note: India has a growing digital music ecosystem and rights societies, but royalty collection is often opaque and many independent artists lack awareness, which could hinder adoption of a platform that withholds payments.
+- Badge guess: orange
+
+## USB LiDAR VL53L9
+- Source article: [USB Lidar](https://github.com/RemiFM/USB-LiDAR-VL53L9) (Hacker News (front page))
+- Category: sensor-tech
+- What it does: Provides a plug‑and‑play USB LiDAR module based on the VL53L9 sensor for high‑precision distance measurement and 3‑D mapping. It can be used by developers, hobbyists, and robotics platforms via a simple USB interface.
+- Likely revenue model: Sells the hardware module (and possibly kits or accessories) directly to developers and OEMs through an online store or distributor.
+- India equivalent: LidarSense
+- India fit note: The product relies on widespread PC/USB connectivity and a developer community comfortable with low‑level sensor integration, which are present in India’s tech hubs, but high‑precision LiDAR remains a niche market with limited large‑scale deployment in Indian robotics and automation.
+- Badge guess: orange
+
+## Opus5
+- Source article: [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://news.ycombinator.com/item?id=50933107) (Hacker News (front page))
+- Category: ai-assistant
+- What it does: Opus5 provides a conversational AI interface powered by large language models, with built-in safety filters that block queries about restricted topics such as certain hardware or frontier AI models.
+- Likely revenue model: It likely monetizes through a subscription tier for premium access and usage‑based API fees for developers.
+- India equivalent: none found
+- India fit note: The product relies on advanced AI safety infrastructure and a user base comfortable with querying technical hardware details, which may be limited in India where awareness of frontier AI restrictions and high‑end GPU setups is lower.
+- Badge guess: black
+
