@@ -4386,3 +4386,5 @@
 | SDR32 | sdr | black | 2026-12-16 | none found |
 | Bima Sugam | insurtech | orange | 2026-12-16 | PolicyBazaar |
 | Aktoria Robotics | robotics-data | orange | 2026-12-16 | Addverb Technologies |
+| ScholarShield | academic-publishing | black | 2026-12-17 | none found |
+| WisdomTable | ai-knowledge | black | 2026-12-17 | none found |
