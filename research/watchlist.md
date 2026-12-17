@@ -4417,3 +4417,5 @@
 | MusicX | music-distribution | orange | 2026-12-17 | Songdew |
 | USB LiDAR VL53L9 | sensor-tech | orange | 2026-12-17 | LidarSense |
 | Opus5 | ai-assistant | black | 2026-12-17 | none found |
+| Autofac | industrial-automation | orange | 2026-12-17 | Kirloskar |
+| Gazelle | e-bike | orange | 2026-12-17 | Hero Electric |

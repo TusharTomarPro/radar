@@ -277,3 +277,21 @@
 - India fit note: The product relies on advanced AI safety infrastructure and a user base comfortable with querying technical hardware details, which may be limited in India where awareness of frontier AI restrictions and high‑end GPU setups is lower.
 - Badge guess: black
 
+## Autofac
+- Source article: [Small pipes could be a big business—if Autofac can automate it](https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/) (TechCrunch)
+- Category: industrial-automation
+- What it does: Autofac builds automated systems for manufacturing small-diameter metal pipes, streamlining production and reducing labor intensity.
+- Likely revenue model: They sell or lease the automation equipment and generate recurring revenue through maintenance contracts and software services.
+- India equivalent: Kirloskar
+- India fit note: The model relies on high‑precision robotics, stable power supply, and a skilled workforce, which can be uneven in many Indian manufacturing regions, potentially limiting rapid adoption.
+- Badge guess: orange
+
+## Gazelle
+- Source article: [Gazelle's Ultimate C380+: A eurobike meets Class 3](https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/) (Ars Technica)
+- Category: e-bike
+- What it does: The Ultimate C380+ is a high‑performance electric commuter bike that meets Class 3 specifications, delivering up to 45 km/h with extra motor power and integrated battery.
+- Likely revenue model: Revenue is generated primarily through direct sales of the bike and accessories via dealers and online channels.
+- India equivalent: Hero Electric
+- India fit note: India’s e‑bike regulations cap motor power at 250 W and top speed at 25 km/h, so a Class 3 bike with higher speed may face legal restrictions and limited demand, plus the lack of widespread protected bike lanes.
+- Badge guess: orange
+
