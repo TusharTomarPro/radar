@@ -4388,3 +4388,20 @@
 | Aktoria Robotics | robotics-data | orange | 2026-12-16 | Addverb Technologies |
 | ScholarShield | academic-publishing | black | 2026-12-17 | none found |
 | WisdomTable | ai-knowledge | black | 2026-12-17 | none found |
+| Higgsfield | ai-video | orange | 2026-12-17 | InVideo |
+| LayerPx | project-management | orange | 2026-12-17 | Zoho Sprints |
+| Gemini Decision 2 | ai-decision | black | 2026-12-17 | none found |
+| SideChime | sales-intelligence | orange | 2026-12-17 | LeadSquared |
+| EvalRouter | ai-eval | black | 2026-12-17 | none found |
+| Maptera | social-discovery | black | 2026-12-17 | none found |
+| Keyplar | license-management | black | 2026-12-17 | none found |
+| Perfai Security | app-security | orange | 2026-12-17 | Appknox |
+| Ateve | ai-search | black | 2026-12-17 | none found |
+| Tonen | feedback-tool | black | 2026-12-17 | none found |
+| Plumbline | devops | black | 2026-12-17 | none found |
+| Mailspring | email-client | black | 2026-12-17 | none found |
+| Vocci | ai-productivity | black | 2026-12-17 | none found |
+| ClickPe | fintech | orange | 2026-12-17 | BankBazaar |
+| Hermes | ai-agent | black | 2026-12-17 | none found |
+| Jewelbox | lab-grown jewellery | orange | 2026-12-17 | GIVA (Heer) |
+| Satvik | spiritual e-commerce | orange | 2026-12-17 | RudrakshaMala |

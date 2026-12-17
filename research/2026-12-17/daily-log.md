@@ -16,3 +16,156 @@
 - India fit note: The concept relies on widespread comfort with AI chat interfaces and a culture of seeking advice from elders; both may be limited in India, especially among older users who are less digitally fluent, and broadband penetration in rural areas could hinder adoption.
 - Badge guess: black
 
+## Higgsfield
+- Source article: [How Higgsfield built a fast-growing business around AI video](https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/) (TechCrunch)
+- Category: ai-video
+- What it does: Higgsfield offers an AI‑powered platform that lets users generate short videos from text prompts, images or scripts, targeting marketers and content creators. The service automates editing, voice‑over and visual effects to speed up video production.
+- Likely revenue model: A subscription‑based SaaS model with tiered plans and pay‑per‑output credits for higher‑volume users.
+- India equivalent: InVideo
+- India fit note: The model relies on widespread broadband and a culture of digital marketing that is already strong in India, but adoption may be slower among small businesses that lack familiarity with AI‑generated content.
+- Badge guess: orange
+
+## LayerPx
+- Source article: [LayerPx](https://www.producthunt.com/products/layer-4) (Product Hunt)
+- Category: project-management
+- What it does: LayerPx converts unstructured ideas into a hierarchical plan tree, enabling individuals and teams to organize, prioritize, and track work visually.
+- Likely revenue model: Subscription‑based SaaS with tiered plans (free tier, paid plans for teams and enterprises).
+- India equivalent: Zoho Sprints
+- India fit note: Success depends on a digital‑first work culture and regular use of online collaboration tools, which are common in Indian tech startups but less prevalent in many small and medium enterprises that still rely on manual processes.
+- Badge guess: orange
+
+## Gemini Decision 2
+- Source article: [Gemini Decision 2](https://www.producthunt.com/products/gemini-decision-2) (Product Hunt)
+- Category: ai-decision
+- What it does: An AI-powered platform that uses multimodal inputs (text, images, data) to generate rapid business decisions and recommendations.
+- Likely revenue model: Subscription SaaS with tiered pricing based on usage, features, and enterprise support.
+- India equivalent: none found
+- India fit note: Success depends on reliable high‑speed internet and familiarity with AI‑driven decision tools, which are still limited among many Indian SMEs and may face data‑privacy concerns.
+- Badge guess: black
+
+## SideChime
+- Source article: [SideChime](https://www.producthunt.com/products/sidechime) (Product Hunt)
+- Category: sales-intelligence
+- What it does: SideChime monitors public social media conversations to surface potential customers and sales opportunities for businesses.
+- Likely revenue model: A subscription‑based SaaS model with tiered plans for different team sizes and feature access.
+- India equivalent: LeadSquared
+- India fit note: The model relies on active B2B social media usage (LinkedIn, Twitter) and real‑time data access, which are available in India but adoption varies across regions and industries; language diversity and stricter data‑privacy norms could affect coverage.
+- Badge guess: orange
+
+## EvalRouter
+- Source article: [EvalRouter by Kimpton](https://www.producthunt.com/products/evalrouter-by-kimpton-2) (Product Hunt)
+- Category: ai-eval
+- What it does: EvalRouter offers a unified platform to run, compare, and automate evaluations of AI models and prompts.
+- Likely revenue model: A subscription‑based SaaS model where teams pay per user or per evaluation run.
+- India equivalent: none found
+- India fit note: Successful adoption requires mature AI‑ops practices, readily available cloud compute, and a culture of systematic model benchmarking, which are still emerging in many Indian enterprises.
+- Badge guess: black
+
+## Maptera
+- Source article: [Maptera](https://www.producthunt.com/products/maptera) (Product Hunt)
+- Category: social-discovery
+- What it does: Maptera lets users create and view a map of places curated by people they trust, aggregating personal recommendations into a visual geographic layout.
+- Likely revenue model: The platform likely monetizes through a freemium model offering premium features to power users and by selling local businesses advertising or affiliate commissions on referrals.
+- India equivalent: none found
+- India fit note: Success in India would hinge on users' willingness to share personal location data within trusted circles, which may be lower than in Western markets, and on strong network effects that require a critical mass of active users.
+- Badge guess: black
+
+## Keyplar
+- Source article: [Keyplar](https://www.producthunt.com/products/keyplar) (Product Hunt)
+- Category: license-management
+- What it does: Keyplar lets SaaS businesses generate and manage software license keys, host downloadable files, and offer a self‑service customer portal, all tightly integrated with Stripe for payments.
+- Likely revenue model: A tiered subscription SaaS model charging monthly fees based on the number of license keys, downloads, or active customers.
+- India equivalent: none found
+- India fit note: The solution relies on Stripe, which has limited adoption in India compared to local gateways like Razorpay, and assumes customers are comfortable with self‑service portals for software licensing—behaviors that are still emerging in the Indian market.
+- Badge guess: black
+
+## Perfai Security
+- Source article: [Perfai Security for Replit Apps](https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps) (Product Hunt)
+- Category: app-security
+- What it does: Provides automated, prompt-based penetration testing for applications built on Replit and similar low‑code platforms.
+- Likely revenue model: Subscription SaaS with tiered pricing based on scan frequency, number of projects, or developer seats.
+- India equivalent: Appknox
+- India fit note: The service assumes a large community of developers using Replit or comparable low‑code IDEs, which is still niche in India; adoption may be limited until such platforms gain broader traction and integrate with local cloud services.
+- Badge guess: orange
+
+## Ateve
+- Source article: [Ateve](https://www.producthunt.com/products/ateve) (Product Hunt)
+- Category: ai-search
+- What it does: Ateve provides a search engine optimized for AI agents, delivering relevant data snippets at a fraction of the cost of competitors like Exa. It indexes web content and structures it for easy consumption by large language models.
+- Likely revenue model: Charges developers per API call or via tiered subscription plans based on query volume.
+- India equivalent: none found
+- India fit note: The product relies on high‑quality web indexing and low‑latency API access, which are available in India, but widespread adoption may be limited by the relatively lower penetration of AI‑agent platforms among Indian developers.
+- Badge guess: black
+
+## Tonen
+- Source article: [Tonen](https://www.producthunt.com/products/tonen) (Product Hunt)
+- Category: feedback-tool
+- What it does: Tonen lets visitors leave comments directly on live websites and design prototypes, enabling real‑time, contextual feedback for designers and product teams.
+- Likely revenue model: A SaaS subscription model with tiered pricing based on the number of sites, users, and advanced features.
+- India equivalent: none found
+- India fit note: Success relies on widespread use of prototype sharing tools and a culture of inline feedback, which is still emerging in India; adoption may be slower without strong integration with local design workflows.
+- Badge guess: black
+
+## Plumbline
+- Source article: [Plumbline](https://www.producthunt.com/products/plumbline) (Product Hunt)
+- Category: devops
+- What it does: Plumbline lets developers preview and inspect the behavior of an MCP server before establishing a live connection, helping to validate configurations and avoid runtime surprises.
+- Likely revenue model: A subscription‑based SaaS model with tiered plans for individual developers and teams.
+- India equivalent: none found
+- India fit note: The product assumes widespread use of MCP servers, which are niche outside specific developer communities, so adoption in India may be limited by the relatively low prevalence of that specific server ecosystem.
+- Badge guess: black
+
+## Mailspring
+- Source article: [Mailspring 2.0](https://www.producthunt.com/products/mailspring) (Product Hunt)
+- Category: email-client
+- What it does: Mailspring is an email client that lets users customize and automate actions using natural‑language sentences. It combines a modern UI with AI‑driven features like smart replies, scheduling, and inbox organization.
+- Likely revenue model: A freemium model with a paid Pro subscription that unlocks advanced features, priority support, and additional integrations.
+- India equivalent: none found
+- India fit note: The product relies on widespread comfort with AI‑driven interfaces and unrestricted access to third‑party email clients, which may be limited in highly regulated corporate environments in India. However, the basic internet and email usage infrastructure is present.
+- Badge guess: black
+
+## Vocci
+- Source article: [Vocci](https://www.producthunt.com/products/vocci) (Product Hunt)
+- Category: ai-productivity
+- What it does: Vocci captures conversational input and automatically translates it into actionable tasks for AI models like Claude or Codex, enabling users to generate code, content, or other outputs without manual prompting.
+- Likely revenue model: A subscription‑based SaaS model with tiered pricing based on the number of AI calls or seats, possibly supplemented by usage‑based fees for high‑volume API consumption.
+- India equivalent: none found
+- India fit note: The service relies on seamless access to Anthropic's Claude and OpenAI's Codex APIs, which may have latency or pricing constraints in India, and assumes users have consistent high‑speed internet and familiarity with AI‑driven workflows that are still emerging in the Indian market.
+- Badge guess: black
+
+## ClickPe
+- Source article: [ClickPe](https://www.producthunt.com/products/clickpe) (Product Hunt)
+- Category: fintech
+- What it does: ClickPe is a platform that lets users compare loans, credit cards and bank accounts in India, helping them find the best financial products.
+- Likely revenue model: It likely earns affiliate commissions or referral fees from banks and lenders when users sign up or are approved through its platform.
+- India equivalent: BankBazaar
+- India fit note: The service depends on high internet penetration and digital onboarding processes that are already common in India, but it also requires strong consumer trust in online financial advice and seamless integration with banks' APIs.
+- Badge guess: orange
+
+## Hermes
+- Source article: [Hermes Mobile](https://www.producthunt.com/products/hermes-4) (Product Hunt)
+- Category: ai-agent
+- What it does: Hermes Mobile is the official iOS and Android app for the Hermes Agent platform, letting users access agent services from their mobile devices.
+- Likely revenue model: It likely generates revenue through subscriptions or transaction fees tied to the Hermes Agent services accessed via the app.
+- India equivalent: none found
+- India fit note: India has strong smartphone and mobile internet infrastructure to support such an app, but the underlying Hermes Agent services may not be localized or available in the Indian market.
+- Badge guess: black
+
+## Jewelbox
+- Source article: [Physis Capital leads $3.9 Mn Series A round in jewellery brand Jewelbox](https://entrackr.com/snippets/physis-capital-leads-39-mn-series-a-round-in-jewellery-brand-jewelbox-12916504) (Entrackr)
+- Category: lab-grown jewellery
+- What it does: Jewelbox designs, manufactures, and sells lab-grown diamond jewellery through online platforms and its own retail stores, offering services like lifetime buyback and custom inscriptions.
+- Likely revenue model: Revenue comes from direct sales of jewellery pieces, both online and offline, supplemented by repeat purchases and premium services such as personalization.
+- India equivalent: GIVA (Heer)
+- India fit note: Success depends on consumer trust in lab-grown diamonds and willingness to spend on premium jewellery, which is growing but still limited by price sensitivity and limited awareness in tier‑2/3 markets.
+- Badge guess: orange
+
+## Satvik
+- Source article: [Cycle Pure's Satvik launches Rudrakart, a premium Rudraksha platform with offerings priced up to  ₹5 crore](https://www.livemint.com/companies/news/cycle-pures-satvik-launches-rudrakart-a-premium-rudraksha-platform-with-offerings-priced-up-to-5-crore-11797479024402.html) (LiveMint Companies)
+- Category: spiritual e-commerce
+- What it does: Satvik's Rudrakart platform sells authenticated Rudraksha beads online, offering a range from ₹800 to ₹5 crore per bead.
+- Likely revenue model: Direct sales of high‑margin Rudraksha beads, possibly with a commission on third‑party sellers and premium authentication fees.
+- India equivalent: RudrakshaMala
+- India fit note: The model relies on existing cultural demand for authentic Rudraksha and a market of affluent buyers, both of which are present in India, though it may require robust certification infrastructure.
+- Badge guess: orange
+
