@@ -1,7 +1,7 @@
 # Top 20 Shortlist
-_Generated 2026-12-16 12:57 UTC -- auto-updated after every deep-research pass._
+_Generated 2026-12-17 07:53 UTC -- auto-updated after every deep-research pass._
 
-Ranked by risk score (lower = more promising) out of 1035 companies deep-researched so far, 4357 tracked total.
+Ranked by risk score (lower = more promising) out of 1045 companies deep-researched so far, 4363 tracked total.
 
 ---
 
@@ -203,7 +203,25 @@ Ranked by risk score (lower = more promising) out of 1035 companies deep-researc
 
 ---
 
-## 12. Tweet.app -- LOW RISK (3/10)
+## 12. Claude Chess Analyzer -- LOW RISK (2/10)
+
+**Category:** ai-coach  
+**Badge:** orange  
+**Competitor status:** surviving  
+**Regulatory:** none  
+**Capital intensity:** low  
+**Known numbers:** no public numbers found  
+**India cost estimate:** ₹8-15 lakh for MVP + small team (2 engineers, 1 product manager, cloud API usage) over 6-12 months  
+
+**AI reasoning:** The search evidence shows Chessify, a US-based AI chess platform, is still operating with revenue, indicating a surviving competitor, while no direct Indian competitor was identified. Regulatory risk is minimal as the product is pure software with no regulated sectors, and capital intensity is low, allowing a bootstrappable model.
+
+**Your notes:** _(none added yet -- click through from the dashboard to add your take)_
+
+[Full research file](companies/claude-chess-analyzer/2026-09-26-research.md) -- [Add notes](companies/claude-chess-analyzer/your-notes.md)
+
+---
+
+## 13. Tweet.app -- LOW RISK (3/10)
 
 **Category:** microblogging  
 **Badge:** black  
@@ -221,7 +239,7 @@ Ranked by risk score (lower = more promising) out of 1035 companies deep-researc
 
 ---
 
-## 13. Snitch -- LOW RISK (3/10)
+## 14. Snitch -- LOW RISK (3/10)
 
 **Category:** hr-tech  
 **Badge:** black  
@@ -239,7 +257,7 @@ Ranked by risk score (lower = more promising) out of 1035 companies deep-researc
 
 ---
 
-## 14. Sidebranch -- LOW RISK (3/10)
+## 15. Sidebranch -- LOW RISK (3/10)
 
 **Category:** dev-tools  
 **Badge:** black  
@@ -257,7 +275,7 @@ Ranked by risk score (lower = more promising) out of 1035 companies deep-researc
 
 ---
 
-## 15. cmmnts -- LOW RISK (3/10)
+## 16. cmmnts -- LOW RISK (3/10)
 
 **Category:** comment-platform  
 **Badge:** black  
@@ -275,7 +293,7 @@ Ranked by risk score (lower = more promising) out of 1035 companies deep-researc
 
 ---
 
-## 16. Grove -- LOW RISK (3/10)
+## 17. Grove -- LOW RISK (3/10)
 
 **Category:** developer-tools  
 **Badge:** black  
@@ -293,7 +311,7 @@ Ranked by risk score (lower = more promising) out of 1035 companies deep-researc
 
 ---
 
-## 17. Thaw -- LOW RISK (3/10)
+## 18. Thaw -- LOW RISK (3/10)
 
 **Category:** productivity  
 **Badge:** black  
@@ -311,7 +329,7 @@ Ranked by risk score (lower = more promising) out of 1035 companies deep-researc
 
 ---
 
-## 18. Roadie -- LOW RISK (3/10)
+## 19. Roadie -- LOW RISK (3/10)
 
 **Category:** audio-utility  
 **Badge:** black  
@@ -329,7 +347,7 @@ Ranked by risk score (lower = more promising) out of 1035 companies deep-researc
 
 ---
 
-## 19. BrickForgerAI -- LOW RISK (3/10)
+## 20. BrickForgerAI -- LOW RISK (3/10)
 
 **Category:** generative-ai  
 **Badge:** black  
@@ -344,23 +362,5 @@ Ranked by risk score (lower = more promising) out of 1035 companies deep-researc
 **Your notes:** _(none added yet -- click through from the dashboard to add your take)_
 
 [Full research file](companies/brickforgerai/2026-09-05-research.md) -- [Add notes](companies/brickforgerai/your-notes.md)
-
----
-
-## 20. at8pm -- LOW RISK (3/10)
-
-**Category:** journaling  
-**Badge:** black  
-**Competitor status:** no-real-competitor-found  
-**Regulatory:** moderate – India’s Personal Data Protection Bill (and related data‑localisation rules for personal data) requires user data to be stored on servers in India, adding compliance overhead.  
-**Capital intensity:** low – the model is software‑only, asset‑light and can be built and scaled with modest cloud and development spend.  
-**Known numbers:** unknown  
-**India cost estimate:** unknown  
-
-**AI reasoning:** The lack of a direct Indian journaling competitor is a positive signal, but the startup must comply with emerging data‑localisation and privacy regulations, which adds moderate regulatory risk. Capital needs are low, so the overall risk remains modest, yielding a score of 3 out of 10.
-
-**Your notes:** _(none added yet -- click through from the dashboard to add your take)_
-
-[Full research file](companies/at8pm/2026-09-05-research.md) -- [Add notes](companies/at8pm/your-notes.md)
 
 ---
