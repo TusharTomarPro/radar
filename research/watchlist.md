@@ -4424,3 +4424,47 @@
 | Kitten Red | compression | black | 2026-12-18 | none found |
 | DeepSeek Harness | ai-agent | black | 2026-12-18 | none found |
 | Magnolia | cybersecurity | black | 2026-12-18 | none found |
+| NanoCorp | ai-agent | orange | 2026-12-18 | Instamojo |
+| Suzu Transcribe | music-tech | black | 2026-12-18 | none found |
+| Ichi Go | proptech | black | 2026-12-18 | none found |
+| FeatureTape | ai-video | orange | 2026-12-18 | InVideo |
+| Spitball | prototype-tool | black | 2026-12-18 | none found |
+| Gesit | ai-accessibility | black | 2026-12-18 | none found |
+| StackBlaze | devops-automation | black | 2026-12-18 | none found |
+| Open Racer Sim | browser-gaming | black | 2026-12-18 | none found |
+| Swytchcode | ai-agent | black | 2026-12-18 | none found |
+| Radiq | workflow-automation | orange | 2026-12-18 | Zoho Flow |
+| Termexo | devops | black | 2026-12-18 | none found |
+| Copostr | content-automation | orange | 2026-12-18 | Pepper Content |
+| StepInside | proptech | orange | 2026-12-18 | Housing.com |
+| Clipwing | video-automation | orange | 2026-12-18 | InVideo |
+| KADS | ai-marketing | black | 2026-12-18 | none found |
+| Yakatale | kid-customization | orange | 2026-12-18 | Storypod |
+| Tandem | ai-agent | orange | 2026-12-18 | Haptik |
+| Hebbian RUA | robotics-ai | black | 2026-12-18 | none found |
+| TinySearch | search-api | black | 2026-12-18 | none found |
+| Neural Canvas | ai-agent | black | 2026-12-18 | none found |
+| FindMeProfit | resale-tech | black | 2026-12-18 | none found |
+| Bombastra | ai-worldbuilding | black | 2026-12-18 | none found |
+| Fredrin | collaborative-dev | black | 2026-12-18 | none found |
+| tinytoken | ai-productivity | black | 2026-12-18 | none found |
+| Sprocket | ai-agent | black | 2026-12-18 | none found |
+| OpenQodex | ai-code-review | black | 2026-12-18 | none found |
+| AgentCall | ai-agent | orange | 2026-12-18 | Vernacular.ai |
+| Purrsuit | social-gaming | black | 2026-12-18 | none found |
+| Revternal | lead-gen | orange | 2026-12-18 | LeadSquared |
+| Nabbra | hearing-tech | black | 2026-12-18 | none found |
+| Murshid Browser | ai-browser | black | 2026-12-18 | none found |
+| Revolte | devops | black | 2026-12-18 | none found |
+| Gamabl | no-code gaming | black | 2026-12-18 | none found |
+| Vaultite | knowledge-base | black | 2026-12-18 | none found |
+| Snap by Brila | website-builder | black | 2026-12-18 | none found |
+| Ulpaso | ai-music | black | 2026-12-18 | none found |
+| B8Grid | ai-devops | black | 2026-12-18 | none found |
+| Space World ’96 | vr-experience | black | 2026-12-18 | none found |
+| Heedeo | fraud-prevention | black | 2026-12-18 | none found |
+| Hintora | ai-assistant | black | 2026-12-18 | none found |
+| Inflow AI | ai-assist | black | 2026-12-18 | none found |
+| NoModem | cellular-iot | black | 2026-12-18 | none found |
+| GR Inc | ai-model | black | 2026-12-18 | none found |
+| Prozo | supply-chain | orange | 2026-12-18 | Udaan |
