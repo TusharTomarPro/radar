@@ -39631,3 +39631,150 @@
 {"ts": "2026-12-18 12:17:19", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
 {"ts": "2026-12-18 12:17:19", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
 {"ts": "2026-12-18 12:17:19", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:29:52", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:29:57", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:30:01", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:30:05", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:30:10", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:30:14", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:30:19", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:30:19", "provider": "gemini", "model": null, "tier": "extract", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:30:19", "provider": "mistral", "model": "mistral-small-latest", "tier": "extract", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:30:20", "provider": "groq", "model": "openai/gpt-oss-120b", "tier": "extract", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:30:24", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:30:29", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:30:33", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:30:37", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:30:37", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:30:38", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:30:38", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:30:38", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:30:43", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:30:47", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:30:47", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:30:47", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:30:47", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:30:47", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:30:52", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:30:56", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:30:56", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:30:56", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:30:56", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:30:57", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:31:01", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:31:05", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:31:05", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:31:05", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:31:05", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:31:05", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:31:10", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:31:14", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:31:14", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:31:14", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:31:15", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:31:15", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:31:19", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:31:23", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:31:23", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:31:23", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:31:23", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:31:23", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:31:28", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:31:32", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:31:32", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:31:32", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:31:32", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:31:33", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:31:37", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:31:41", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:31:41", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:31:41", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:31:41", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:31:41", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:31:46", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:31:50", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:31:51", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:31:51", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:31:51", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:31:51", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:31:56", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:32:00", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:32:00", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:32:00", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:32:00", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:32:00", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:32:05", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:32:09", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:32:09", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:32:09", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:32:09", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:32:09", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:32:14", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:32:14", "provider": "gemini", "model": null, "tier": "extract", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:32:14", "provider": "mistral", "model": "mistral-small-latest", "tier": "extract", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:32:15", "provider": "groq", "model": "openai/gpt-oss-120b", "tier": "extract", "ok": true, "note": ""}
+{"ts": "2026-12-18 17:32:19", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:32:19", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:32:19", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:32:19", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:32:19", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:32:24", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:32:24", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:32:24", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:32:24", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:32:24", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:32:28", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:32:28", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:32:28", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:32:28", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:32:29", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:32:33", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:32:33", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:32:33", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:32:33", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:32:33", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:32:37", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:32:37", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:32:38", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:32:38", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:32:38", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:32:42", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:32:42", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:32:42", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:32:42", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:32:42", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:32:46", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:32:46", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:32:46", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:32:47", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:32:47", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:32:51", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:32:51", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:32:51", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:32:51", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:32:51", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:32:55", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:32:55", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:32:55", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:32:55", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:32:56", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:33:00", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:33:00", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:33:00", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:33:00", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:33:00", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:33:04", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:33:04", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:33:05", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:33:05", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:33:05", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:33:09", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:33:09", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:33:09", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:33:09", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:33:09", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}
+{"ts": "2026-12-18 17:33:13", "provider": "groq", "model": "openai/gpt-oss-20b", "tier": "filter", "ok": false, "note": "groq rate limited"}
+{"ts": "2026-12-18 17:33:13", "provider": "mistral", "model": "mistral-small-latest", "tier": "filter", "ok": false, "note": "mistral HTTP 402"}
+{"ts": "2026-12-18 17:33:14", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4-pro-0813", "tier": "filter", "ok": false, "note": "nvidia HTTP 410"}
+{"ts": "2026-12-18 17:33:14", "provider": "gemini", "model": null, "tier": "filter", "ok": false, "note": "gemini rate limited"}
+{"ts": "2026-12-18 17:33:14", "provider": "openrouter", "model": "openrouter/free", "tier": "filter", "ok": false, "note": "openrouter rate limited"}

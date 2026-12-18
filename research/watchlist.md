@@ -4468,3 +4468,5 @@
 | NoModem | cellular-iot | black | 2026-12-18 | none found |
 | GR Inc | ai-model | black | 2026-12-18 | none found |
 | Prozo | supply-chain | orange | 2026-12-18 | Udaan |
+| Wandeo | ai-video | orange | 2026-12-18 | InVideo |
+| Tuco Kids | d2c | orange | 2026-12-18 | Mamaearth |

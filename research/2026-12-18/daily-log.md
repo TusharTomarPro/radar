@@ -439,3 +439,21 @@
 - India fit note: The model relies on a mature digital B2B marketplace ecosystem and widespread acceptance of supply‑chain financing, both of which already exist in India, so adoption should be feasible.
 - Badge guess: orange
 
+## Wandeo
+- Source article: [Wandeo](https://www.producthunt.com/products/wandeo) (Product Hunt)
+- Category: ai-video
+- What it does: Wandeo uses generative AI to automatically script, edit, and render product videos from supplied assets, delivering a ready‑to‑publish video with minimal user effort.
+- Likely revenue model: Subscription‑based SaaS with tiered plans based on video volume or feature access.
+- India equivalent: InVideo
+- India fit note: India has a large base of e‑commerce and SaaS firms that need quick video content, but widespread adoption depends on reliable high‑speed internet and willingness to replace manual video production with AI, which is growing but still nascent.
+- Badge guess: orange
+
+## Tuco Kids
+- Source article: [Exclusive: D2C Brand Tuco Kids In Talks To Raise $8 Mn From Sorin Investments, Existing Investors](https://inc42.com/buzz/tuco-kids-in-talks-to-raise-8-mn-at-inr-600-cr-valuation-sorin-investments-joins-round/) (Inc42)
+- Category: d2c
+- What it does: Tuco Kids is a direct‑to‑consumer brand that sells children’s personal‑care products such as shampoos, body washes and lotions online.
+- Likely revenue model: Revenue comes from direct online sales of its product range, often via its own website and e‑commerce platforms, sometimes with subscription or bundle offers.
+- India equivalent: Mamaearth
+- India fit note: India already has strong online demand for baby and kids hygiene products, but price sensitivity and the need for extensive tier‑2/3 distribution could affect scaling compared to the US market.
+- Badge guess: orange
+
