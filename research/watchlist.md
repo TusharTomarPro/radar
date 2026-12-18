@@ -4419,3 +4419,8 @@
 | Opus5 | ai-assistant | black | 2026-12-17 | none found |
 | Autofac | industrial-automation | orange | 2026-12-17 | Kirloskar |
 | Gazelle | e-bike | orange | 2026-12-17 | Hero Electric |
+| Thinking Machines | real-time AI | black | 2026-12-18 | none found |
+| Mathocalypse Tracker | academic-tech | black | 2026-12-18 | none found |
+| Kitten Red | compression | black | 2026-12-18 | none found |
+| DeepSeek Harness | ai-agent | black | 2026-12-18 | none found |
+| Magnolia | cybersecurity | black | 2026-12-18 | none found |
