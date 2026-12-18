@@ -457,3 +457,48 @@
 - India fit note: India already has strong online demand for baby and kids hygiene products, but price sensitivity and the need for extensive tier‑2/3 distribution could affect scaling compared to the US market.
 - Badge guess: orange
 
+## Poncle
+- Source article: [Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday](https://www.theverge.com/games/1059335/vampire-survivors-party-poncle) (The Verge)
+- Category: party-game
+- What it does: Poncle's Vampire Party is a retro‑style multiplayer party game where players throw rocks at each other in chaotic arena matches. It launched on Steam with a limited‑time free period before becoming a $1.99 paid title.
+- Likely revenue model: A one‑time purchase price of $1.99 after an initial free‑to‑play window, possibly supplemented by future DLC or cosmetic microtransactions.
+- India equivalent: none found
+- India fit note: The game relies on PC‑centric Steam distribution and a culture of casual, low‑cost indie titles, which exists in India but is limited by lower PC‑gaming penetration and payment friction for sub‑$2 purchases.
+- Badge guess: black
+
+## chonk.cpp
+- Source article: [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)](https://github.com/V3sr/chonk.cpp) (Hacker News (front page))
+- Category: ai-inference
+- What it does: An open‑source C++ library that optimizes inference of large language models (e.g., Mistral 5 Nano) on consumer GPUs, delivering high token‑per‑second throughput.
+- Likely revenue model: Primarily free and open‑source; revenue may come from donations, sponsorships, or paid consulting/support services.
+- India equivalent: none found
+- India fit note: The product relies on high‑end consumer GPUs (RTX 3090) and a community of developers comfortable with C++ and low‑level model optimization, which are less common in India’s current AI startup ecosystem.
+- Badge guess: black
+
+## Anna's Archive Torrent Swarm Triage
+- Source article: [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) (Hacker News (front page))
+- Category: torrent-management
+- What it does: A tool that scans, categorises and prioritises torrent swarms for Anna's Archive, helping volunteers identify healthy torrents and allocate seeding resources efficiently.
+- Likely revenue model: Operates as a free, open‑source community project funded primarily through donations and grants.
+- India equivalent: none found
+- India fit note: The service relies on a global volunteer seeding network and the existence of a large, uncensored shadow‑library ecosystem, which are less prevalent in India due to stricter copyright enforcement and lower awareness of such archives.
+- Badge guess: black
+
+## Swarmholler
+- Source article: [Swarmholler: Search Anna's Archive and other book and paper catalogs offline](https://github.com/emberian/swarmholler) (Hacker News (front page))
+- Category: offline-search
+- What it does: Swarmholler creates local SQLite indexes from Anna’s Archive and other bibliographic dumps, letting users search books and academic papers offline via a browser or terminal. It can also retrieve missing torrent pieces and locate open‑access PDFs through OpenAlex.
+- Likely revenue model: Probably an open‑source tool funded by donations, sponsorships, or paid enterprise support/licensing for advanced features.
+- India equivalent: none found
+- India fit note: The service relies on torrent access and large offline database downloads, which may face ISP throttling or legal restrictions in India, and requires users to have sufficient storage and bandwidth to maintain the indexes.
+- Badge guess: black
+
+## Foxfire
+- Source article: [Foxfire is the key to this wooden necklace's green glow](https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/) (Ars Technica)
+- Category: bio-jewelry
+- What it does: Foxfire creates wooden necklaces that emit a natural green glow by embedding bioluminescent fungi that feed on decaying wood. The glow is a chemical reaction that lasts for several hours.
+- Likely revenue model: Direct‑to‑consumer sales of premium glowing necklaces through an online storefront and boutique retailers.
+- India equivalent: none found
+- India fit note: The concept relies on a niche acceptance of biotech‑based fashion and a steady supply of treated wood with live fungi, which may face regulatory hurdles and limited consumer familiarity in India.
+- Badge guess: black
+

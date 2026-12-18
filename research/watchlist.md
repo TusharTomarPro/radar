@@ -4470,3 +4470,8 @@
 | Prozo | supply-chain | orange | 2026-12-18 | Udaan |
 | Wandeo | ai-video | orange | 2026-12-18 | InVideo |
 | Tuco Kids | d2c | orange | 2026-12-18 | Mamaearth |
+| Poncle | party-game | black | 2026-12-18 | none found |
+| chonk.cpp | ai-inference | black | 2026-12-18 | none found |
+| Anna's Archive Torrent Swarm Triage | torrent-management | black | 2026-12-18 | none found |
+| Swarmholler | offline-search | black | 2026-12-18 | none found |
+| Foxfire | bio-jewelry | black | 2026-12-18 | none found |
