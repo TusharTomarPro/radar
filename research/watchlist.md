@@ -4475,3 +4475,6 @@
 | Anna's Archive Torrent Swarm Triage | torrent-management | black | 2026-12-18 | none found |
 | Swarmholler | offline-search | black | 2026-12-18 | none found |
 | Foxfire | bio-jewelry | black | 2026-12-18 | none found |
+| FastToken | ai-inference | black | 2026-12-19 | none found |
+| Immich | photo-backup | black | 2026-12-19 | none found |
+| Bongo Cat | web-toy | black | 2026-12-19 | none found |
