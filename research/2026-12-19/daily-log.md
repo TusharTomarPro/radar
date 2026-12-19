@@ -88,3 +88,48 @@
 - India fit note: The service relies on high‑speed internet and a community fluent in English and familiar with ML research, which are growing in India but still concentrated in urban tech hubs.
 - Badge guess: orange
 
+## Manifold Security
+- Source article: [Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks](https://www.manifold.security/blog/chicane-open-source-web-decoy) (Hacker News (front page))
+- Category: cybersecurity
+- What it does: Manifold open‑sourced Chicane, a web‑decoy that mimics vulnerable sites to attract and detect AI‑generated attack traffic. It alerts defenders when malicious AI tools probe or exploit the decoy.
+- Likely revenue model: Enterprise subscription for its broader managed detection and response platform, with upsells for premium threat‑intelligence and support services.
+- India equivalent: none found
+- India fit note: The solution relies on widespread adoption of AI‑driven attack detection and integration with advanced SOC tooling, which many Indian enterprises have yet to implement at scale.
+- Badge guess: black
+
+## Low Tech Webring Directory
+- Source article: [Low Tech Webring Directory](https://emreed.net/LowTech_Directory) (Hacker News (front page))
+- Category: webring
+- What it does: Provides a curated directory of low‑tech webring sites, allowing users to discover and join niche web communities without relying on modern platforms.
+- Likely revenue model: Runs on a mix of donations, sponsorships and modest advertising to cover hosting costs.
+- India equivalent: WebRing.in
+- India fit note: The concept relies on a community of site owners willing to join a webring, which exists in India but remains a niche hobby; technical infrastructure is fine, but user adoption may be slower due to limited awareness.
+- Badge guess: orange
+
+## Lego 3D Printer
+- Source article: [You can build a working 3D printer almost entirely from Lego bricks](https://www.engadget.com/2345277/lego-brick-3d-printer-diy-github-project/) (Engadget)
+- Category: maker-tech
+- What it does: A DIY 3D printer whose frame is built almost entirely from Lego bricks, costing under $200 total.
+- Likely revenue model: The creator likely monetises through selling build guides, kits or related components rather than the printer itself.
+- India equivalent: none found
+- India fit note: The concept relies on easy access to a wide range of Lego parts and a community of hobbyist makers; while Lego is sold in India, the price point and availability of specific bricks may limit replication, and the necessary electronics may be harder to source cheaply.
+- Badge guess: black
+
+## SleepGuard
+- Source article: [These Android apps can stop video playback when you accidentally fall asleep](https://www.engadget.com/2345269/android-apps-stop-video-playback-sleep/) (Engadget)
+- Category: sleep-tech
+- What it does: SleepGuard is an Android app that monitors user movement and sound to detect when the user falls asleep, then automatically pauses video playback to prevent missed content.
+- Likely revenue model: The app likely follows a freemium model, offering basic functionality for free with ads and a paid tier to remove ads and unlock advanced features.
+- India equivalent: none found
+- India fit note: The app relies on users watching videos on their phones in bed and on consistent sensor data from Android devices, which may be less common in India where TV or shared devices are preferred for bedtime viewing.
+- Badge guess: black
+
+## Google
+- Source article: [How your phone's photos reveal your location through metadata](https://www.engadget.com/2339685/phone-photos-reveal-location-through-metadata/) (Engadget)
+- Category: privacy-tech
+- What it does: Offers a tool that strips GPS coordinates and other EXIF metadata from photos before they are shared or saved.
+- Likely revenue model: Provided free within Google Photos, monetized indirectly through the broader Google ecosystem (ads, cloud storage subscriptions, and data services).
+- India equivalent: none found
+- India fit note: The service relies on widespread smartphone usage and built‑in photo management apps, which exist in India, but user awareness of metadata privacy is lower, so adoption may be slower.
+- Badge guess: black
+

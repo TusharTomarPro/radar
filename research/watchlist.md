@@ -4485,3 +4485,8 @@
 | Ginnel | desktop-utility | black | 2026-12-19 | none found |
 | Wring | privacy-tool | black | 2026-12-19 | none found |
 | ML News | ai-curation | orange | 2026-12-19 | Analytics Vidhya |
+| Manifold Security | cybersecurity | black | 2026-12-19 | none found |
+| Low Tech Webring Directory | webring | orange | 2026-12-19 | WebRing.in |
+| Lego 3D Printer | maker-tech | black | 2026-12-19 | none found |
+| SleepGuard | sleep-tech | black | 2026-12-19 | none found |
+| Google | privacy-tech | black | 2026-12-19 | none found |
