@@ -4478,3 +4478,10 @@
 | FastToken | ai-inference | black | 2026-12-19 | none found |
 | Immich | photo-backup | black | 2026-12-19 | none found |
 | Bongo Cat | web-toy | black | 2026-12-19 | none found |
+| Agentrail | ai-agent | black | 2026-12-19 | none found |
+| Botato | meeting-ai | black | 2026-12-19 | none found |
+| Helix GTM | marketing-ai | orange | 2026-12-19 | Zoho |
+| NeedleVox | voice-coding | black | 2026-12-19 | none found |
+| Ginnel | desktop-utility | black | 2026-12-19 | none found |
+| Wring | privacy-tool | black | 2026-12-19 | none found |
+| ML News | ai-curation | orange | 2026-12-19 | Analytics Vidhya |
