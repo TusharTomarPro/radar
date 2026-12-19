@@ -133,3 +133,21 @@
 - India fit note: The service relies on widespread smartphone usage and built‑in photo management apps, which exist in India, but user awareness of metadata privacy is lower, so adoption may be slower.
 - Badge guess: black
 
+## SSHush
+- Source article: [SSHush – a policy-aware SSH agent](https://sshu.sh/) (Hacker News (front page))
+- Category: security
+- What it does: SSHush is a policy‑aware SSH agent that enforces configurable rules (e.g., allowed hosts, commands, time windows) on every SSH connection a user initiates.
+- Likely revenue model: Open‑source core with paid enterprise support, custom policy management UI, and licensing for large organizations.
+- India equivalent: none found
+- India fit note: The product relies on widespread SSH usage and a culture of strict access‑policy enforcement, which many Indian tech firms are still adopting; the required centralized policy server and compliance mindset may be less mature in India.
+- Badge guess: black
+
+## Precision Clock XL
+- Source article: [Precision Clock XL](https://mitxela.com/projects/precision_clock_xl) (Hacker News (front page))
+- Category: hardware
+- What it does: Offers a high‑precision, large‑format clock that displays time with sub‑second accuracy using a crystal oscillator and custom PCB.
+- Likely revenue model: Sells the clock kit or fully assembled units directly to enthusiasts through its website.
+- India equivalent: none found
+- India fit note: The product relies on hobbyist‑level electronics assembly, precise crystal components, and a stable power environment, which are niche in India and may face supply‑chain and consumer adoption challenges.
+- Badge guess: black
+

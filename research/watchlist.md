@@ -4490,3 +4490,5 @@
 | Lego 3D Printer | maker-tech | black | 2026-12-19 | none found |
 | SleepGuard | sleep-tech | black | 2026-12-19 | none found |
 | Google | privacy-tech | black | 2026-12-19 | none found |
+| SSHush | security | black | 2026-12-19 | none found |
+| Precision Clock XL | hardware | black | 2026-12-19 | none found |
