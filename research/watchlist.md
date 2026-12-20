@@ -4495,3 +4495,20 @@
 | Compute Cheap | ai-inference | black | 2026-12-20 | none found |
 | Claudnt | ai-agent | black | 2026-12-20 | none found |
 | Olup | digital-greetings | black | 2026-12-20 | none found |
+| Aureum | satellite-data | orange | 2026-12-20 | SatSure |
+| ZizkaDB | ai-compliance | black | 2026-12-20 | none found |
+| Awake | productivity | black | 2026-12-20 | none found |
+| Perch | ai-agent | black | 2026-12-20 | none found |
+| Hue | ai-agent | black | 2026-12-20 | none found |
+| FolderKlick | productivity | black | 2026-12-20 | none found |
+| Morgen | ai-planner | black | 2026-12-20 | none found |
+| Helmo | ai-assistant | black | 2026-12-20 | none found |
+| Upwind | dev-tools | black | 2026-12-20 | none found |
+| Rebound Mixtape | music-tech | black | 2026-12-20 | none found |
+| Tarry | ai-assistant | black | 2026-12-20 | none found |
+| Codetik | mobile-app | black | 2026-12-20 | none found |
+| Circul | waste-tech | black | 2026-12-20 | none found |
+| Rocky | ai-devtools | black | 2026-12-20 | none found |
+| Boop Diary | creative-app | black | 2026-12-20 | none found |
+| ESP-DECT | IoT | black | 2026-12-20 | none found |
+| CityWikis | local-wiki | black | 2026-12-20 | none found |
