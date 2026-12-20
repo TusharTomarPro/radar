@@ -4513,3 +4513,6 @@
 | ESP-DECT | IoT | black | 2026-12-20 | none found |
 | CityWikis | local-wiki | black | 2026-12-20 | none found |
 | Cancel-without-pain | subscription-management | black | 2026-12-20 | none found |
+| 3FS | distributed-storage | black | 2026-12-20 | none found |
+| Luxir | search-engine | black | 2026-12-20 | none found |
+| Lode Runner 2099 | gaming | black | 2026-12-20 | none found |

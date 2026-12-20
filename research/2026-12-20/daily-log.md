@@ -187,3 +187,30 @@
 - India fit note: The approach assumes users can easily locate and use online cancellation links and run scripts; in India many services lack transparent cancellation paths and consumer‑rights enforcement is weaker, which could reduce adoption.
 - Badge guess: black
 
+## 3FS
+- Source article: [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs) (Hacker News (front page))
+- Category: distributed-storage
+- What it does: 3FS is an open‑source, high‑performance distributed filesystem designed for AI/ML workloads, offering fast parallel reads and writes across commodity hardware.
+- Likely revenue model: Monetisation likely comes from enterprise support contracts, managed service offerings, or licensing of premium features on top of the open‑source core.
+- India equivalent: none found
+- India fit note: The product relies on high‑speed networking (e.g., RDMA, 100 GbE) and dense GPU clusters that are still limited to large data‑center players in India, making immediate adoption challenging.
+- Badge guess: black
+
+## Luxir
+- Source article: [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/) (Hacker News (front page))
+- Category: search-engine
+- What it does: Luxir is an open‑source search platform that combines full‑text, vector (semantic) and faceted search with built‑in analytics capabilities.
+- Likely revenue model: They likely follow an open‑core model, offering the core engine for free and monetising through hosted SaaS, enterprise support, and premium features or licensing.
+- India equivalent: none found
+- India fit note: The product relies on high‑performance cloud infrastructure and a developer community comfortable with open‑source search stacks, which are present in India, but the market is dominated by global players like Elastic and Algolia, leaving limited local competition.
+- Badge guess: black
+
+## Lode Runner 2099
+- Source article: [Lode Runner 2099 (now with online vs/coop play)](https://loderunner2099.techpique.com) (Hacker News (front page))
+- Category: gaming
+- What it does: A modern remake of the classic Lode Runner platformer that adds online versus and cooperative multiplayer modes.
+- Likely revenue model: Sells the game as a one‑time purchase on digital storefronts (e.g., Steam, Epic) possibly with optional cosmetic DLC.
+- India equivalent: none found
+- India fit note: The game relies on stable broadband or mobile data for real‑time multiplayer, which is available in many Indian metros but less reliable in rural areas; also, the niche retro‑platformer audience may be smaller in India.
+- Badge guess: black
+
