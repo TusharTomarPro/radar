@@ -178,3 +178,12 @@
 - India fit note: Success depends on a critical mass of hyper‑local contributors and reliable internet access; India's multilingual landscape and lower habit of crowd‑sourced city documentation could slow adoption.
 - Badge guess: black
 
+## Cancel-without-pain
+- Source article: [Show HN: Open list of 51 direct cancellation links and refund dispute scripts](https://github.com/hitxueliang/cancel-without-pain) (Hacker News (front page))
+- Category: subscription-management
+- What it does: Provides an open-source list of direct cancellation URLs and refund dispute scripts to help users terminate subscriptions and contest charges.
+- Likely revenue model: Open‑source project likely sustained through donations, sponsorships, or community contributions rather than direct sales.
+- India equivalent: none found
+- India fit note: The approach assumes users can easily locate and use online cancellation links and run scripts; in India many services lack transparent cancellation paths and consumer‑rights enforcement is weaker, which could reduce adoption.
+- Badge guess: black
+

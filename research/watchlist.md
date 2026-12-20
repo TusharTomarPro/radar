@@ -4512,3 +4512,4 @@
 | Boop Diary | creative-app | black | 2026-12-20 | none found |
 | ESP-DECT | IoT | black | 2026-12-20 | none found |
 | CityWikis | local-wiki | black | 2026-12-20 | none found |
+| Cancel-without-pain | subscription-management | black | 2026-12-20 | none found |
