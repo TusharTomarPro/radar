@@ -4492,3 +4492,6 @@
 | Google | privacy-tech | black | 2026-12-19 | none found |
 | SSHush | security | black | 2026-12-19 | none found |
 | Precision Clock XL | hardware | black | 2026-12-19 | none found |
+| Compute Cheap | ai-inference | black | 2026-12-20 | none found |
+| Claudnt | ai-agent | black | 2026-12-20 | none found |
+| Olup | digital-greetings | black | 2026-12-20 | none found |
