@@ -12756,5 +12756,113 @@
     "india_cost_estimate": "\u20b920\u201130\u202flakh for the first 6\u201112\u202fmonths. This covers cloud/API usage (\u2248\u20b92\u20114\u202flakh), a small engineering team (2\u20113 engineers at \u20b96\u20119\u202flakh each for half a year), and minimal overhead/operations.",
     "risk_score": 5,
     "risk_reasoning": "Sayble faces a crowded SaaS meeting\u2011assistant market (Cresta, Fireflies.ai, Otter.ai, etc.), which pushes the badge to orange. Regulatory exposure is moderate due to data\u2011privacy compliance, but the business model is low\u2011capital and asset\u2011light, limiting financial risk. Combined, these factors give a mid\u2011range risk score."
+  },
+  "mum::2026-09-28": {
+    "company": "MuM",
+    "category": "markdown-editor",
+    "revised_badge": "black",
+    "competitor_status": "no-real-competitor-found",
+    "regulatory_flag": "none",
+    "capital_intensity": "low \u2013 a SaaS markdown editor is asset\u2011light, requiring only cloud hosting and a small engineering team, so it can become profitable with modest funding.",
+    "known_numbers": "Revenue reported for a company named MUM (software segment) grew 8.2% YoY to EUR\u202f130.75\u202fM in 2026, with Q1\u202f2026 revenue of EUR\u202f71.56\u202fM. No specific funding, valuation, or user\u2011count figures were found for the MuM markdown\u2011editor startup.",
+    "india_cost_estimate": "\u20b912\u201120\u202flakh for 6\u201112\u202fmonths (cloud hosting ~\u20b93\u20115\u202flakh, 2\u20113 engineers @\u20b94\u20116\u202flakh each, minimal marketing).",
+    "risk_score": 3,
+    "risk_reasoning": "The lack of Indian competitors suggests a clear niche, and the product is low\u2011capital and low\u2011regulatory. The main uncertainty is market adoption; if Indian developers do not embrace markdown tools, growth could stall, but overall risk remains modest."
+  },
+  "okara::2026-09-28": {
+    "company": "Okara",
+    "category": "ai-marketing",
+    "revised_badge": "orange",
+    "competitor_status": "surviving",
+    "regulatory_flag": "none (general compliance with India\u2019s pending Personal Data Protection Bill and standard data\u2011localisation expectations for SaaS, but no sector\u2011specific licensing required)",
+    "capital_intensity": "low \u2013 the model is pure SaaS/AI software, asset\u2011light and can reach profitability with modest cloud spend and a small engineering/marketing team",
+    "known_numbers": "no public numbers found for revenue, valuation, or user count. Pricing listed at $129\u202f/\u202fmonth (\u2248\u20b910.5\u202fk/mo) with no free tier.",
+    "india_cost_estimate": "\u20b912\u201120\u202flakh for 6\u201112\u202fmonths: includes cloud/AI\u2011API usage (~\u20b94\u20116\u202flakh), a core team of 3\u20114 engineers/PMs (~\u20b96\u201112\u202flakh in salaries), basic legal/compliance and office overhead (~\u20b92\u202flakh).",
+    "risk_score": 4,
+    "risk_reasoning": "Okara faces clear, funded competitors in India (Cropin, Gramophone, WRMS, eAgronom), but the market is large and SaaS AI\u2011marketing is still growing. Regulatory exposure is minimal, and the capital requirement is low, making the venture feasible, though competitive pressure keeps the risk at a moderate level."
+  },
+  "dina::2026-09-28": {
+    "company": "Dina",
+    "category": "screen-recording",
+    "revised_badge": "black",
+    "competitor_status": "no-real-competitor-found",
+    "regulatory_flag": "none",
+    "capital_intensity": "low \u2013 the model is pure SaaS (cloud hosting, API usage) and can be profitably run with a small engineering and support team.",
+    "known_numbers": "Revenue range $25\u201150\u202fM (annual, 2026); total funding $18.2\u202fM over 7 rounds; acquired April\u202f2026 by Civitta Eesti. No public MAU or valuation disclosed.",
+    "india_cost_estimate": "\u20b912\u201120\u202flakh for 6\u201112\u202fmonths (cloud & API usage ~\u20b94\u20116\u202flakh, 2\u20113 engineers + product manager ~\u20b98\u201114\u202flakh, minimal marketing).",
+    "risk_score": 3,
+    "risk_reasoning": "The market shows no direct Indian competitor, regulatory exposure is minimal, and the SaaS model is low\u2011capital. The main risk is market adoption speed and the need to localize UI/UX for Indian users, but overall the opportunity appears promising."
+  },
+  "statable::2026-09-28": {
+    "company": "Statable",
+    "category": "ai-analytics",
+    "revised_badge": "orange",
+    "competitor_status": "surviving",
+    "regulatory_flag": "moderate",
+    "capital_intensity": "low",
+    "known_numbers": "no public numbers found",
+    "india_cost_estimate": "\u20b98-15 lakh for an MVP + small team of 2-4 engineers for 6 months, excluding paid marketing",
+    "risk_score": 5,
+    "risk_reasoning": "The search evidence confirms MoEngage as a surviving AI-engagement competitor in India, which validates the orange badge but indicates a competitive landscape. Regulatory risk is moderate due to India's DPDP Act (2023) and IT Rules (2021) compliance requirements for AI analytics platforms, though capital intensity is low, resulting in an overall risk score of 5/10."
+  },
+  "shotcandy::2026-09-28": {
+    "company": "Shotcandy",
+    "category": "design-tools",
+    "revised_badge": "orange",
+    "competitor_status": "surviving",
+    "regulatory_flag": "none",
+    "capital_intensity": "low",
+    "known_numbers": "no public numbers found",
+    "india_cost_estimate": "\u20b910\u201120\u202flakh for 6\u201112\u202fmonths (cloud/API fees, 2\u20113 engineers, basic design/marketing tools, no paid acquisition)",
+    "risk_score": 4,
+    "risk_reasoning": "Shotcandy faces several active alternatives (e.g., SlimSnap, Shottr, Supershots) indicating a competitive market, but the product is a pure SaaS design tool with minimal regulatory exposure and low capital needs. The lack of disclosed revenue or user metrics adds uncertainty, yet the low\u2011cost, asset\u2011light model keeps the overall risk moderate."
+  },
+  "vantage-ai::2026-09-28": {
+    "company": "vantage.ai",
+    "category": "ai-agent",
+    "revised_badge": "black",
+    "competitor_status": "unclear",
+    "regulatory_flag": "moderate \u2013 Indian data\u2011localisation rules (e.g., the Personal Data Protection Bill draft) require personal data to be stored on servers in India, adding compliance overhead for AI\u2011agent platforms.",
+    "capital_intensity": "low \u2013 the model is software\u2011only, asset\u2011light and can reach profitability with modest cloud spend and a small engineering team.",
+    "known_numbers": "Vantage AI is estimated to generate about $145\u202fk annual revenue (\u2248\u20b91.2\u202fcr) with a valuation of $38.6\u202fM; it reportedly has 1 employee. A separate entity called VantageAI (supply\u2011chain forecasting) raised $45\u202fM Series\u202fC in Jan\u202f2026 and faced operational setbacks, but it appears to be a different product line.",
+    "india_cost_estimate": "\u20b912\u201120\u202flakh for 6\u201112\u202fmonths (cloud/API usage ~\u20b95\u20118\u202flakh, 2\u20113 engineers @ \u20b93\u20115\u202flakh each, minimal legal/compliance spend).",
+    "risk_score": 3,
+    "risk_reasoning": "The venture faces modest regulatory friction (data localisation) and low capital needs, making it relatively low\u2011risk. However, the competitor landscape is unclear and the market is still evolving, so there is uncertainty about future competitive pressure."
+  },
+  "ryu-journal::2026-09-28": {
+    "company": "Ryu Journal",
+    "category": "wellness",
+    "revised_badge": "black",
+    "competitor_status": "no-real-competitor-found",
+    "regulatory_flag": "none",
+    "capital_intensity": "low",
+    "known_numbers": "no public numbers found",
+    "india_cost_estimate": "\u20b918-30 lakh for 6-12 months with a 2-4 person team (iOS developer, designer, part-time ops), minimal cloud/API costs, Apple Developer fee, and no paid marketing",
+    "risk_score": 4,
+    "risk_reasoning": "No India-specific competitor was confirmed in the search evidence, and the offline, no-account model sidesteps data-localization and sector-licensing rules, keeping regulatory and capital intensity low. However, the space is crowded globally (Day One, Stoic, Obsidian, etc.) and Indian consumers are price-sensitive, so converting free users to paid plans is the main execution risk rather than regulation or burn."
+  },
+  "pip::2026-09-28": {
+    "company": "PIP",
+    "category": "ai-assistant",
+    "revised_badge": "black",
+    "competitor_status": "no-real-competitor-found",
+    "regulatory_flag": "high \u2013 RBI Payment Aggregator / Payment Instrument licence requirements, KYC/AML rules, and mandatory data localisation under the RBI and IT Act create a steep compliance barrier.",
+    "capital_intensity": "high \u2013 the model relies on large\u2011scale AI infrastructure, integration with major social platforms and extensive compliance work, demanding significant upfront cash burn.",
+    "known_numbers": "valuation after Sep\u202f2025 raise: $20\u202fB (AI Magazine); monthly active users Feb\u202f2026: 37.9\u202fM (Similarweb via Fast Company); peak monthly web visits Oct\u202f2025: 219\u202fM (Similarweb via Fast Company). No public revenue or pricing figures were found.",
+    "india_cost_estimate": "\u20b92\u20114\u202fcrore (\u2248\u202f\u20b920\u201140\u202fmillion) for a 6\u201112\u202fmonth pilot \u2013 covering a lean team of 4\u20116 engineers/product/compliance staff, cloud compute (GPU/TPU) and basic legal/licensing fees, without paid user acquisition.",
+    "risk_score": 7,
+    "risk_reasoning": "While PIP shows strong global traction, the Indian market faces high regulatory hurdles for payment\u2011linked AI services and requires substantial capital for AI infrastructure and compliance. The lack of existing competitors is more a function of these barriers than a market vacuum, raising the overall risk to a moderate\u2011high level."
+  },
+  "parley::2026-09-28": {
+    "company": "Parley",
+    "category": "decentralized chat",
+    "revised_badge": "black",
+    "competitor_status": "no-real-competitor-found",
+    "regulatory_flag": "moderate \u2013 must comply with India\u2019s IT Act (including Section\u202f69A), the pending Personal Data Protection Bill and Intermediary Guidelines; no special licence but data\u2011localisation and encryption rules add friction.",
+    "capital_intensity": "low \u2013 the product is pure software (cloud\u2011hosted APIs, UI), so it can be built and run with a small engineering team and modest cloud spend.",
+    "known_numbers": "Annual revenue $85,555 (estimated), estimated valuation $273,776; no public funding disclosed (one source mentions a $500K seed round from Y\u202fCombinator but no valuation).",
+    "india_cost_estimate": "\u20b920\u201130\u202flakh for a 6\u201112\u202fmonth MVP and ops (cloud & API costs ~\u20b92\u202flakh, 2\u20113 engineers @ \u20b912\u201115\u202flakh/yr each, product/ops headcount ~\u20b96\u20118\u202flakh, plus misc overhead).",
+    "risk_score": 3,
+    "risk_reasoning": "With no clear Indian competitor, the market gap is attractive, but moderate regulatory compliance (data\u2011localisation, telecom rules) adds some friction. The business is low\u2011capital and software\u2011only, limiting cash burn, and the scant public financials suggest a very early\u2011stage venture, keeping overall risk modest."
   }
 }
