@@ -4520,3 +4520,20 @@
 | Iskierka | synthetic-data | black | 2026-12-21 | none found |
 | FitCommunity | healthtech | orange | 2026-12-21 | Fittr |
 | Maverick | ai-education | orange | 2026-12-21 | BYJU'S |
+| WhatsUp | ai-monitoring | black | 2026-12-21 | none found |
+| Boski | e-commerce | orange | 2026-12-21 | Zepo |
+| Lomra | creative-ai | black | 2026-12-21 | none found |
+| Pitch | presentation-ai | black | 2026-12-21 | none found |
+| Elyx | ai-design | black | 2026-12-21 | none found |
+| Tembo Bots | ai-agent | black | 2026-12-21 | none found |
+| Take Take Take | chess-tech | black | 2026-12-21 | none found |
+| Cape | ai-agent | black | 2026-12-21 | none found |
+| Descript | video-editing | orange | 2026-12-21 | InVideo |
+| OpenWaka | ai-assistant | black | 2026-12-21 | none found |
+| AgentWeb | ai-agent | orange | 2026-12-21 | Zoho Flow |
+| Screpy | seo-ai | orange | 2026-12-21 | RankWatch |
+| Lake | privacy-browser | orange | 2026-12-21 | DuckDuckGo |
+| Koji | ai-research | orange | 2026-12-21 | SurveySparrow |
+| Inscriptions Library | cultural-tech | orange | 2026-12-21 | Archaeological Survey of India digital archive |
+| Lymph Labs | healthtech | orange | 2026-12-21 | Docplexus |
+| Atovio | wearable-air-purifier | black | 2026-12-21 | none found |
