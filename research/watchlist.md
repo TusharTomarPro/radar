@@ -4516,3 +4516,7 @@
 | 3FS | distributed-storage | black | 2026-12-20 | none found |
 | Luxir | search-engine | black | 2026-12-20 | none found |
 | Lode Runner 2099 | gaming | black | 2026-12-20 | none found |
+| AstroAI | astrology-tech | orange | 2026-12-21 | AstroSage |
+| Iskierka | synthetic-data | black | 2026-12-21 | none found |
+| FitCommunity | healthtech | orange | 2026-12-21 | Fittr |
+| Maverick | ai-education | orange | 2026-12-21 | BYJU'S |
