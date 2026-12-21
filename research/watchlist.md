@@ -4537,3 +4537,9 @@
 | Inscriptions Library | cultural-tech | orange | 2026-12-21 | Archaeological Survey of India digital archive |
 | Lymph Labs | healthtech | orange | 2026-12-21 | Docplexus |
 | Atovio | wearable-air-purifier | black | 2026-12-21 | none found |
+| Earendil | ai-agent | black | 2026-12-21 | none found |
+| Year of Travel | travel-tech | black | 2026-12-21 | none found |
+| OpenTrace | subscription-management | black | 2026-12-21 | none found |
+| Common Traces | ai-agent | black | 2026-12-21 | none found |
+| Pi Roam | ai-agent | black | 2026-12-21 | none found |
+| NuPlay AI | agentic AI | orange | 2026-12-21 | Talview |

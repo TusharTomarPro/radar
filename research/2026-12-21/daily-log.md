@@ -187,3 +187,57 @@
 - India fit note: Success in India would rely on consumer willingness to wear a device continuously and on a reliable supply chain for filter replacements, which may be limited in many regions; charging infrastructure and awareness of personal air‑quality monitoring are also less prevalent.
 - Badge guess: black
 
+## Earendil
+- Source article: [Earendil releases Pi Roam, an open source agentic operating system](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/) (TechCrunch)
+- Category: ai-agent
+- What it does: Pi Roam is an open source agentic operating system that enables developers to build, orchestrate, and run AI agents for a variety of tasks.
+- Likely revenue model: Earendil likely monetizes through enterprise support contracts, hosted managed services, and premium features or tooling around the Pi platform.
+- India equivalent: none found
+- India fit note: Success depends on widespread availability of high‑performance cloud compute and a developer ecosystem comfortable with building AI agents, both of which are still maturing in India, potentially limiting rapid adoption.
+- Badge guess: black
+
+## Year of Travel
+- Source article: [Year of Travel](https://www.producthunt.com/products/year-of-travel) (Product Hunt)
+- Category: travel-tech
+- What it does: It lets users input the places they visited over a year and generates a personalized globe illustration of their travel routes.
+- Likely revenue model: Sells printed globe posters or digital downloads and may offer premium customization or subscription for ongoing tracking.
+- India equivalent: none found
+- India fit note: The product relies on users regularly logging trips and on demand printing services, which are available in India, but cultural emphasis on sharing travel art is lower, and logistics for high‑quality globe prints may be limited.
+- Badge guess: black
+
+## OpenTrace
+- Source article: [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces) (Hacker News (front page))
+- Category: subscription-management
+- What it does: A platform that lets users export, anonymize, and publicly share the usage traces of their digital subscriptions, turning personal data into open-source community insights.
+- Likely revenue model: Freemium model with paid premium analytics dashboards and API access for enterprises seeking aggregated usage insights.
+- India equivalent: none found
+- India fit note: The model relies on strong data‑portability norms and a culture of openly sharing personal usage data, which are less prevalent in India; additionally, limited awareness of subscription‑level analytics may hinder adoption.
+- Badge guess: black
+
+## Common Traces
+- Source article: [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) (Hacker News (front page))
+- Category: ai-agent
+- What it does: Provides a platform where developers can upload logs from AI agents, creating a shared dataset that accelerates research and development of open‑source large language models.
+- Likely revenue model: Offers a freemium model with paid enterprise plans for advanced analytics, data licensing, and custom model training services.
+- India equivalent: none found
+- India fit note: Success relies on a mature ecosystem of autonomous AI agents and a culture of open data sharing, which are still nascent in India; limited bandwidth and data‑privacy concerns could also hinder adoption.
+- Badge guess: black
+
+## Pi Roam
+- Source article: [Pi Roam](https://pi.dev/roam) (Hacker News (front page))
+- Category: ai-agent
+- What it does: Pi Roam lets AI agents autonomously navigate and interact with multiple web pages to gather information and perform tasks across the internet. It provides a framework for developers to build agents that can ‘roam’ the web without manual prompting.
+- Likely revenue model: Subscription‑based SaaS with tiered pricing (plus usage‑based overages) for developers and enterprises building AI‑driven workflows.
+- India equivalent: none found
+- India fit note: Success depends on widespread developer adoption of autonomous web‑browsing agents and reliable high‑speed internet; while India has strong internet penetration, enterprise readiness for such AI agents is still emerging, and data‑privacy regulations may add friction.
+- Badge guess: black
+
+## NuPlay AI
+- Source article: [IndiGo Ventures invests in enterprise agentic AI firm NuPlay AI](https://economictimes.indiatimes.com/tech/funding/indigo-ventures-invests-in-enterprise-agentic-ai-firm-nuplay-ai/articleshow/136929159.cms) (Economic Times Tech)
+- Category: agentic AI
+- What it does: Provides AI-driven agents that automate hiring, onboarding, and workforce engagement processes for enterprises.
+- Likely revenue model: Enterprise SaaS subscription with tiered pricing based on usage and feature set.
+- India equivalent: Talview
+- India fit note: The model relies on widespread corporate adoption of AI for HR, which is growing in India, but success may be limited by concerns over data privacy, bias in AI decisions, and varying digital maturity across firms.
+- Badge guess: orange
+
