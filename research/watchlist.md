@@ -4543,3 +4543,8 @@
 | Common Traces | ai-agent | black | 2026-12-21 | none found |
 | Pi Roam | ai-agent | black | 2026-12-21 | none found |
 | NuPlay AI | agentic AI | orange | 2026-12-21 | Talview |
+| Unrefuse | ai-agent | black | 2026-12-22 | none found |
+| Kimi AI | ai-assistant | black | 2026-12-22 | none found |
+| KokoroTTS | ai-tts | black | 2026-12-22 | none found |
+| Zoomedo | healthtech | orange | 2026-12-22 | Practo |
+| Gladful | kids-snacks | orange | 2026-12-22 | MunchBox |
