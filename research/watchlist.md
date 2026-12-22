@@ -4548,3 +4548,32 @@
 | KokoroTTS | ai-tts | black | 2026-12-22 | none found |
 | Zoomedo | healthtech | orange | 2026-12-22 | Practo |
 | Gladful | kids-snacks | orange | 2026-12-22 | MunchBox |
+| Tastelab | ai-design | black | 2026-12-22 | none found |
+| Tidy Pane | productivity | black | 2026-12-22 | none found |
+| Gainflow | ai-data | orange | 2026-12-22 | ScrapeNinja |
+| Flytrap | ai-security | black | 2026-12-22 | none found |
+| Matty | messaging | orange | 2026-12-22 | Rocket.Chat |
+| Abralo | ai-agent | black | 2026-12-22 | none found |
+| Prohostings | ai-hosting | black | 2026-12-22 | none found |
+| Pointy | ai-assistant | black | 2026-12-22 | none found |
+| Tinct AI | ad-tech | black | 2026-12-22 | none found |
+| String | ai-agent | black | 2026-12-22 | none found |
+| Recupra | clinic-management | orange | 2026-12-22 | Practo |
+| Rumio Assets | generative-ai | black | 2026-12-22 | none found |
+| MotionUIKit | design-ai | black | 2026-12-22 | none found |
+| Call.md | meeting-ai | black | 2026-12-22 | none found |
+| Filix | file-manager | black | 2026-12-22 | none found |
+| Hinode | cloud-gpu | black | 2026-12-22 | none found |
+| Stack | ai-infrastructure | black | 2026-12-22 | none found |
+| T3 Air | dev-tools | black | 2026-12-22 | none found |
+| Flowhow | knowledge-management | orange | 2026-12-22 | Zoho Wiki |
+| Ox | dev-tools | black | 2026-12-22 | none found |
+| Ample Computer | ai-agent | black | 2026-12-22 | none found |
+| Utsumana | language-tech | black | 2026-12-22 | none found |
+| Straphanger | daily-puzzle | black | 2026-12-22 | none found |
+| SoterAI | ai-security | black | 2026-12-22 | none found |
+| PitchPop | music-tech | black | 2026-12-22 | none found |
+| Honestly | social-commerce | orange | 2026-12-22 | MouthShut |
+| Inboxctl | email-management | black | 2026-12-22 | Zoho Mail |
+| Beautiful Public Data | geo-data | black | 2026-12-22 | none found |
+| Lovevery | toy-subscription | orange | 2026-12-22 | Kiddie Club |
