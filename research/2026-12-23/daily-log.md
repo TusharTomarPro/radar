@@ -169,3 +169,75 @@
 - India fit note: The model relies on high demand for ready‑to‑eat traditional snacks and an established distribution network of kirana stores and online grocery platforms, both of which are well‑developed in India.
 - Badge guess: orange
 
+## Tabfall
+- Source article: [Tabfall](https://www.producthunt.com/products/tabfall) (Product Hunt)
+- Category: music-tech
+- What it does: Tabfall displays a falling guitar tablature that syncs to the notes you actually play on a real guitar, providing real‑time visual feedback.
+- Likely revenue model: A freemium model with a subscription tier for advanced features such as custom tabs, detailed analytics, and ad‑free experience.
+- India equivalent: none found
+- India fit note: The product relies on widespread access to electric or acoustic guitars with pickups and stable internet for real‑time audio processing, which may limit adoption in regions where such hardware or connectivity is less common.
+- Badge guess: black
+
+## Pubbles
+- Source article: [Pubbles](https://www.producthunt.com/products/pubbles) (Product Hunt)
+- Category: annotation
+- What it does: Pubbles lets users add quick annotations, highlights, and notes directly on their screen using the cursor, without opening a separate app.
+- Likely revenue model: A freemium model with a paid subscription for advanced features and team collaboration.
+- India equivalent: none found
+- India fit note: The tool relies on desktop browser extensions and a culture of frequent screen sharing in remote work, which exists in India but is less prevalent among mobile‑first users, potentially limiting adoption.
+- Badge guess: black
+
+## GentleMail
+- Source article: [GentleMail](https://www.producthunt.com/products/gentlemail) (Product Hunt)
+- Category: email-hosting
+- What it does: GentleMail is an open‑source email service that runs on a user’s Cloudflare account, providing SMTP/IMAP functionality via Cloudflare Workers and KV storage.
+- Likely revenue model: They likely offer a freemium model with paid tiers for higher email volume, custom domain support, and premium support.
+- India equivalent: Zoho Mail
+- India fit note: The product relies on widespread adoption of Cloudflare Workers and DNS management, which are available in India, but email deliverability can be affected by local ISP filtering and the need for proper SPF/DKIM setup.
+- Badge guess: orange
+
+## HN Lab Sentiment
+- Source article: [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) (Hacker News (front page))
+- Category: sentiment-analysis
+- What it does: It monitors Hacker News discussions to gauge community sentiment toward AI labs and their models, presenting the data in visual dashboards.
+- Likely revenue model: Offers a freemium SaaS where basic tracking is free and advanced analytics or API access are paid subscriptions.
+- India equivalent: none found
+- India fit note: Relies on active Hacker News community and English‑language discussions, which are not as prevalent in India’s startup ecosystem, and requires real‑time scraping infrastructure that many Indian firms don’t currently focus on.
+- Badge guess: black
+
+## Shellvetica
+- Source article: [Shellvetica](https://eieio.games/shellvetica/) (Hacker News (front page))
+- Category: cli-game
+- What it does: Shellvetica is a browser‑based puzzle game that lets players solve challenges using a simulated Unix shell, teaching command‑line skills through gameplay.
+- Likely revenue model: It is likely offered as a free‑to‑play experience with optional donations or a paid premium tier for additional levels and features.
+- India equivalent: none found
+- India fit note: The game relies on users having basic familiarity with Unix command‑line tools and consistent broadband access, which may limit adoption among casual Indian gamers who are less exposed to terminal environments.
+- Badge guess: black
+
+## Inferrax
+- Source article: [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) (Hacker News (front page))
+- Category: ai-infra
+- What it does: Inferrax is an open‑source LLM inference engine written in Rust and optimized for Apple Metal 4.1, capable of running a 95 billion‑parameter mixture‑of‑experts model in just 23 GiB of memory. It aims to provide high‑throughput, low‑latency inference on commodity hardware.
+- Likely revenue model: The project likely monetises through enterprise licensing, managed inference SaaS, or paid support and consulting for large‑scale deployments.
+- India equivalent: none found
+- India fit note: The engine relies heavily on Apple Silicon GPUs and Metal APIs, which are not common in Indian data‑center environments that predominantly use NVIDIA GPUs and CUDA, limiting immediate adoption without hardware changes.
+- Badge guess: black
+
+## Sunfield.dev
+- Source article: [Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js](https://sunfield.dev/alexandria) (Hacker News (front page))
+- Category: web-3d
+- What it does: Creates a lightweight, procedurally generated, walkable 3D recreation of the Library of Alexandria using Three.js. The demo runs in under 154 KB and can be explored in a browser.
+- Likely revenue model: Offers custom WebGL/Three.js development services or sells premium 3D assets and consulting to brands needing interactive web experiences.
+- India equivalent: none found
+- India fit note: The concept relies on high‑speed broadband and widespread desktop GPU support, which are less common in many Indian regions, limiting mass‑consumer adoption.
+- Badge guess: black
+
+## Craighill
+- Source article: [Craighill’s Swingtop Lighter Is Pure Mechanical Joy](https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/) (Wired)
+- Category: design-gadget
+- What it does: Craighill’s Swingtop Lighter is a pocket lighter that uses a spring‑loaded swing arm to create a tactile, mechanical experience when lighting.
+- Likely revenue model: Premium direct‑to‑consumer sales through its own website and boutique retailers, priced as a high‑end lifestyle accessory.
+- India equivalent: Bajaj Lighters
+- India fit note: The product relies on a niche market of design‑savvy consumers willing to pay a premium for tactile novelty, which may be limited in price‑sensitive Indian markets, though the basic lighter function fits existing usage patterns.
+- Badge guess: orange
+

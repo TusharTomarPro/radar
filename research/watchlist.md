@@ -4596,3 +4596,11 @@
 | Elda | dev-tool | black | 2026-12-23 | none found |
 | Tiny Hat Linux | lightweight-os | black | 2026-12-23 | none found |
 | MomsMade | snack-food | orange | 2026-12-23 | Haldiram's |
+| Tabfall | music-tech | black | 2026-12-23 | none found |
+| Pubbles | annotation | black | 2026-12-23 | none found |
+| GentleMail | email-hosting | orange | 2026-12-23 | Zoho Mail |
+| HN Lab Sentiment | sentiment-analysis | black | 2026-12-23 | none found |
+| Shellvetica | cli-game | black | 2026-12-23 | none found |
+| Inferrax | ai-infra | black | 2026-12-23 | none found |
+| Sunfield.dev | web-3d | black | 2026-12-23 | none found |
+| Craighill | design-gadget | orange | 2026-12-23 | Bajaj Lighters |
