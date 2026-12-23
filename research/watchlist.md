@@ -4577,3 +4577,4 @@
 | Inboxctl | email-management | black | 2026-12-22 | Zoho Mail |
 | Beautiful Public Data | geo-data | black | 2026-12-22 | none found |
 | Lovevery | toy-subscription | orange | 2026-12-22 | Kiddie Club |
+| Blood | programming-language | orange | 2026-12-23 | Zoho (Deluge scripting language) |
