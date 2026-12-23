@@ -4578,3 +4578,21 @@
 | Beautiful Public Data | geo-data | black | 2026-12-22 | none found |
 | Lovevery | toy-subscription | orange | 2026-12-22 | Kiddie Club |
 | Blood | programming-language | orange | 2026-12-23 | Zoho (Deluge scripting language) |
+| Osaurus | ai-agent | black | 2026-12-23 | none found |
+| RunEvr | virtual-whiteboard | black | 2026-12-23 | none found |
+| Playyy | design-ai | black | 2026-12-23 | none found |
+| Speechless | silent-dictation | black | 2026-12-23 | none found |
+| Lelu | ai-safety | black | 2026-12-23 | none found |
+| Bob | ai-agent | black | 2026-12-23 | none found |
+| SpareScope | pcb-inspection | black | 2026-12-23 | none found |
+| MusicXML Singer | ai-music | black | 2026-12-23 | none found |
+| HNPeek | news-reader | black | 2026-12-23 | none found |
+| Pulse Browser | productivity | black | 2026-12-23 | none found |
+| Snugward | security | black | 2026-12-23 | none found |
+| YoLearn | ai-tutor | black | 2026-12-23 | none found |
+| Cherrypick | ai-design | black | 2026-12-23 | none found |
+| Browser Use Permission Layer | ai-agent | black | 2026-12-23 | none found |
+| Artefakte | ai-productivity | black | 2026-12-23 | none found |
+| Elda | dev-tool | black | 2026-12-23 | none found |
+| Tiny Hat Linux | lightweight-os | black | 2026-12-23 | none found |
+| MomsMade | snack-food | orange | 2026-12-23 | Haldiram's |
