@@ -4604,3 +4604,4 @@
 | Inferrax | ai-infra | black | 2026-12-23 | none found |
 | Sunfield.dev | web-3d | black | 2026-12-23 | none found |
 | Craighill | design-gadget | orange | 2026-12-23 | Bajaj Lighters |
+| RunBeyondReality | vr-fitness | black | 2026-12-24 | none found |
