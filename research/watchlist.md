@@ -4605,3 +4605,15 @@
 | Sunfield.dev | web-3d | black | 2026-12-23 | none found |
 | Craighill | design-gadget | orange | 2026-12-23 | Bajaj Lighters |
 | RunBeyondReality | vr-fitness | black | 2026-12-24 | none found |
+| Railway | devops-platform | black | 2026-12-24 | none found |
+| PlainReq | dev-tools | black | 2026-12-24 | none found |
+| Flights by The Weather Channel | flight-tracking | orange | 2026-12-24 | AirAlert |
+| Fastdive | ai-assistant | black | 2026-12-24 | none found |
+| DJI Live Bridge | drone-tech | black | 2026-12-24 | none found |
+| Prismfold | camera-accessory | black | 2026-12-24 | none found |
+| Clips Collect | music-tech | black | 2026-12-24 | none found |
+| OpenSurgery | surgical-simulation | black | 2026-12-24 | none found |
+| git.gp | dev-gaming | black | 2026-12-24 | none found |
+| 21st.dev | ai-agent | black | 2026-12-24 | none found |
+| TrainRadar | rail-tech | orange | 2026-12-24 | RailYatri |
+| Solomon Bharat | artisan-marketplace | orange | 2026-12-24 | Jaypore |
