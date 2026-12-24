@@ -115,3 +115,75 @@
 - India fit note: Success depends on reliable cross‑border logistics, export‑compliant packaging, and foreign consumer demand for authentic Indian crafts—areas where Indian firms have growing but still uneven capabilities.
 - Badge guess: orange
 
+## Fast Prompt Guard
+- Source article: [Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms](https://github.com/anthod0/fast-prompt-guard) (Hacker News (front page))
+- Category: ai-security
+- What it does: A lightweight TypeScript model that detects prompt injection attacks in LLM prompts, executing in about 0.15 ms.
+- Likely revenue model: Open‑source core with paid enterprise support, custom integration services, or a SaaS monitoring layer.
+- India equivalent: none found
+- India fit note: Adoption depends on Indian firms having mature TypeScript/Node stacks and active LLM deployments; the required low‑latency inference is feasible but may need skilled developers.
+- Badge guess: black
+
+## Loyal
+- Source article: [Loyal Puli 1.5](https://loyal.ai/puli1.5) (Hacker News (front page))
+- Category: loyalty-ai
+- What it does: Loyal's Puli 1.5 is an AI‑driven platform that lets e‑commerce brands create, manage and automate personalized loyalty programs and reward campaigns at scale.
+- Likely revenue model: It likely charges merchants a SaaS subscription tier based on active users or transactions, with add‑on fees for premium AI insights and custom integrations.
+- India equivalent: none found
+- India fit note: The model relies on widespread digital payment adoption, real‑time customer data pipelines and AI‑powered personalization, which are growing but still uneven across smaller Indian merchants, potentially limiting early traction.
+- Badge guess: black
+
+## BUSE
+- Source article: [Show HN: BUSE – Block Devices in Userspace](https://github.com/guilt/buse) (Hacker News (front page))
+- Category: storage-virtualization
+- What it does: Provides a userspace library to create virtual block devices that appear as regular disks to the OS, similar to FUSE for filesystems.
+- Likely revenue model: Open‑source project monetized via consulting, support contracts, or sponsorships.
+- India equivalent: none found
+- India fit note: Requires low‑level kernel support and a Linux environment where block devices can be exposed; Indian data‑center operators may lack the expertise or immediate need for custom block‑device drivers, limiting rapid adoption.
+- Badge guess: black
+
+## Berlin Wall 3D
+- Source article: [Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti](https://mackgrenfell.com/berlin-wall) (Hacker News (front page))
+- Category: cultural-tech
+- What it does: Creates a detailed 3D reconstruction of the entire 5.3 km Berlin Wall, preserving its 1984 graffiti in a virtual environment.
+- Likely revenue model: Monetises through licensing the 3D asset to museums, educational platforms, and VR/AR experiences, possibly also selling prints or NFTs.
+- India equivalent: none found
+- India fit note: The project relies on high‑resolution photogrammetry and a strong tourism‑driven heritage market, which are less developed in India for a single historic wall, limiting immediate adoption.
+- Badge guess: black
+
+## MiraDx
+- Source article: [New technology can diagnose four deadly diseases in an hour with little blood](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/) (Hacker News (front page))
+- Category: diagnostics
+- What it does: MiraDx has developed a microfluidic platform that can detect four high‑mortality diseases from a finger‑prick blood sample in about an hour.
+- Likely revenue model: The company likely sells disposable test cartridges and charges labs or clinics per test performed.
+- India equivalent: Thyrocare
+- India fit note: The technology relies on compact lab equipment and regulatory clearance for multiplex testing, both of which are available in India, though widespread point‑of‑care adoption may be slower in rural areas.
+- Badge guess: orange
+
+## ModuTech
+- Source article: [The best tech of 2026 wasn't the stuff companies wanted me to buy](https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/) (Ars Technica)
+- Category: DIY-hardware
+- What it does: ModuTech sells ultra‑low‑cost, modular hardware kits that come with open‑source firmware, letting makers customize devices without needing to design their own boards.
+- Likely revenue model: Revenue comes from selling the hardware kits and a paid subscription for premium firmware updates, cloud integration, and developer support.
+- India equivalent: Robu.in
+- India fit note: India has a growing maker community and good internet access in urban areas, but high import duties on components and limited local manufacturing could hinder price competitiveness.
+- Badge guess: orange
+
+## Pebble Index
+- Source article: [Pebble Index 01 Review: The Smart Ring for Voice Notes](https://www.wired.com/review/pebble-index-01/) (Wired)
+- Category: wearable-tech
+- What it does: A smart ring that records voice notes and provides on‑device transcription without a subscription.
+- Likely revenue model: Sells the hardware ring directly to consumers, likely via online retail.
+- India equivalent: none found
+- India fit note: The product relies on users being comfortable wearing a ring with a microphone and on reliable on‑device processing, which may be less accepted in India where cultural preferences favor larger devices and where network connectivity for cloud backup is variable.
+- Badge guess: black
+
+## Gabit
+- Source article: [Gabit Enters Fitness Band Segment With Subscription-Free Tracker](https://inc42.com/buzz/gabit-enters-fitness-band-segment-with-subscription-free-tracker/) (Inc42)
+- Category: wearable-health
+- What it does: Gabit offers a screenless fitness band that tracks activity, sleep, heart rate and other health metrics without a subscription model. It expands the brand’s portfolio beyond its smart ring offering.
+- Likely revenue model: Revenue is primarily generated through one‑time hardware sales, with optional upsell of premium accessories or data‑analytics services for enterprise partners.
+- India equivalent: Noise (ColorFit series)
+- India fit note: The subscription‑free, screenless design may face slower adoption in India where consumers prefer visual feedback on a display and are accustomed to subscription‑based coaching services like GOQii. However, price‑sensitivity and the growing acceptance of basic health trackers support market fit.
+- Badge guess: orange
+

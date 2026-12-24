@@ -4617,3 +4617,11 @@
 | 21st.dev | ai-agent | black | 2026-12-24 | none found |
 | TrainRadar | rail-tech | orange | 2026-12-24 | RailYatri |
 | Solomon Bharat | artisan-marketplace | orange | 2026-12-24 | Jaypore |
+| Fast Prompt Guard | ai-security | black | 2026-12-24 | none found |
+| Loyal | loyalty-ai | black | 2026-12-24 | none found |
+| BUSE | storage-virtualization | black | 2026-12-24 | none found |
+| Berlin Wall 3D | cultural-tech | black | 2026-12-24 | none found |
+| MiraDx | diagnostics | orange | 2026-12-24 | Thyrocare |
+| ModuTech | DIY-hardware | orange | 2026-12-24 | Robu.in |
+| Pebble Index | wearable-tech | black | 2026-12-24 | none found |
+| Gabit | wearable-health | orange | 2026-12-24 | Noise (ColorFit series) |
