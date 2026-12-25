@@ -34,3 +34,120 @@
 - India fit note: The product relies on high‑resolution cameras, low‑latency edge computing, and a culture of streaming gameplay, which are less common in Indian households for tabletop toys, limiting immediate adoption.
 - Badge guess: black
 
+## Diffkind
+- Source article: [Diffkind](https://www.producthunt.com/products/diffkind) (Product Hunt)
+- Category: api-monitoring
+- What it does: Diffkind watches API calls in a codebase, detects when an external API changes and breaks calls, and automatically generates draft pull requests to fix the breakage.
+- Likely revenue model: A subscription SaaS model with tiered pricing based on number of monitored APIs and volume of generated PRs.
+- India equivalent: none found
+- India fit note: Success relies on mature CI/CD pipelines, widespread GitHub usage, and disciplined API versioning—practices that are still emerging in many Indian firms, though large tech companies could adopt it readily.
+- Badge guess: black
+
+## Comilla
+- Source article: [Comilla](https://www.producthunt.com/products/comilla) (Product Hunt)
+- Category: gesture-input
+- What it does: Comilla lets users type on a Mac by moving their lips, using the built‑in camera to translate lip motions into keystrokes without a microphone.
+- Likely revenue model: A freemium model with a paid premium tier for full feature set and higher accuracy, possibly a one‑time purchase for the desktop app.
+- India equivalent: none found
+- India fit note: The solution relies on high‑resolution webcam tracking and consistent lighting, which may be less common in many Indian households and workplaces; privacy concerns around constant camera use could also hinder adoption.
+- Badge guess: black
+
+## Hunted Space
+- Source article: [Hunted Space 3](https://www.producthunt.com/products/hunted-space) (Product Hunt)
+- Category: analytics
+- What it does: Provides Product Hunt users with early statistics, insights, and customizable dashboards about product launches and trends.
+- Likely revenue model: Subscription‑based SaaS with tiered plans, possibly offering a freemium tier and premium features for deeper analytics.
+- India equivalent: Tracxn
+- India fit note: The service relies on real‑time data from Product Hunt, which is globally accessible, but Indian users may prefer local startup data platforms that integrate with domestic ecosystems.
+- Badge guess: orange
+
+## Hey Mint
+- Source article: [Hey Mint](https://www.producthunt.com/products/hey-mint) (Product Hunt)
+- Category: voice-assistant
+- What it does: Hey Mint is an open‑source voice assistant that runs directly from the notch on macOS, letting users issue commands and queries via speech without opening a separate app.
+- Likely revenue model: The project is likely free to use with a freemium model – optional paid subscriptions for premium features, integrations, or enterprise support.
+- India equivalent: none found
+- India fit note: The product relies on macOS hardware (the notch) and a culture of using voice assistants on desktop computers, which is less common in India where mobile voice assistants dominate.
+- Badge guess: black
+
+## Airgen
+- Source article: [Airgen](https://www.producthunt.com/products/airgen) (Product Hunt)
+- Category: ai-agent
+- What it does: Airgen provides a platform for building self‑improving AI agent teams that run in a user’s own cloud environment, automating complex workflows without manual coding.
+- Likely revenue model: Subscription‑based SaaS with tiered pricing plus usage‑based fees for compute and storage.
+- India equivalent: Nividous
+- India fit note: The model relies on robust cloud infrastructure and a culture of continuous AI model retraining, which Indian enterprises have but may face higher cost sensitivity and limited in‑house AI talent for self‑improvement loops.
+- Badge guess: orange
+
+## Key Weave
+- Source article: [Key Weave](https://www.producthunt.com/products/key-weave) (Product Hunt)
+- Category: music-tech
+- What it does: Key Weave is an offline VST3/AU plugin that generates two‑hand piano accompaniment, letting users add realistic piano parts to their tracks without internet connectivity.
+- Likely revenue model: The product is probably sold as a one‑time license or perpetual purchase with optional upgrades.
+- India equivalent: none found
+- India fit note: The plugin relies on widespread use of DAWs and VST/AU support, which are still niche among Indian musicians and producers, and may limit rapid adoption despite growing interest in home studios.
+- Badge guess: black
+
+## Bun
+- Source article: [Bun 1.5](https://www.producthunt.com/products/bun-4) (Product Hunt)
+- Category: dev-tools
+- What it does: Bun compiles TypeScript and JavaScript code into native executables and provides a fast runtime environment for running them.
+- Likely revenue model: The core is open‑source, with revenue likely coming from paid enterprise support, licensing for commercial use, or cloud‑hosted execution services.
+- India equivalent: none found
+- India fit note: Success depends on widespread adoption of a native‑executable workflow among Indian developers and availability of CI/CD infrastructure that can handle the compiled binaries, which are generally present but may require education and tooling integration.
+- Badge guess: black
+
+## Creature Lab
+- Source article: [Creature Lab](https://www.producthunt.com/products/creature-lab) (Product Hunt)
+- Category: robotics-testing
+- What it does: Provides a platform that converts robot failures, such as falls, into automated regression tests to catch bugs early.
+- Likely revenue model: Charges robotics companies a subscription fee for access to the testing platform and data analytics.
+- India equivalent: none found
+- India fit note: Requires advanced robot hardware and a culture of continuous integration for physical systems, which are still emerging in India’s robotics sector.
+- Badge guess: black
+
+## Fixa
+- Source article: [Fixa 2.0](https://www.producthunt.com/products/fixa-dev) (Product Hunt)
+- Category: ai-coding
+- What it does: Fixa lets developers assign coding tasks to an AI teammate, which then generates the implementation and returns a ready-to-merge pull request.
+- Likely revenue model: A subscription‑based SaaS model, charging teams per developer seat or per number of generated pull requests.
+- India equivalent: none found
+- India fit note: The product relies on high‑quality large language models and a culture of continuous integration; while Indian dev teams use CI/CD, limited local AI model hosting and data privacy concerns could slow adoption.
+- Badge guess: black
+
+## Neutrino-2
+- Source article: [Neutrino-2](https://www.producthunt.com/products/neutrino-2) (Product Hunt)
+- Category: ai-model
+- What it does: Offers a 26 billion‑parameter reasoning model that fits in a 4.8 GB footprint, enabling high‑quality inference on relatively low‑resource hardware.
+- Likely revenue model: Charges developers and enterprises a subscription or usage‑based fee for API access or on‑premise licensing of the model.
+- India equivalent: none found
+- India fit note: The product relies on users having enough local compute (CPU/GPU) and stable internet for updates, which may limit adoption in regions with lower-end devices or bandwidth constraints.
+- Badge guess: black
+
+## Pop Site
+- Source article: [Pop Site](https://www.producthunt.com/products/pop-site) (Product Hunt)
+- Category: no-code
+- What it does: Pop Site lets users create a website by answering a series of form questions, automatically generating a ready‑to‑publish site.
+- Likely revenue model: Subscription‑based SaaS with tiered monthly plans for different feature sets and usage limits.
+- India equivalent: Zoho Sites
+- India fit note: The model relies on users being comfortable with a guided, form‑driven setup and on reliable broadband; while Indian SMBs use website builders, limited digital literacy in some segments could slow adoption.
+- Badge guess: orange
+
+## Regolith
+- Source article: [Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux](https://regolith-desktop.com/) (Hacker News (front page))
+- Category: desktop-environment
+- What it does: Regolith provides a productivity‑focused desktop environment built on top of the i3 tiling window manager for Debian and Ubuntu Linux. It combines a minimalistic UI with pre‑configured workflows to streamline everyday tasks for power users.
+- Likely revenue model: The project is open‑source and likely monetises through donations, sponsorships, and paid support or consulting services for enterprise deployments.
+- India equivalent: none found
+- India fit note: Success depends on a strong Linux‑desktop user base and familiarity with tiling window managers, which are still niche in India where Windows dominates both consumer and enterprise desktops. Adoption may be limited by lower awareness of such productivity‑centric Linux tools.
+- Badge guess: black
+
+## Evenlab
+- Source article: [Evenlab, a new color space](https://meetevenlab.vercel.app/) (Hacker News (front page))
+- Category: design-tool
+- What it does: Evenlab offers a new perceptually uniform color space and a web app that lets designers generate, explore, and share color palettes with consistent visual relationships.
+- Likely revenue model: They likely charge a subscription for premium features such as API access, team collaboration, and export formats, while offering a free tier for basic palette creation.
+- India equivalent: none found
+- India fit note: The product relies on widespread high‑speed internet and a design‑centric culture that is still emerging in many Indian SMEs, which could limit rapid adoption without localized integrations.
+- Badge guess: black
+

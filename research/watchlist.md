@@ -4629,3 +4629,16 @@
 | Roc | dev-tools | black | 2026-12-25 | none found |
 | NitroUI | cross-platform | black | 2026-12-25 | none found |
 | TinyRink | ai-sports | black | 2026-12-25 | none found |
+| Diffkind | api-monitoring | black | 2026-12-25 | none found |
+| Comilla | gesture-input | black | 2026-12-25 | none found |
+| Hunted Space | analytics | orange | 2026-12-25 | Tracxn |
+| Hey Mint | voice-assistant | black | 2026-12-25 | none found |
+| Airgen | ai-agent | orange | 2026-12-25 | Nividous |
+| Key Weave | music-tech | black | 2026-12-25 | none found |
+| Bun | dev-tools | black | 2026-12-25 | none found |
+| Creature Lab | robotics-testing | black | 2026-12-25 | none found |
+| Fixa | ai-coding | black | 2026-12-25 | none found |
+| Neutrino-2 | ai-model | black | 2026-12-25 | none found |
+| Pop Site | no-code | orange | 2026-12-25 | Zoho Sites |
+| Regolith | desktop-environment | black | 2026-12-25 | none found |
+| Evenlab | design-tool | black | 2026-12-25 | none found |
