@@ -4642,3 +4642,9 @@
 | Pop Site | no-code | orange | 2026-12-25 | Zoho Sites |
 | Regolith | desktop-environment | black | 2026-12-25 | none found |
 | Evenlab | design-tool | black | 2026-12-25 | none found |
+| Microsprite | game-dev tools | black | 2026-12-25 | none found |
+| Rejigged | ai-design | black | 2026-12-25 | none found |
+| Inference Cooperative | ai-inference | black | 2026-12-25 | none found |
+| Grug AI Developer | ai-devtools | black | 2026-12-25 | none found |
+| Swift Native | cross-platform | black | 2026-12-25 | none found |
+| Softa | creator-platform | orange | 2026-12-25 | Moj |

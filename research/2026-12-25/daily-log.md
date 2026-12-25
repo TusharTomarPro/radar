@@ -151,3 +151,57 @@
 - India fit note: The product relies on widespread high‑speed internet and a design‑centric culture that is still emerging in many Indian SMEs, which could limit rapid adoption without localized integrations.
 - Badge guess: black
 
+## Microsprite
+- Source article: [Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP](https://microsprite.com/) (Hacker News (front page))
+- Category: game-dev tools
+- What it does: Microsprite is a pixel‑art editor that lets creators design sprites and export them directly to game engines like Godot, Phaser, and the MCP format.
+- Likely revenue model: Probably a freemium or one‑time license model where basic editing is free and advanced export features or cloud sync are paid.
+- India equivalent: none found
+- India fit note: The product relies on a mature indie‑game developer ecosystem and widespread use of Godot/Phaser, which are growing in India but still niche; limited broadband and lower awareness may slow adoption.
+- Badge guess: black
+
+## Rejigged
+- Source article: [Show HN: Rejigged - New Designs from Technic sets you already own](https://rejigged.app/) (Hacker News (front page))
+- Category: ai-design
+- What it does: Rejigged uses an AI model (Opus 5.6) to generate new LEGO Technic build instructions from sets users already own, enabling novel creations like combine harvesters.
+- Likely revenue model: A freemium model where basic designs are free and users pay for premium or custom designs, possibly via subscription or per‑design fees.
+- India equivalent: none found
+- India fit note: The concept relies on widespread ownership of LEGO Technic sets and easy access to high‑performance AI models; both are less common in India, so adoption may be limited without localized pricing or community support.
+- Badge guess: black
+
+## Inference Cooperative
+- Source article: [Inference Cooperative is AI under users' control](https://docs.inference.coop/) (Hacker News (front page))
+- Category: ai-inference
+- What it does: Provides a cooperative platform that lets users run AI models under their own control, offering decentralized inference services.
+- Likely revenue model: Charges a usage‑based fee or subscription for access to compute resources and model hosting.
+- India equivalent: none found
+- India fit note: The model assumes users have sufficient local GPU/compute capacity and reliable high‑speed internet, which are not yet common across many Indian households and businesses.
+- Badge guess: black
+
+## Grug AI Developer
+- Source article: [The Grug Brained AI-Developer: An LLM Appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a) (Hacker News (front page))
+- Category: ai-devtools
+- What it does: An LLM‑powered assistant that writes and refactors code from simple natural‑language prompts, offering a no‑frills, "Grug" style coding experience.
+- Likely revenue model: Subscription‑based SaaS with tiered plans per user or usage‑based API billing.
+- India equivalent: none found
+- India fit note: The product relies on high‑speed broadband and a developer culture comfortable with AI‑generated code; while India has a large developer base, inconsistent internet quality in tier‑2/3 cities and data‑privacy concerns could slow adoption.
+- Badge guess: black
+
+## Swift Native
+- Source article: [Show HN: Swift Native – iOS and Android apps in Swift with hot reload](https://github.com/cl3m/swift-native) (Hacker News (front page))
+- Category: cross-platform
+- What it does: Provides a SwiftUI‑like framework that lets developers write Swift code and compile it to native iOS and Android apps, featuring hot‑reload via React Native's Fabric renderer.
+- Likely revenue model: Open‑source core with paid enterprise support, licensing, or consulting services for larger teams.
+- India equivalent: none found
+- India fit note: India’s mobile market is heavily Android‑centric and most developers use Java/Kotlin or Flutter; the niche skill set for Swift on Android and reliance on a new tooling stack may limit adoption.
+- Badge guess: black
+
+## Softa
+- Source article: [Indo-Finnish firm takes on Instagram with 70% creator revenue share, privacy-focused, and  ₹150 crore data centre plans](https://www.livemint.com/companies/news/indofinnish-firm-takes-on-instagram-with-70-creator-revenue-share-privacy-focused-150-crore-data-centre-plans-11798200022651.html) (LiveMint Companies)
+- Category: creator-platform
+- What it does: Softa runs Zktor and Zhan, privacy‑first social platforms that give creators a 70% share of ad revenue and let local businesses run hyper‑local ads without tracking users.
+- Likely revenue model: Revenue comes from selling non‑targeted, hyper‑local advertising slots and taking a cut of transaction fees on creator payouts.
+- India equivalent: Moj
+- India fit note: India has massive mobile and creator adoption, but users are less sensitive to privacy and advertisers expect more granular targeting, which could limit the appeal of a no‑tracking ad model; payment and tax compliance for creator payouts also add friction.
+- Badge guess: orange
+
