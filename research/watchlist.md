@@ -4625,3 +4625,7 @@
 | ModuTech | DIY-hardware | orange | 2026-12-24 | Robu.in |
 | Pebble Index | wearable-tech | black | 2026-12-24 | none found |
 | Gabit | wearable-health | orange | 2026-12-24 | Noise (ColorFit series) |
+| Ombrine | browser | orange | 2026-12-25 | Reliance Jio – JioBrowser |
+| Roc | dev-tools | black | 2026-12-25 | none found |
+| NitroUI | cross-platform | black | 2026-12-25 | none found |
+| TinyRink | ai-sports | black | 2026-12-25 | none found |
