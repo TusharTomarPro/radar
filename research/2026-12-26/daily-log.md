@@ -34,3 +34,39 @@
 - India fit note: Successful use requires access to large open‑weight LLMs and GPU compute, which are less prevalent in Indian startups; additionally, the technical expertise to modify model internals may be limited.
 - Badge guess: black
 
+## Second Brain
+- Source article: [Second Brain for AI 4.2](https://www.producthunt.com/products/second-brain-cloudflare) (Product Hunt)
+- Category: ai-agent
+- What it does: Provides an open‑source, unified memory layer that lets LLMs such as Claude, ChatGPT and Cursor store and retrieve contextual information across sessions. It acts as a plug‑in vector store and knowledge base for AI agents.
+- Likely revenue model: Offers a freemium SaaS platform with paid tiers for higher storage, enterprise support, and managed hosting.
+- India equivalent: none found
+- India fit note: The product relies on widespread adoption of advanced LLM APIs and developer familiarity with vector‑store concepts, which are still emerging in India’s startup ecosystem, limiting immediate market fit.
+- Badge guess: black
+
+## SonicBoom
+- Source article: [SonicBoom-v0.2.0, Vulkan and compacted SBoM](https://hardenedvault.com/articles/sonicboom-v0-2-0) (Hacker News (front page))
+- Category: sbom
+- What it does: SonicBoom v0.2.0 is a developer‑focused tool that uses Vulkan GPU acceleration to quickly generate compacted Software Bill of Materials (SBoM) for binaries and container images, helping teams assess supply‑chain risk.
+- Likely revenue model: Enterprise licensing or SaaS subscription for continuous SBOM generation and integration with CI/CD pipelines.
+- India equivalent: none found
+- India fit note: The product relies on widespread adoption of SBOM practices and access to modern GPUs; many Indian startups and SMEs lack both the security maturity and the hardware resources to fully exploit GPU‑accelerated SBOM generation.
+- Badge guess: black
+
+## Bookworm
+- Source article: [Bookworm is a 3D PDF reader](https://github.com/resarytrew/bookworm) (Hacker News (front page))
+- Category: pdf-reader
+- What it does: Bookworm is a 3D PDF reader that renders PDF documents in three dimensions, allowing users to explore layered or spatial content interactively.
+- Likely revenue model: It appears to be an open‑source project, likely monetized through donations, sponsorships, or paid enterprise support.
+- India equivalent: none found
+- India fit note: 3D PDF viewing is a niche requirement mainly for engineering or design firms; limited awareness, scarce demand, and the need for capable hardware may hinder widespread adoption in India.
+- Badge guess: black
+
+## STMicroelectronics
+- Source article: [In-browser STM32 bare metal Arduino-like IDE](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/) (Hacker News (front page))
+- Category: embedded-dev-tools
+- What it does: Offers a browser‑based IDE that lets developers write, compile and flash bare‑metal STM32 code directly from the web, mimicking an Arduino‑style workflow.
+- Likely revenue model: Likely free for hobbyists with paid tiers for cloud‑based build credits, enterprise support, or integration services.
+- India equivalent: none found
+- India fit note: The service relies on high‑speed broadband and USB‑over‑web flashing, which can be spotty in many Indian regions, and assumes users have ready access to STM32 hardware, limiting immediate mass adoption.
+- Badge guess: black
+

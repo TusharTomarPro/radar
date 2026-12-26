@@ -4652,3 +4652,7 @@
 | Ruby Compiler (by Tim Morgan) | dev-tools | black | 2026-12-26 | none found |
 | Freenet | decentralized-network | black | 2026-12-26 | none found |
 | Rogue | model-editing | black | 2026-12-26 | none found |
+| Second Brain | ai-agent | black | 2026-12-26 | none found |
+| SonicBoom | sbom | black | 2026-12-26 | none found |
+| Bookworm | pdf-reader | black | 2026-12-26 | none found |
+| STMicroelectronics | embedded-dev-tools | black | 2026-12-26 | none found |
