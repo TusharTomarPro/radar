@@ -106,3 +106,21 @@
 - India fit note: India has strict gambling regulations and limited acceptance of prediction‑market betting, especially on entertainment content; cultural resistance to wagering on TV shows could hinder adoption.
 - Badge guess: black
 
+## UK Pirate Radio
+- Source article: [UK Pirate Radio – the archive of British pirate radio stations](https://ukpirateradio.co.uk/) (Hacker News (front page))
+- Category: audio-archive
+- What it does: Operates an online archive that curates and streams recordings, schedules, and histories of historic British pirate radio stations.
+- Likely revenue model: Probably supported by donations, advertising, or a freemium subscription for higher‑quality streams.
+- India equivalent: none found
+- India fit note: The concept relies on a niche interest in UK pirate‑radio heritage and on rights clearance for old broadcasts, which may not have a sizable audience or legal framework in India.
+- Badge guess: black
+
+## FTLC
+- Source article: [C/C++: Faster Than Light Compiler](https://rysana.com/ftlc) (Hacker News (front page))
+- Category: dev-tools
+- What it does: FTLC is a C/C++ compiler that claims to compile code orders of magnitude faster than traditional compilers like GCC or Clang. It aims to reduce build times for large codebases.
+- Likely revenue model: Likely a freemium model with a free community edition and paid enterprise licenses or support subscriptions.
+- India equivalent: none found
+- India fit note: The value proposition hinges on ultra‑fast local compilation; Indian development teams often rely on cloud‑based CI pipelines and may not prioritize on‑premise compile speed, limiting immediate adoption.
+- Badge guess: black
+

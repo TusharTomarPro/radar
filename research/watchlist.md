@@ -4660,3 +4660,5 @@
 | Namios | devops | black | 2026-12-26 | none found |
 | ESPHome LVGL Touch | smart-home | black | 2026-12-26 | none found |
 | SpoilerBet | prediction-market | black | 2026-12-26 | none found |
+| UK Pirate Radio | audio-archive | black | 2026-12-26 | none found |
+| FTLC | dev-tools | black | 2026-12-26 | none found |
