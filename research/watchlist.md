@@ -4656,3 +4656,7 @@
 | SonicBoom | sbom | black | 2026-12-26 | none found |
 | Bookworm | pdf-reader | black | 2026-12-26 | none found |
 | STMicroelectronics | embedded-dev-tools | black | 2026-12-26 | none found |
+| Last Page | indie-game | black | 2026-12-26 | none found |
+| Namios | devops | black | 2026-12-26 | none found |
+| ESPHome LVGL Touch | smart-home | black | 2026-12-26 | none found |
+| SpoilerBet | prediction-market | black | 2026-12-26 | none found |

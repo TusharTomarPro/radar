@@ -70,3 +70,39 @@
 - India fit note: The service relies on high‑speed broadband and USB‑over‑web flashing, which can be spotty in many Indian regions, and assumes users have ready access to STM32 hardware, limiting immediate mass adoption.
 - Badge guess: black
 
+## Last Page
+- Source article: [Show HN: Last Page](https://last-page-game.vercel.app) (Hacker News (front page))
+- Category: indie-game
+- What it does: A stick‑figure platformer that takes place inside the pages of a school notebook, using the notebook’s layout as the game world.
+- Likely revenue model: Sold as a one‑time purchase on platforms like itch.io or mobile app stores, possibly with optional ads.
+- India equivalent: none found
+- India fit note: The game relies on a niche aesthetic and distribution through global indie platforms, which may not have a large parallel audience in India, though the technical requirements are minimal.
+- Badge guess: black
+
+## Namios
+- Source article: [Simpler, Faster, Alternative to Nix](https://namios.dev/#) (Hacker News (front page))
+- Category: devops
+- What it does: Namios offers a lightweight, faster alternative to Nix for reproducible development environments and package management.
+- Likely revenue model: They likely monetize through a freemium model with paid enterprise features, support contracts, and hosted cloud services.
+- India equivalent: none found
+- India fit note: The product relies on a mature open‑source ecosystem and developer familiarity with declarative environment tooling, which is still emerging in India, so adoption may be slower.
+- Badge guess: black
+
+## ESPHome LVGL Touch
+- Source article: [Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen) (Hacker News (front page))
+- Category: smart-home
+- What it does: Provides an easy way to configure and render touch‑screen interfaces for Home Assistant using ESPHome and the LVGL graphics library.
+- Likely revenue model: Open‑source project that likely earns money through hardware kits, consulting services, or sponsorships rather than direct software sales.
+- India equivalent: none found
+- India fit note: The solution relies on ESP32‑based hardware and a community‑driven open‑source stack, which are available in India, but widespread adoption may be limited by the niche DIY smart‑home market and limited local integration services.
+- Badge guess: black
+
+## SpoilerBet
+- Source article: [Prediction Markets Are Ruining Reality TV](https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/) (Wired)
+- Category: prediction-market
+- What it does: SpoilerBet turns reality‑TV competitions into a live prediction market where fans can buy and sell shares tied to contestants' outcomes. Insiders can also trade on inside information, influencing payouts.
+- Likely revenue model: The platform takes a commission on each trade or a spread on winning payouts, similar to a betting exchange.
+- India equivalent: none found
+- India fit note: India has strict gambling regulations and limited acceptance of prediction‑market betting, especially on entertainment content; cultural resistance to wagering on TV shows could hinder adoption.
+- Badge guess: black
+
