@@ -4648,3 +4648,7 @@
 | Grug AI Developer | ai-devtools | black | 2026-12-25 | none found |
 | Swift Native | cross-platform | black | 2026-12-25 | none found |
 | Softa | creator-platform | orange | 2026-12-25 | Moj |
+| Hyperbox | email-client | orange | 2026-12-26 | Zoho Mail (desktop client) |
+| Ruby Compiler (by Tim Morgan) | dev-tools | black | 2026-12-26 | none found |
+| Freenet | decentralized-network | black | 2026-12-26 | none found |
+| Rogue | model-editing | black | 2026-12-26 | none found |
