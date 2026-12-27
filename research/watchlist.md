@@ -4662,3 +4662,9 @@
 | SpoilerBet | prediction-market | black | 2026-12-26 | none found |
 | UK Pirate Radio | audio-archive | black | 2026-12-26 | none found |
 | FTLC | dev-tools | black | 2026-12-26 | none found |
+| Round Gauge | iot | black | 2026-12-27 | none found |
+| Schedule C CSV Categorizer | tax-automation | orange | 2026-12-27 | ClearTax |
+| Compute on Demand | gpu-marketplace | black | 2026-12-27 | none found |
+| Holzhausen | modular housing | black | 2026-12-27 | none found |
+| MIT Media Lab - Non-Overlapping Floral Patterns | generative-design | black | 2026-12-27 | none found |
+| Moonotype | font-tech | black | 2026-12-27 | none found |
