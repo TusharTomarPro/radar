@@ -4668,3 +4668,16 @@
 | Holzhausen | modular housing | black | 2026-12-27 | none found |
 | MIT Media Lab - Non-Overlapping Floral Patterns | generative-design | black | 2026-12-27 | none found |
 | Moonotype | font-tech | black | 2026-12-27 | none found |
+| Tower of HN | audio-news | black | 2026-12-27 | none found |
+| whatthefuck.in | data-visualization | black | 2026-12-27 | none found |
+| Reverse API Engineer | dev-tools | black | 2026-12-27 | none found |
+| Traversal | remote-desktop | orange | 2026-12-27 | Zoho Assist |
+| KineForge | robotics-simulation | black | 2026-12-27 | none found |
+| T3 Code | ai-agent | black | 2026-12-27 | none found |
+| Blood Browser | dev-tools | black | 2026-12-27 | none found |
+| Learning Loop Lab | ai-visualization | orange | 2026-12-27 | Animaker |
+| OSAI Defense | ai-security | black | 2026-12-27 | none found |
+| Dither | creative-coding | black | 2026-12-27 | none found |
+| Vibe Printing | personal-manufacturing | orange | 2026-12-27 | 3Ding |
+| DeepSearch | video-analytics | orange | 2026-12-27 | Videonetics |
+| Being Electro | e-waste recycling | orange | 2026-12-27 | ECORECYCLE |
