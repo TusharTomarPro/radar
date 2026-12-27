@@ -4681,3 +4681,6 @@
 | Vibe Printing | personal-manufacturing | orange | 2026-12-27 | 3Ding |
 | DeepSearch | video-analytics | orange | 2026-12-27 | Videonetics |
 | Being Electro | e-waste recycling | orange | 2026-12-27 | ECORECYCLE |
+| ColoDetect | health-tech | black | 2026-12-27 | none found |
+| Ladder | insurtech | orange | 2026-12-27 | Acko |
+| Tinyapps.org | app-directory | black | 2026-12-27 | none found |

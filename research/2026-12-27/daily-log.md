@@ -169,3 +169,30 @@
 - India fit note: The model relies on a robust informal e‑waste collection network and consumer willingness to buy refurbished gadgets, both of which are present in India, though scaling may need stronger formal logistics.
 - Badge guess: orange
 
+## ColoDetect
+- Source article: [New stool test detects 90% of colorectal cancer cases](https://www.sciencedaily.com/releases/2026/12/261220230524.htm) (Hacker News (front page))
+- Category: health-tech
+- What it does: ColoDetect offers a non‑invasive stool‑based DNA test that can identify up to 90% of colorectal cancer cases in a single screening. The test analyzes specific genetic markers shed by tumors into the feces.
+- Likely revenue model: The company sells test kits to hospitals, diagnostic labs and primary‑care clinics and charges a per‑test fee, often with a subscription model for large health networks.
+- India equivalent: none found
+- India fit note: Widespread adoption may be limited by low colorectal‑cancer screening awareness in India, limited insurance coverage for preventive tests, and the need for well‑equipped molecular labs to process stool DNA samples.
+- Badge guess: black
+
+## Ladder
+- Source article: [Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) (Hacker News (front page))
+- Category: insurtech
+- What it does: Ladder offers a fully digital platform for buying and managing term life insurance, letting users adjust coverage on demand and lock in future financial protection.
+- Likely revenue model: It earns revenue by receiving a commission on each policy sold and by retaining a portion of the premiums paid through its partnership with underwriters.
+- India equivalent: Acko
+- India fit note: India has a growing digital insurance market, but consumer awareness of term life products is lower and regulatory approvals for fully online underwriting are stricter, which could slow adoption.
+- Badge guess: orange
+
+## Tinyapps.org
+- Source article: [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/) (Hacker News (front page))
+- Category: app-directory
+- What it does: Curates and lists lightweight (<1.44 MB) software for Windows and macOS, providing download links and brief descriptions.
+- Likely revenue model: Earns money through affiliate commissions on downloads, ads, and possibly sponsored listings.
+- India equivalent: none found
+- India fit note: The model relies on users seeking ultra‑small binaries, which is niche in India where broadband is improving but users still prioritize feature‑rich apps; also, many Indian users rely on app stores rather than direct downloads.
+- Badge guess: black
+
