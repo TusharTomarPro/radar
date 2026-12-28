@@ -13584,5 +13584,113 @@
     "india_cost_estimate": "\u20b945\u201170\u202flakh for a 6\u201112\u202fmonth MVP and initial ops (cloud/compute \u20b95\u201110\u202flakh, salaries for 3\u20114 engineers & product lead \u20b930\u201145\u202flakh, minimal legal/compliance \u20b95\u201110\u202flakh).",
     "risk_score": 3,
     "risk_reasoning": "The space shows no identifiable Indian competitors, which is a strong advantage. Regulatory exposure is only moderate due to data\u2011privacy rules, and the business model is low\u2011capital\u2011intensity, making early execution feasible. These factors combine to give a relatively low risk profile."
+  },
+  "without-the-hot-air::2026-09-29": {
+    "company": "Without the Hot Air",
+    "category": "writing-assistant",
+    "revised_badge": "black",
+    "competitor_status": "no-real-competitor-found",
+    "regulatory_flag": "none",
+    "capital_intensity": "low \u2013 the product is a SaaS writing\u2011assistant, asset\u2011light and can be built with a small engineering team and cloud services, reaching profitability without heavy upfront spend.",
+    "known_numbers": "no public numbers found",
+    "india_cost_estimate": "\u20b912\u201120\u202flakh for 6\u201112\u202fmonths (cloud/API usage, a core team of 2\u20113 engineers, minimal marketing, and basic legal/compliance costs).",
+    "risk_score": 3,
+    "risk_reasoning": "The search evidence shows no existing Indian competitor, which is a short\u2011term advantage, and the model faces negligible regulatory hurdles and low capital requirements. The main risk is market validation \u2013 there is no data on demand or traction for this specific assistant in India."
+  },
+  "jevstiller::2026-09-29": {
+    "company": "Jevstiller",
+    "category": "ai-model",
+    "revised_badge": "orange",
+    "competitor_status": "surviving",
+    "regulatory_flag": "none",
+    "capital_intensity": "low",
+    "known_numbers": "no public numbers found",
+    "india_cost_estimate": "\u20b925\u201135\u202flakh for 6\u201112\u202fmonths (\u2248\u202f2\u20113 engineers at \u20b910\u201115\u202flakh each for half\u2011year salaries plus \u20b95\u202flakh for cloud/infra and minimal ops costs)",
+    "risk_score": 4,
+    "risk_reasoning": "The space already has several active AI\u2011infrastructure proxies (e.g., stuntd, Sparrow, GPTBots.ai), so competition is real. However, Jevstiller is a pure\u2011software, open\u2011source proxy with low capital needs and no obvious Indian regulatory hurdles, keeping the overall risk moderate."
+  },
+  "tiny-health::2026-09-29": {
+    "company": "Tiny Health",
+    "category": "health-tech",
+    "revised_badge": "orange",
+    "competitor_status": "surviving",
+    "regulatory_flag": "moderate \u2013 at\u2011home microbiome testing in India must comply with CDSCO IVD licensing, Clinical Establishments (Registration) Act and upcoming data\u2011localisation provisions under the Personal Data Protection Bill.",
+    "capital_intensity": "medium \u2013 the model needs to source/produce test kits, ship samples and run lab analyses, but can be run asset\u2011light by partnering with existing labs and using a small core team.",
+    "known_numbers": "Series B $33\u202fM raised Sep\u202f2026 (total ~$47\u202fM); ~200,000 customers; >6,000 practitioners served; 41 employees; ~190\u202fK website visits in Nov\u202f2026. No disclosed revenue or ARR.",
+    "india_cost_estimate": "\u20b91.5\u20112.5\u202fcrore (\u2248$180\u2011300\u202fk) for a 6\u201112\u202fmonth pilot: includes 2\u20113 senior hires (product, operations, regulatory), kit procurement & logistics for ~10\u201115\u202fk tests, cloud/API usage, and basic compliance/legal fees; no paid marketing budget.",
+    "risk_score": 5,
+    "risk_reasoning": "Tiny Health faces moderate regulatory hurdles (lab licensing and data\u2011localisation) and a medium capital requirement for kit logistics, while several well\u2011funded global competitors (Viome, Noom, Pentax Medical) are already active, making market entry challenging but not impossible."
+  },
+  "arovia-consumer::2026-09-29": {
+    "company": "Arovia Consumer",
+    "category": "food-rollup",
+    "revised_badge": "black",
+    "competitor_status": "no-real-competitor-found",
+    "regulatory_flag": "moderate \u2013 requires FSSAI licensing for each acquired food brand and compliance with Press Note 3 (FDI in food processing) plus GST and labeling rules; foreign investors must respect the 100% automatic\u2011route cap for food\u2011processing FDI.",
+    "capital_intensity": "medium \u2013 the model needs capital for acquiring stakes in existing brands and upgrading packaging/supply\u2011chain, but avoids the heavy burn of building manufacturing from scratch.",
+    "known_numbers": "\u20b9100\u202fCr (\u2248$12\u202fM) capital commitment from Fireside Ventures (Sept\u202f2026); $5\u202fM annual revenue reported for Arovia (2026) \u2013 no specific ARR or user metrics disclosed for Arovia Consumer.",
+    "india_cost_estimate": "\u20b93\u20115\u202fCr for the first 6\u201112\u202fmonths (team of 3\u20114 senior hires, legal & due\u2011diligence costs, and a pilot acquisition of a small regional brand; cloud and office costs are minimal).",
+    "risk_score": 5,
+    "risk_reasoning": "The lack of direct competitors suggests a clear market opportunity, but moderate regulatory hurdles around food safety and FDI add compliance risk. Capital needs are medium due to acquisition costs, which can strain cash flow if early deals underperform, placing the overall risk at a mid\u2011range level."
+  },
+  "vibe::2026-09-30": {
+    "company": "Vibe",
+    "category": "ai-webdesign",
+    "revised_badge": "orange",
+    "competitor_status": "surviving",
+    "regulatory_flag": "moderate",
+    "capital_intensity": "low",
+    "known_numbers": "Vibe raised $79M across 3 rounds (including a $50M Series B at a $410M valuation in Sept 2025); revenue ~$100M as of Sept 2025 (also referenced as $300M in the Walmart acquisition terms); acquired by Walmart for ~$1.4B in June 2026; serves 10,000+ brands; founded 2021; HQ Bellevue, WA; 126 employees.",
+    "india_cost_estimate": "\u20b91\u20132 Cr (2\u20134 developers for 6\u201312 months; cloud/API costs included)",
+    "risk_score": 6,
+    "risk_reasoning": "Search evidence shows Appy Pie is a real, surviving Indian no-code software competitor (New Delhi), so the India market is not empty; regulatory risk is moderate due to India's DPDP Act 2023 data-protection requirements; capital intensity is low because the product is software/asset-light. Additionally, Indian vibe-coding startups like Rocket shut down, indicating weak demand/timing for such tools in India."
+  },
+  "spacebl2::2026-09-30": {
+    "company": "SpaceBL2",
+    "category": "space-visualization",
+    "revised_badge": "black",
+    "competitor_status": "no-real-competitor-found",
+    "regulatory_flag": "moderate \u2013 commercial use of satellite imagery in India requires a licence under the Remote Sensing Data Policy (2021) and must comply with ISRO data\u2011sharing rules.",
+    "capital_intensity": "medium \u2013 the model is software\u2011centric but needs paid satellite\u2011data licences, cloud\u2011GPU compute and a small specialist team, which burns cash faster than a pure SaaS product yet does not require heavy physical assets.",
+    "known_numbers": "no public numbers found",
+    "india_cost_estimate": "\u20b930\u201150\u202flakh for a 6\u201112\u202fmonth MVP and initial operations (cloud GPU/compute, satellite\u2011data licences, 3\u20114 engineers, basic office & legal costs).",
+    "risk_score": 6,
+    "risk_reasoning": "With no clear competitors the market is open, but moderate regulatory hurdles for satellite data and a medium\u2011level capital burn raise execution risk. The lack of public traction data adds uncertainty, pushing the overall risk to a mid\u2011range score."
+  },
+  "green-mountain-power::2026-09-30": {
+    "company": "Green Mountain Power",
+    "category": "virtual-power-plant",
+    "revised_badge": "black",
+    "competitor_status": "no-real-competitor-found",
+    "regulatory_flag": "moderate \u2013 requires licensing under the Electricity Act\u202f2003 (distribution/aggregator licence from State Electricity Regulatory Commissions) and compliance with data\u2011localisation rules for energy data.",
+    "capital_intensity": "medium \u2013 the model is largely software\u2011driven but needs significant upfront spend on integration, incentives for residential battery adoption and regulatory compliance before unit economics kick in.",
+    "known_numbers": "Revenue reported as $394.4\u202fM (2026) and $660.9\u202fM (2026) in different sources; estimated valuation $2.1\u202fB; no external funding disclosed; ~90,000 utility customers in Vermont.",
+    "india_cost_estimate": "\u20b91.5\u20112.5\u202fcrore for a 6\u201112\u202fmonth MVP (team of 4\u20115 engineers, cloud/API fees, legal/licensing counsel, and modest pilot incentives).",
+    "risk_score": 5,
+    "risk_reasoning": "The lack of a direct Indian competitor is a positive, but the need for utility licences under the Electricity Act and the medium\u2011capital nature of VPP deployments raise hurdles. Costs are moderate but regulatory clearance could delay rollout, placing the overall risk at a mid\u2011range level."
+  },
+  "nsl::2026-09-30": {
+    "company": "NSL",
+    "category": "dev-tools",
+    "revised_badge": "black",
+    "competitor_status": "no-real-competitor-found",
+    "regulatory_flag": "none",
+    "capital_intensity": "low",
+    "known_numbers": "No public revenue, valuation, funding, or user\u2011count figures were found for an Indian dev\u2011tools startup named NSL. The only numbers uncovered relate to NSL Ltd, a diversified industrial group (e.g., $385\u2011$457\u202fM revenue in FY\u202f2026), which is unrelated to the dev\u2011tools category.",
+    "india_cost_estimate": "\u20b912\u201120\u202flakh for a 6\u201112\u202fmonth MVP: includes 2\u20114 senior engineers (\u20b96\u201110\u202flakh), cloud/hosting & API usage (\u20b92\u20113\u202flakh), basic legal/compliance & office overhead (\u20b92\u20114\u202flakh). No paid marketing budget assumed.",
+    "risk_score": 4,
+    "risk_reasoning": "The dev\u2011tools space shows no obvious competitors, suggesting a niche opportunity, and the model is asset\u2011light with negligible regulatory hurdles, keeping capital needs low. However, the lack of any public traction data creates uncertainty around market demand, which moderates the risk to a mid\u2011low level."
+  },
+  "rinkata::2026-09-30": {
+    "company": "Rinkata",
+    "category": "knowledge-management",
+    "revised_badge": "orange",
+    "competitor_status": "pivoted",
+    "regulatory_flag": "none",
+    "capital_intensity": "low",
+    "known_numbers": "Estimated annual revenue between $1\u202fM and $10\u202fM as of July\u202f2026 (per public data); no disclosed valuation, funding amount, or active user counts were found.",
+    "india_cost_estimate": "\u20b912\u201120\u202flakh for a 6\u201112\u202fmonth pilot (cloud hosting, AI\u2011API usage, and a lean team of 2\u20113 engineers + product lead, without paid marketing).",
+    "risk_score": 4,
+    "risk_reasoning": "Zoho Wiki has effectively pivoted to Zoho Learn, leaving a gap but still some competition; the SaaS model is asset\u2011light with low regulatory exposure in India; modest capital needs keep burn low, though limited public traction data adds uncertainty, placing the overall risk at a moderate level."
   }
 }
