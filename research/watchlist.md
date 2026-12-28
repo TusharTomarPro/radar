@@ -4686,3 +4686,14 @@
 | Tinyapps.org | app-directory | black | 2026-12-27 | none found |
 | AI Debt Insurance | insurtech | black | 2026-12-28 | none found |
 | Raspberry Pi | iot | black | 2026-12-28 | none found |
+| NotClass | edtech | orange | 2026-12-28 | Teachmint |
+| AIWriteBook | ai-authoring | black | 2026-12-28 | none found |
+| Gordon | ai-agent | black | 2026-12-28 | none found |
+| Grind | audio-software | black | 2026-12-28 | none found |
+| AI Engineering from Scratch | edtech | orange | 2026-12-28 | Scaler Academy |
+| Conjuro | billing-automation | black | 2026-12-28 | none found |
+| VisionGrep | image-search | orange | 2026-12-28 | Visenze |
+| Game Boy FM Radio Cartridge | retro-gaming hardware | black | 2026-12-28 | none found |
+| My Little Software Factory | micro-saas | black | 2026-12-28 | none found |
+| KeenFPS | gaming | orange | 2026-12-28 | Nodding Heads Games |
+| KleeNest | homecare | orange | 2026-12-28 | Happi Planet |
