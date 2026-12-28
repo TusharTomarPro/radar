@@ -4697,3 +4697,12 @@
 | My Little Software Factory | micro-saas | black | 2026-12-28 | none found |
 | KeenFPS | gaming | orange | 2026-12-28 | Nodding Heads Games |
 | KleeNest | homecare | orange | 2026-12-28 | Happi Planet |
+| Undisclosed Startup | e-commerce | black | 2026-12-28 | none found |
+| Luminance | legal-tech | orange | 2026-12-28 | CaseMine |
+| Microsoft Copilot for Outlook | ai-assistant | orange | 2026-12-28 | Zoho Mail (with Zia AI) |
+| Umber Finch Check | ai-security | black | 2026-12-28 | none found |
+| DeClaude | ai-agent | black | 2026-12-28 | none found |
+| Yacht Simulator | maritime-edtech | black | 2026-12-28 | none found |
+| Claymation | web-graphics | black | 2026-12-28 | none found |
+| QBasically | ai-qa | black | 2026-12-28 | none found |
+| Swiggy Access | cloud-kitchen | black | 2026-12-28 | none found |
