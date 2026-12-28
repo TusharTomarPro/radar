@@ -4684,3 +4684,5 @@
 | ColoDetect | health-tech | black | 2026-12-27 | none found |
 | Ladder | insurtech | orange | 2026-12-27 | Acko |
 | Tinyapps.org | app-directory | black | 2026-12-27 | none found |
+| AI Debt Insurance | insurtech | black | 2026-12-28 | none found |
+| Raspberry Pi | iot | black | 2026-12-28 | none found |
