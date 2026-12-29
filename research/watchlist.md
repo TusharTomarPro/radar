@@ -4731,3 +4731,10 @@
 | Cloudy | dev-tools | black | 2026-12-29 | none found |
 | Masai School | edtech | orange | 2026-12-29 | upGrad |
 | ShopAI | ai-assistant | black | 2026-12-29 | none found |
+| BamboUI | ui-framework | black | 2026-12-29 | none found |
+| tenthrow | film-geo | black | 2026-12-29 | none found |
+| Troomi | kids-security | black | 2026-12-29 | none found |
+| 380kv | energy-analytics | black | 2026-12-29 | none found |
+| Marlin | ai-model | black | 2026-12-29 | none found |
+| HydroGuard | protective-packaging | black | 2026-12-29 | none found |
+| Newtral | regtech | black | 2026-12-29 | none found |

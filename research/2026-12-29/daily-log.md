@@ -223,3 +223,66 @@
 - India fit note: Success depends on widespread trust in AI recommendations and seamless integration with diverse payment gateways; Indian shoppers also expect multilingual support and price‑sensitivity, which may slow adoption.
 - Badge guess: black
 
+## BamboUI
+- Source article: [BamboUI: C++20 UI Framework](https://bamboui.art/) (Hacker News (front page))
+- Category: ui-framework
+- What it does: BamboUI is a C++20‑based UI framework that lets developers build native graphical user interfaces using modern C++ language features. It provides a set of widgets, layout engines, and rendering abstractions.
+- Likely revenue model: The project is likely open‑source with a dual‑license model, offering free community use and paid commercial licenses or enterprise support contracts.
+- India equivalent: none found
+- India fit note: Adoption depends on a strong C++‑centric developer community and existing reliance on native desktop apps, which are less prevalent in India where web and mobile stacks dominate.
+- Badge guess: black
+
+## tenthrow
+- Source article: [3D globe showing where 12,000 movies were filmed](https://tenthrow.com/places/) (Hacker News (front page))
+- Category: film-geo
+- What it does: Provides an interactive 3D globe that visualizes the filming locations of over 12,000 movies worldwide.
+- Likely revenue model: Monetizes through licensing its location dataset and offering premium API access or advertising on the platform.
+- India equivalent: none found
+- India fit note: The concept relies on extensive geospatial data and broadband connectivity for smooth 3D rendering, which may be limited in many Indian regions, and the market for a niche movie‑location visualizer is still nascent.
+- Badge guess: black
+
+## Troomi
+- Source article: [Troomi: "Military-grade security" for kids, zero-grade security in practice](https://pentester.ca/blog/troomi) (Hacker News (front page))
+- Category: kids-security
+- What it does: Troomi offers a messaging and activity platform for children, marketed as having "military‑grade" encryption but in practice the security is weak.
+- Likely revenue model: Parents pay a recurring subscription (or one‑time device purchase) for access to the service, with optional in‑app purchases for extra features.
+- India equivalent: none found
+- India fit note: The model assumes parents are willing to spend on a premium, security‑focused kids' device and that children have personal smartphones, which is less common in India due to lower disposable income and limited awareness of child data privacy.
+- Badge guess: black
+
+## 380kv
+- Source article: [Europe's Electricity, Live](https://380kv.eu/) (Hacker News (front page))
+- Category: energy-analytics
+- What it does: Provides a live, interactive dashboard of Europe’s electricity grid, showing real‑time generation mix, consumption, and market prices across regions.
+- Likely revenue model: Monetises through subscription‑based API access and premium data‑visualisation tools for utilities, traders, and analysts.
+- India equivalent: none found
+- India fit note: India’s electricity market is less deregulated and real‑time price data is not as openly available, so a similar live‑grid service would face data‑access and consumer‑behaviour hurdles.
+- Badge guess: black
+
+## Marlin
+- Source article: [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin) (Hacker News (front page))
+- Category: ai-model
+- What it does: Offers a 2.6 GB large language model that matches the performance of much larger models, delivering high token throughput (115 T/s).
+- Likely revenue model: Monetizes through paid API access or enterprise licensing for the model’s inference service.
+- India equivalent: none found
+- India fit note: The model’s value depends on access to high‑performance GPU infrastructure and low‑latency cloud connectivity, which are less ubiquitous in many Indian regions, potentially limiting adoption.
+- Badge guess: black
+
+## HydroGuard
+- Source article: [Eggs survive 13-meter drop thanks to sponge soaked in hydrogel](https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/) (Ars Technica)
+- Category: protective-packaging
+- What it does: Uses a hydrogel‑soaked sponge to cushion fragile items, allowing them to survive high‑impact drops.
+- Likely revenue model: Sells the disposable protective inserts to e‑commerce merchants and logistics providers on a per‑unit basis.
+- India equivalent: none found
+- India fit note: Success depends on widespread adoption of low‑cost, moisture‑stable hydrogel materials and reliable cold‑chain logistics, which are still limited in many Indian regions.
+- Badge guess: black
+
+## Newtral
+- Source article: [How Newtral Is Using AI To End Manufacturers’ Compliance Woes](https://inc42.com/startups/how-newtral-is-using-ai-to-end-manufacturers-compliance-woes/) (Inc42)
+- Category: regtech
+- What it does: Newtral uses AI to automate and manage regulatory compliance and sustainability reporting for manufacturers and exporters.
+- Likely revenue model: It likely charges a subscription SaaS fee per company, possibly tiered by volume of data or modules.
+- India equivalent: none found
+- India fit note: The solution relies on digital reporting standards and real‑time data integration that are still maturing in many Indian manufacturing firms, and regulatory frameworks differ, which could hinder immediate adoption.
+- Badge guess: black
+
