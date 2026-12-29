@@ -4706,3 +4706,6 @@
 | Claymation | web-graphics | black | 2026-12-28 | none found |
 | QBasically | ai-qa | black | 2026-12-28 | none found |
 | Swiggy Access | cloud-kitchen | black | 2026-12-28 | none found |
+| OpenRouter | ai-api | black | 2026-12-29 | none found |
+| Stem Fission | audio-ai | black | 2026-12-29 | none found |
+| Cross-App Messaging Interoperability | messaging | black | 2026-12-29 | none found |
