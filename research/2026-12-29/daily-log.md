@@ -25,3 +25,201 @@
 - India fit note: Success depends on widespread adoption of a common standard and willingness of Indian apps to expose their user data, which may be hindered by privacy concerns and fragmented network effects in India.
 - Badge guess: black
 
+## Catch
+- Source article: [A new app tries to redefine your relationship with phone calls](https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks) (The Verge)
+- Category: dialer-app
+- What it does: Catch is a phone dialer app that streamlines the calling experience, helping users schedule, prioritize, and spend more quality time on calls with people they care about.
+- Likely revenue model: The app likely uses a subscription or freemium model, charging users for premium features such as advanced scheduling, analytics, and an ad‑free experience.
+- India equivalent: none found
+- India fit note: India relies heavily on messaging apps like WhatsApp for voice calls, and many users prefer data‑based calling over traditional carrier calls; plus, carrier integration and call‑log access can be fragmented, making adoption of a new dialer app challenging.
+- Badge guess: black
+
+## Neuralis
+- Source article: [Neuralis](https://www.producthunt.com/products/neuralis) (Product Hunt)
+- Category: ai-platform
+- What it does: Neuralis offers a self‑hosted AI operating system that lets teams build, manage and run AI agents internally, providing tools for orchestration, monitoring and integration.
+- Likely revenue model: Charges a subscription fee per seat or per deployment for access to the platform and support services.
+- India equivalent: none found
+- India fit note: Success depends on organizations having on‑premise compute infrastructure and AI expertise, which many Indian SMEs lack; data‑privacy concerns may also limit adoption without strong local support.
+- Badge guess: black
+
+## Vessel
+- Source article: [Vessel](https://www.producthunt.com/products/vessel-10) (Product Hunt)
+- Category: frontend-framework
+- What it does: Vessel is a React framework that focuses on delivering the fastest runtime performance and a streamlined developer experience.
+- Likely revenue model: It likely follows a freemium model, offering the core framework for free and charging for premium features, enterprise support, or hosted services.
+- India equivalent: none found
+- India fit note: Success depends on widespread adoption of React and high‑speed internet to fully benefit from performance gains; while India has a strong developer community, variable network quality and differing project budgets may limit immediate uptake.
+- Badge guess: black
+
+## Rimlet
+- Source article: [Rimlet](https://www.producthunt.com/products/rimlet) (Product Hunt)
+- Category: productivity
+- What it does: Rimlet lets Mac users assign custom actions to the outer edges of the trackpad, turning swipe gestures into shortcuts for apps, window management, and system commands.
+- Likely revenue model: A one‑time purchase or freemium model with a paid Pro tier that unlocks advanced gestures and integrations.
+- India equivalent: none found
+- India fit note: The product relies on widespread Mac ownership and familiarity with trackpad gestures, both of which are limited in India where Windows PCs dominate and Mac market share is low.
+- Badge guess: black
+
+## Roque
+- Source article: [Roque](https://www.producthunt.com/products/roque) (Product Hunt)
+- Category: ai-agent
+- What it does: Roque provides a unified workspace where multiple AI agents can store, retrieve, and share context via a common memory layer, enabling coordinated workflows and seamless handoffs.
+- Likely revenue model: Subscription‑based SaaS with tiered plans for individual developers, teams, and enterprises, possibly offering usage‑based add‑ons for high‑volume memory storage.
+- India equivalent: none found
+- India fit note: The product relies on widespread adoption of multi‑agent AI workflows and robust cloud infrastructure for shared memory, which are still emerging in India; developer awareness and integration standards may lag behind.
+- Badge guess: black
+
+## Geulsoe
+- Source article: [Geulsoe](https://www.producthunt.com/products/geulsoe) (Product Hunt)
+- Category: digital-diary
+- What it does: Geulsoe is a typewriter‑style journaling app that runs locally on your computer, letting you write entries that never leave the device.
+- Likely revenue model: Offers a one‑time purchase or subscription for premium themes, export options, and advanced formatting features.
+- India equivalent: none found
+- India fit note: The product assumes users journal on a desktop and value offline, typewriter‑like experience, which may not align with India's mobile‑first habits and preference for cloud‑synced note‑taking apps.
+- Badge guess: black
+
+## MiniArtisan
+- Source article: [MiniArtisan](https://www.producthunt.com/products/miniartisan) (Product Hunt)
+- Category: maker-marketplace
+- What it does: MiniArtisan offers downloadable laser‑cut designs for decorative book nooks and wooden model kits that users can print and assemble themselves.
+- Likely revenue model: It likely sells individual design files or a subscription to its library of designs.
+- India equivalent: none found
+- India fit note: The model assumes users have access to laser‑cutting services or personal machines, which are still limited to urban maker spaces in India, and the hobbyist culture for such niche décor is less widespread.
+- Badge guess: black
+
+## ClipStyles
+- Source article: [ClipStyles](https://www.producthunt.com/products/clipstyles) (Product Hunt)
+- Category: ai-video
+- What it does: ClipStyles is an AI‑powered video editor built for Claude that automatically assembles raw footage into polished short‑form reels.
+- Likely revenue model: It likely charges users a subscription or usage‑based fee for access to the AI editing platform.
+- India equivalent: InVideo
+- India fit note: The service relies on fast internet and familiarity with AI chat tools like Claude, which are less common in India, but the demand for quick short‑form video creation is strong.
+- Badge guess: orange
+
+## Trinkets
+- Source article: [Trinkets](https://www.producthunt.com/products/trinkets) (Product Hunt)
+- Category: design-assets
+- What it does: Provides a library of tiny animated SVG illustrations that can be embedded in websites and apps.
+- Likely revenue model: Offers subscription plans or pay‑per‑download licenses for access to the illustration collection.
+- India equivalent: IconScout
+- India fit note: The product depends on widespread adoption of SVG and web animation standards, which are technically supported in India, but smaller firms may lack the design expertise to integrate such assets effectively.
+- Badge guess: orange
+
+## Latte
+- Source article: [Latte](https://www.producthunt.com/products/latte) (Product Hunt)
+- Category: ai-coding
+- What it does: Lets developers queue Claude Code generation tasks to run while they’re away and delivers the completed code later.
+- Likely revenue model: Subscription or pay‑per‑use credits for access to Claude Code API and compute resources.
+- India equivalent: none found
+- India fit note: The service relies on stable high‑speed internet and access to Anthropic’s API, which are available in India, but limited awareness and pricing of Claude may hinder rapid adoption.
+- Badge guess: black
+
+## AllthingsPM
+- Source article: [Ask by AllthingsPM](https://www.producthunt.com/products/all-things-pm-ai-pm-course) (Product Hunt)
+- Category: ai-assistant
+- What it does: Provides a searchable interface where users can ask product‑management questions and receive answers sourced from experts, with citations showing who said it and where.
+- Likely revenue model: Likely a freemium or subscription model, charging individuals or teams for premium access, advanced search, and enterprise integrations.
+- India equivalent: none found
+- India fit note: The service relies on a community of product‑management professionals who regularly share insights publicly; such a culture exists in India’s tech hubs, but the critical mass of indexed, English‑language expert content may be lower, potentially limiting immediate usefulness.
+- Badge guess: black
+
+## Telegram
+- Source article: [TinyASR by Telegram](https://www.producthunt.com/products/telegram-messenger) (Product Hunt)
+- Category: speech-recognition
+- What it does: TinyASR lets Telegram users transcribe spoken audio to text offline, supporting 75 languages with models that are roughly 35 MB each.
+- Likely revenue model: Telegram likely offers TinyASR as a free feature to increase user engagement and may later monetize through premium subscriptions or licensing the technology to other apps.
+- India equivalent: none found
+- India fit note: The model’s offline nature requires sufficient device storage and processing power, which may be limited on low‑end smartphones common in India, potentially hindering widespread adoption.
+- Badge guess: black
+
+## Andromedus
+- Source article: [Andromedus](https://www.producthunt.com/products/andromedus) (Product Hunt)
+- Category: realtime-database
+- What it does: Andromedus is an open-source realtime database built specifically for TypeScript, allowing developers to sync data instantly across clients.
+- Likely revenue model: They likely monetize through a hosted managed service, enterprise support plans, and premium add‑ons while keeping the core open source.
+- India equivalent: none found
+- India fit note: Success depends on a strong TypeScript developer base and reliable low‑latency connectivity; while cloud infrastructure exists in India, the niche focus may limit immediate adoption.
+- Badge guess: black
+
+## SwapCap
+- Source article: [SwapCap](https://www.producthunt.com/products/swapcap) (Product Hunt)
+- Category: ui-customization
+- What it does: SwapCap lets Mac users visually remap their keyboard layout, making it appear as if keycaps have been swapped. It provides a drag‑and‑drop interface to reassign keys without changing the physical hardware.
+- Likely revenue model: Probably a paid one‑time purchase or freemium model on the Mac App Store, with optional in‑app upgrades for advanced themes.
+- India equivalent: none found
+- India fit note: The product relies on a sizable Mac user base and familiarity with visual customization tools, which are less common in India where Windows dominates. Adoption may be limited to niche creative and developer communities.
+- Badge guess: black
+
+## Poolside
+- Source article: [Poolside Desktop Assistant](https://www.producthunt.com/products/poolside) (Product Hunt)
+- Category: ai-assistant
+- What it does: Poolside is a macOS desktop app that lets developers run multiple AI coding agents side‑by‑side, enabling context‑aware code generation, debugging, and documentation within the native environment.
+- Likely revenue model: A subscription‑based SaaS model with tiered plans for individual developers and teams, possibly offering a free trial or limited‑feature free tier.
+- India equivalent: none found
+- India fit note: The product relies heavily on macOS adoption and seamless desktop integration, which are less common in India where Windows and Linux dominate developer workstations, potentially limiting immediate uptake.
+- Badge guess: black
+
+## Wee Woo
+- Source article: [Wee Woo](https://www.producthunt.com/products/wee-woo) (Product Hunt)
+- Category: cybersecurity
+- What it does: Wee Woo provides real‑time protection for MacBooks, monitoring for theft, unauthorized access, and suspicious activity, and can remotely lock or wipe the device.
+- Likely revenue model: A subscription‑based model with tiered plans (free basic, paid premium features).
+- India equivalent: Quick Heal
+- India fit note: The service relies on widespread Mac usage and cloud‑based remote management, which are growing but still limited in India compared to Windows PCs, so adoption may be slower.
+- Badge guess: orange
+
+## Dinghy
+- Source article: [Dinghy Chat](https://www.producthunt.com/products/dinghy-2) (Product Hunt)
+- Category: live-chat
+- What it does: Dinghy offers a simple, open‑source live‑chat widget that lets websites communicate with visitors, positioned as an alternative to Crisp and Intercom.
+- Likely revenue model: A freemium model with paid hosted/managed plans, premium features, or enterprise support subscriptions.
+- India equivalent: Zoho SalesIQ
+- India fit note: India already has strong adoption of live‑chat tools and the necessary internet infrastructure, so the product fits well; the main challenge may be brand awareness versus established local players.
+- Badge guess: orange
+
+## Resaved
+- Source article: [Resaved](https://www.producthunt.com/products/resaved) (Product Hunt)
+- Category: bookmarking
+- What it does: Resaved aggregates all the articles, links, and posts you have saved across browsers and services into a single searchable library on your Mac.
+- Likely revenue model: A paid desktop app with a one‑time purchase or subscription for premium syncing and advanced features.
+- India equivalent: none found
+- India fit note: The product assumes a strong Mac user base and a habit of saving content locally, both of which are less common in India where mobile‑first usage and Android dominate. Limited desktop‑centric content‑curation habits could hinder adoption.
+- Badge guess: black
+
+## Stint
+- Source article: [Stint Browser](https://www.producthunt.com/products/stint) (Product Hunt)
+- Category: dev-tools
+- What it does: Stint is a headless browser written in Rust, aimed at powering scripts, web crawlers and autonomous agents with high performance and low resource usage.
+- Likely revenue model: Likely an open‑source core with paid enterprise licensing, support contracts or a hosted API for high‑volume usage.
+- India equivalent: none found
+- India fit note: Success depends on widespread Rust adoption and demand for ultra‑fast headless browsing; while Indian tech firms use headless browsers, Rust's niche status may limit immediate uptake.
+- Badge guess: black
+
+## Cloudy
+- Source article: [Cloudy](https://www.producthunt.com/products/cloudy-7) (Product Hunt)
+- Category: dev-tools
+- What it does: A lightweight Mac menu‑bar app (567 KB) that lets developers manage, test, and deploy Cloudflare Workers directly from their desktop.
+- Likely revenue model: Probably a freemium model with a paid tier for advanced features or a one‑time purchase price.
+- India equivalent: none found
+- India fit note: The product relies on widespread Mac usage among developers and tight integration with Cloudflare's serverless platform, both of which are less common in India where Windows/Linux and alternative cloud providers dominate.
+- Badge guess: black
+
+## Masai School
+- Source article: [Exclusive: Masai School valuation surges 2.5X to Rs 1,050 Cr in new round](https://entrackr.com/exclusive/exclusive-masai-school-valuation-surges-25x-to-rs-1050-cr-in-new-round-12960280) (Entrackr)
+- Category: edtech
+- What it does: Provides job-oriented, short-term courses in software development, data analytics and related tech fields, focusing on industry-relevant skills and career placement support.
+- Likely revenue model: Earns revenue primarily from tuition/fees paid by students, often supplemented by placement-based income-share agreements or corporate hiring partnerships.
+- India equivalent: upGrad
+- India fit note: The model relies on widespread internet access, a large pool of aspirants for tech jobs, and strong corporate hiring pipelines, all of which are well‑established in India, so replication is feasible.
+- Badge guess: orange
+
+## ShopAI
+- Source article: [Ecommerce’s New Middleman Problem](https://inc42.com/features/ecommerces-new-middleman-problem/) (Inc42)
+- Category: ai-assistant
+- What it does: An AI‑driven shopping assistant that lets users specify criteria like price, style, and occasion, then curates a shortlist of products from multiple ecommerce platforms.
+- Likely revenue model: Earns affiliate commissions on purchases made through its links and may offer a subscription tier for advanced personalization.
+- India equivalent: none found
+- India fit note: Success depends on widespread trust in AI recommendations and seamless integration with diverse payment gateways; Indian shoppers also expect multilingual support and price‑sensitivity, which may slow adoption.
+- Badge guess: black
+

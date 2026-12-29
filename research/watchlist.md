@@ -4709,3 +4709,25 @@
 | OpenRouter | ai-api | black | 2026-12-29 | none found |
 | Stem Fission | audio-ai | black | 2026-12-29 | none found |
 | Cross-App Messaging Interoperability | messaging | black | 2026-12-29 | none found |
+| Catch | dialer-app | black | 2026-12-29 | none found |
+| Neuralis | ai-platform | black | 2026-12-29 | none found |
+| Vessel | frontend-framework | black | 2026-12-29 | none found |
+| Rimlet | productivity | black | 2026-12-29 | none found |
+| Roque | ai-agent | black | 2026-12-29 | none found |
+| Geulsoe | digital-diary | black | 2026-12-29 | none found |
+| MiniArtisan | maker-marketplace | black | 2026-12-29 | none found |
+| ClipStyles | ai-video | orange | 2026-12-29 | InVideo |
+| Trinkets | design-assets | orange | 2026-12-29 | IconScout |
+| Latte | ai-coding | black | 2026-12-29 | none found |
+| AllthingsPM | ai-assistant | black | 2026-12-29 | none found |
+| Telegram | speech-recognition | black | 2026-12-29 | none found |
+| Andromedus | realtime-database | black | 2026-12-29 | none found |
+| SwapCap | ui-customization | black | 2026-12-29 | none found |
+| Poolside | ai-assistant | black | 2026-12-29 | none found |
+| Wee Woo | cybersecurity | orange | 2026-12-29 | Quick Heal |
+| Dinghy | live-chat | orange | 2026-12-29 | Zoho SalesIQ |
+| Resaved | bookmarking | black | 2026-12-29 | none found |
+| Stint | dev-tools | black | 2026-12-29 | none found |
+| Cloudy | dev-tools | black | 2026-12-29 | none found |
+| Masai School | edtech | orange | 2026-12-29 | upGrad |
+| ShopAI | ai-assistant | black | 2026-12-29 | none found |
