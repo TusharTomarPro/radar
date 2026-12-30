@@ -4738,3 +4738,5 @@
 | Marlin | ai-model | black | 2026-12-29 | none found |
 | HydroGuard | protective-packaging | black | 2026-12-29 | none found |
 | Newtral | regtech | black | 2026-12-29 | none found |
+| TexFont | design-tools | black | 2026-12-30 | none found |
+| Dvar AI | ai-infrastructure | orange | 2026-12-30 | Pipeshift |
