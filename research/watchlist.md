@@ -4740,3 +4740,22 @@
 | Newtral | regtech | black | 2026-12-29 | none found |
 | TexFont | design-tools | black | 2026-12-30 | none found |
 | Dvar AI | ai-infrastructure | orange | 2026-12-30 | Pipeshift |
+| AI USB Hub | ai-hardware | black | 2026-12-30 | none found |
+| Bloodmotion | video-automation | orange | 2026-12-30 | InVideo |
+| Wislet | weather-visualization | black | 2026-12-30 | none found |
+| Workflou | ai-dev | orange | 2026-12-30 | Builder.ai |
+| Left on README | dev-tools | black | 2026-12-30 | none found |
+| Anvil | mlops | black | 2026-12-30 | none found |
+| Tesser | cloud-dev | orange | 2026-12-30 | StackBlitz |
+| YapShelf | ai-productivity | black | 2026-12-30 | none found |
+| Outpost | devsecops | black | 2026-12-30 | none found |
+| TapeREC | audio-hardware | black | 2026-12-30 | none found |
+| GitHub Copilot | ai-coding | black | 2026-12-30 | none found |
+| Git Jukebox | dev-tools | black | 2026-12-30 | none found |
+| Aware | live-coding | black | 2026-12-30 | none found |
+| Dingbat | desktop-tool | black | 2026-12-30 | none found |
+| Fumadocs Factory | dev-tools | black | 2026-12-30 | none found |
+| WasmVerify | dev-tools | black | 2026-12-30 | none found |
+| AlgoSynth | symbolic-ai | black | 2026-12-30 | none found |
+| Xane AI | ai-agent | black | 2026-12-30 | none found |
+| AI Chatbot Support | ai-chatbot | orange | 2026-12-30 | Haptik |
