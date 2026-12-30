@@ -4759,3 +4759,5 @@
 | AlgoSynth | symbolic-ai | black | 2026-12-30 | none found |
 | Xane AI | ai-agent | black | 2026-12-30 | none found |
 | AI Chatbot Support | ai-chatbot | orange | 2026-12-30 | Haptik |
+| Terminal Graphics Kit | dev-tools | black | 2026-12-30 | none found |
+| Shrooms.md | ai-agent | black | 2026-12-30 | none found |

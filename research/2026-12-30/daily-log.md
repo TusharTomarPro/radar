@@ -187,3 +187,21 @@
 - India fit note: Success depends on high internet penetration, widespread smartphone use, and consumer willingness to interact with AI before reaching a human, which are growing but still uneven across tier‑2 and tier‑3 cities.
 - Badge guess: orange
 
+## Terminal Graphics Kit
+- Source article: [Terminal Graphics Kit](https://www.tgk.dev/) (Hacker News (front page))
+- Category: dev-tools
+- What it does: Provides a library for rendering rich graphics, animations, and UI components directly inside terminal emulators. Enables developers to build visually engaging CLI applications.
+- Likely revenue model: Open‑source core with paid enterprise licenses, support contracts, or custom integration services.
+- India equivalent: none found
+- India fit note: The product relies on developers adopting terminal‑based UIs, which is feasible in India's growing software ecosystem, but demand may be limited to niche developer tools rather than mainstream consumer apps.
+- Badge guess: black
+
+## Shrooms.md
+- Source article: [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) (Hacker News (front page))
+- Category: ai-agent
+- What it does: Shrooms.md is an open‑source library that lets developers inject simulated ‘recreational drug’ effects (e.g., altered perception, randomness) into AI agents to experiment with novel behaviours. It provides a set of plug‑ins and prompts that modify an agent's decision‑making pipeline.
+- Likely revenue model: The project is likely monetised through a freemium model: core library is free, while premium plugins, enterprise support, and consulting services are sold.
+- India equivalent: none found
+- India fit note: The concept relies on a niche community of AI‑agent developers comfortable with experimental prompt engineering, which is still emerging in India; limited awareness and slower adoption of such avant‑garde tooling could hinder immediate traction.
+- Badge guess: black
+
