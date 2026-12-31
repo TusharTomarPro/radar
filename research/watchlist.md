@@ -4763,3 +4763,13 @@
 | Shrooms.md | ai-agent | black | 2026-12-30 | none found |
 | Declauding | privacy-tech | black | 2026-12-31 | none found |
 | Computer, Please | ai-agent | black | 2026-12-31 | none found |
+| Murror | wellness | black | 2026-12-31 | none found |
+| Unsloth | ai-creative | black | 2026-12-31 | none found |
+| Blood-DAV | dev-tools | black | 2026-12-31 | none found |
+| 0security | ai-cybersecurity | orange | 2026-12-31 | Innefu Labs |
+| Claude Sift | ai-analytics | black | 2026-12-31 | none found |
+| Picgrep | image-search | black | 2026-12-31 | none found |
+| Perpetual Protocol | defi-prediction | black | 2026-12-31 | none found |
+| MenuQR | restaurant-tech | orange | 2026-12-31 | Zomato |
+| Drivers4Me | mobility | orange | 2026-12-31 | Savaari |
+| EquityZen | secondary-market | black | 2026-12-31 | none found |
