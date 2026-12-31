@@ -106,3 +106,12 @@
 - India fit note: The model relies on a well‑developed private‑equity secondary market, clear regulatory pathways for private‑share transfers, and a culture of early‑stage employee equity awareness—elements that are still nascent in India, limiting immediate adoption.
 - Badge guess: black
 
+## Apple Core ML
+- Source article: ["Good Enough" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/) (Hacker News (front page))
+- Category: ai-inference
+- What it does: Provides a framework that lets developers run large language model inference locally on Mac devices using Apple Silicon acceleration.
+- Likely revenue model: Monetises indirectly by driving sales of Mac hardware and premium services that benefit from on‑device AI capabilities.
+- India equivalent: none found
+- India fit note: The solution relies on Apple’s proprietary silicon and software stack, which are not widely available in India; similar on‑device AI would require comparable hardware ecosystems that are currently limited.
+- Badge guess: black
+

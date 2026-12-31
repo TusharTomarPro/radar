@@ -4773,3 +4773,4 @@
 | MenuQR | restaurant-tech | orange | 2026-12-31 | Zomato |
 | Drivers4Me | mobility | orange | 2026-12-31 | Savaari |
 | EquityZen | secondary-market | black | 2026-12-31 | none found |
+| Apple Core ML | ai-inference | black | 2026-12-31 | none found |
