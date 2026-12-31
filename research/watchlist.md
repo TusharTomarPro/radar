@@ -4761,3 +4761,5 @@
 | AI Chatbot Support | ai-chatbot | orange | 2026-12-30 | Haptik |
 | Terminal Graphics Kit | dev-tools | black | 2026-12-30 | none found |
 | Shrooms.md | ai-agent | black | 2026-12-30 | none found |
+| Declauding | privacy-tech | black | 2026-12-31 | none found |
+| Computer, Please | ai-agent | black | 2026-12-31 | none found |
