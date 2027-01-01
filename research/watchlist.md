@@ -4779,3 +4779,23 @@
 | SciCheck AI | research-tech | black | 2027-01-01 | none found |
 | Fil-C | crypto-analytics | orange | 2027-01-01 | Polygon (Matic) |
 | The Last Shelf | decentralized-archive | black | 2027-01-01 | none found |
+| Sturdy | workflow-automation | orange | 2027-01-01 | Kissflow |
+| Skope | ai-agent | orange | 2027-01-01 | Gupshup |
+| DoTell | creative-ai | black | 2027-01-01 | none found |
+| DevRevenue | extension-monetization | black | 2027-01-01 | none found |
+| Hum | ai-agent | black | 2027-01-01 | none found |
+| Autumn | voice-control | black | 2027-01-01 | none found |
+| Omi TeamUp | ai-agent | black | 2027-01-01 | none found |
+| Kelvin | pcb-design | black | 2027-01-01 | none found |
+| Blober.io | cloud-sync | black | 2027-01-01 | none found |
+| MindMirror | ai-notes | black | 2027-01-01 | none found |
+| Convoza | chat-aggregator | black | 2027-01-01 | none found |
+| Grumbo | productivity | black | 2027-01-01 | none found |
+| Metal | ai-agent | black | 2027-01-01 | none found |
+| Spotyum | food-tech | black | 2027-01-01 | none found |
+| ZipTwig | url-shortener | black | 2027-01-01 | none found |
+| StarVessel | ai-agent | black | 2027-01-01 | none found |
+| Audial | ai-music | black | 2027-01-01 | none found |
+| localhost | dev-tools | black | 2027-01-01 | none found |
+| Cadence | productivity | orange | 2027-01-01 | Zoho Calendar |
+| Internet TV Authorization Framework | media-tech | orange | 2027-01-01 | JioTV |
