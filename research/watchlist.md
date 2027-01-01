@@ -4774,3 +4774,8 @@
 | Drivers4Me | mobility | orange | 2026-12-31 | Savaari |
 | EquityZen | secondary-market | black | 2026-12-31 | none found |
 | Apple Core ML | ai-inference | black | 2026-12-31 | none found |
+| AirTraffic AI | air-traffic AI | black | 2027-01-01 | none found |
+| The Rest Is Noise (unknown) | unknown | black | 2027-01-01 | none found |
+| SciCheck AI | research-tech | black | 2027-01-01 | none found |
+| Fil-C | crypto-analytics | orange | 2027-01-01 | Polygon (Matic) |
+| The Last Shelf | decentralized-archive | black | 2027-01-01 | none found |
