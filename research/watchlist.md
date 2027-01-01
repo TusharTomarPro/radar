@@ -4799,3 +4799,7 @@
 | localhost | dev-tools | black | 2027-01-01 | none found |
 | Cadence | productivity | orange | 2027-01-01 | Zoho Calendar |
 | Internet TV Authorization Framework | media-tech | orange | 2027-01-01 | JioTV |
+| Helios | ai-agent | orange | 2027-01-01 | Haptik |
+| TinySpeechDetect | speech-vad | black | 2027-01-01 | none found |
+| DINO.mp4 | ai-vision | black | 2027-01-01 | none found |
+| OoOpsie | edtech | black | 2027-01-01 | none found |

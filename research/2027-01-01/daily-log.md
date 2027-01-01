@@ -223,3 +223,39 @@
 - India fit note: India already has high mobile internet penetration and popular OTT platforms, so the model fits well, though success depends on reliable broadband in tier‑2/3 cities and consumer willingness to pay subscription fees.
 - Badge guess: orange
 
+## Helios
+- Source article: [Helios (YC F26) Is Hiring a Founding Engineer in Boston](https://www.heliosinc.ai/engineer) (Hacker News (front page))
+- Category: ai-agent
+- What it does: Helios builds a conversational AI platform that lets businesses create custom, context‑aware assistants for internal workflows and customer support. The system combines large language models with proprietary data integration to automate routine tasks.
+- Likely revenue model: Enterprise SaaS subscription with tiered pricing based on usage and integration depth.
+- India equivalent: Haptik
+- India fit note: The model relies on high‑quality enterprise data integration and a culture of adopting AI assistants for internal processes, which is still emerging in many Indian firms and may face data‑privacy and compliance hurdles.
+- Badge guess: orange
+
+## TinySpeechDetect
+- Source article: [Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265) (Hacker News (front page))
+- Category: speech-vad
+- What it does: Provides a tiny (18 KiB) C library that detects speech activity without using AI models, targeting ultra‑low‑resource devices.
+- Likely revenue model: Offers the library under a dual license – free for open‑source use and paid commercial licensing or support contracts.
+- India equivalent: none found
+- India fit note: The solution relies on extremely low‑power microcontrollers, which are common in Indian IoT deployments, but market awareness of non‑AI VAD may be limited.
+- Badge guess: black
+
+## DINO.mp4
+- Source article: [DINO.mp4: A tiny vision model compiled to H.264](https://github.com/dimentary/dino-mp4) (Hacker News (front page))
+- Category: ai-vision
+- What it does: It compiles a tiny computer‑vision model into an H.264 video stream, enabling inference directly during video decoding.
+- Likely revenue model: Open‑source library monetized through enterprise licensing, consulting services, or paid cloud API access.
+- India equivalent: none found
+- India fit note: The technique depends on ubiquitous hardware video decoding and low‑latency streaming, which exist in India, but the specific practice of embedding ML models in video codecs has not yet taken off locally.
+- Badge guess: black
+
+## OoOpsie
+- Source article: [Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer](https://ooopsie.dev/) (Hacker News (front page))
+- Category: edtech
+- What it does: OoOpsie is an interactive visualizer that simulates out-of-order CPU pipelines, allowing users to explore and experiment with various processor designs.
+- Likely revenue model: Likely offered as a free/open‑source tool with revenue from donations, sponsorships, or paid consulting/training services.
+- India equivalent: none found
+- India fit note: The product relies on a niche audience of computer‑architecture enthusiasts and academic labs; while Indian universities have the necessary computing infrastructure, awareness and demand for such specialized simulators may be limited.
+- Badge guess: black
+
